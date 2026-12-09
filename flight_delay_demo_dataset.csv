@@ -1,0 +1,3001 @@
+Airline,Origin_Airport,Scheduled_Hour,Day_of_Week,Distance_km,Weather,Air_Traffic,Arrival_Delay_Minutes,Delayed_15_Min
+SpiceJet,HYD,14,0,1667,Clear,High,40.3,1
+Air India,BLR,13,3,1953,Clear,Medium,0.7,0
+Vistara,DEL,6,3,529,Clear,Medium,2.8,0
+SpiceJet,HYD,7,5,729,Cloudy,Low,2.2,0
+IndiGo,DEL,16,4,322,Rain,Low,3.5,0
+Vistara,HYD,15,1,1203,Cloudy,Medium,16.3,1
+SpiceJet,BLR,15,2,1213,Cloudy,Low,4.4,0
+SpiceJet,DEL,7,3,307,Clear,High,0.5,0
+IndiGo,DEL,14,6,1540,Clear,Medium,0.3,0
+Air India,HYD,6,3,267,Rain,High,7.5,0
+IndiGo,BOM,7,4,1796,Clear,Medium,0.6,0
+Vistara,CCU,14,5,1625,Rain,Medium,2.8,0
+Air India,HYD,16,2,1839,Clear,High,1.8,0
+SpiceJet,BLR,17,6,480,Clear,Medium,22.3,1
+Air India,DEL,23,4,1947,Rain,Low,4.5,0
+IndiGo,BLR,21,5,1318,Clear,High,0.3,0
+Air India,CCU,12,5,1933,Clear,Medium,9.7,0
+IndiGo,DEL,19,4,1607,Cloudy,Low,6.0,0
+SpiceJet,BOM,6,0,1529,Cloudy,Medium,1.5,0
+Air India,DEL,21,4,312,Storm,Medium,22.8,1
+SpiceJet,BOM,12,0,1599,Rain,Medium,26.7,1
+IndiGo,HYD,19,4,1125,Cloudy,High,3.2,0
+Vistara,BOM,23,4,1906,Clear,Medium,41.4,1
+Vistara,BLR,18,3,1584,Clear,Low,2.8,0
+SpiceJet,BOM,22,2,394,Rain,Medium,16.0,1
+IndiGo,DEL,5,0,1984,Clear,Low,2.7,0
+Air India,DEL,8,4,372,Storm,Medium,22.5,1
+IndiGo,HYD,16,4,833,Cloudy,Low,2.0,0
+IndiGo,BLR,15,3,672,Clear,Medium,0.9,0
+SpiceJet,BOM,7,5,2149,Clear,Medium,6.6,0
+SpiceJet,HYD,18,5,548,Cloudy,High,21.8,1
+Vistara,DEL,6,3,1896,Clear,Low,3.0,0
+IndiGo,DEL,23,0,683,Clear,Low,11.0,0
+IndiGo,DEL,7,6,1518,Cloudy,High,21.3,1
+Air India,CCU,13,3,426,Clear,Medium,4.0,0
+IndiGo,BLR,20,4,1014,Clear,Medium,1.6,0
+IndiGo,BLR,14,6,1465,Cloudy,Medium,1.7,0
+Air India,DEL,19,2,1636,Rain,High,2.4,0
+IndiGo,DEL,18,4,1951,Clear,Medium,3.9,0
+Air India,BLR,23,0,1841,Storm,High,17.1,1
+Air India,BOM,13,6,1261,Rain,Low,47.1,1
+SpiceJet,CCU,23,0,841,Clear,High,7.5,0
+SpiceJet,HYD,14,3,759,Clear,Low,1.3,0
+IndiGo,BOM,21,2,2186,Rain,Medium,52.5,1
+SpiceJet,HYD,18,0,1436,Clear,Low,27.4,1
+SpiceJet,CCU,7,3,2021,Rain,High,1.8,0
+IndiGo,BOM,17,6,1095,Cloudy,High,4.3,0
+IndiGo,BLR,21,1,1196,Clear,Medium,1.6,0
+SpiceJet,CCU,7,2,1860,Cloudy,Medium,0.5,0
+IndiGo,DEL,20,1,1659,Clear,Medium,5.1,0
+IndiGo,CCU,7,0,641,Rain,Low,0.6,0
+IndiGo,DEL,21,1,1271,Clear,High,39.8,1
+SpiceJet,BLR,19,4,666,Rain,Low,69.7,1
+Air India,HYD,7,5,1733,Clear,High,80.5,1
+SpiceJet,BLR,18,4,308,Cloudy,High,42.4,1
+SpiceJet,BOM,7,5,1862,Rain,Low,0.8,0
+Air India,BLR,15,5,2061,Clear,Medium,0.2,0
+Air India,DEL,22,2,295,Clear,High,0.5,0
+IndiGo,DEL,8,6,1479,Rain,High,12.5,0
+IndiGo,DEL,8,1,404,Rain,Medium,0.9,0
+Air India,BLR,13,4,952,Clear,Low,1.5,0
+Air India,BOM,12,0,906,Clear,Low,9.0,0
+Air India,DEL,5,5,1263,Rain,High,1.5,0
+SpiceJet,CCU,13,0,2039,Clear,Medium,4.4,0
+Air India,BOM,9,1,1150,Cloudy,Medium,48.6,1
+Air India,BOM,7,2,1026,Clear,Medium,3.7,0
+Air India,BOM,10,4,430,Clear,Medium,2.4,0
+IndiGo,DEL,5,0,1980,Rain,Low,5.3,0
+IndiGo,HYD,22,1,863,Clear,Medium,31.0,1
+Air India,BOM,23,2,1151,Rain,High,32.2,1
+IndiGo,DEL,11,5,429,Cloudy,Medium,0.9,0
+IndiGo,CCU,21,6,813,Clear,Low,2.8,0
+Vistara,HYD,13,4,1329,Clear,High,4.4,0
+IndiGo,HYD,22,3,2006,Clear,Medium,1.7,0
+IndiGo,HYD,8,2,891,Rain,Medium,17.3,1
+IndiGo,CCU,10,5,1343,Cloudy,High,3.2,0
+IndiGo,BOM,19,0,1957,Rain,Medium,5.4,0
+Air India,BLR,9,0,952,Clear,High,3.2,0
+Air India,BLR,20,1,824,Clear,High,0.1,0
+SpiceJet,DEL,13,1,336,Clear,Medium,1.0,0
+Air India,DEL,12,3,2020,Rain,Medium,16.9,1
+IndiGo,DEL,13,6,466,Clear,Medium,33.4,1
+SpiceJet,BLR,20,4,670,Clear,Medium,0.5,0
+IndiGo,HYD,5,2,521,Clear,Medium,1.7,0
+IndiGo,HYD,19,1,1629,Clear,Medium,62.9,1
+IndiGo,BOM,19,4,961,Cloudy,High,1.3,0
+SpiceJet,DEL,20,1,1624,Cloudy,Medium,44.5,1
+Air India,BOM,23,6,1434,Storm,High,3.2,0
+IndiGo,BLR,19,3,279,Clear,Medium,23.0,1
+Air India,CCU,15,3,849,Cloudy,Medium,2.8,0
+IndiGo,HYD,13,6,257,Clear,Low,5.1,0
+SpiceJet,CCU,12,2,377,Rain,Medium,29.6,1
+Air India,HYD,20,3,1172,Cloudy,Medium,0.6,0
+IndiGo,CCU,12,3,766,Clear,Low,10.4,0
+IndiGo,BOM,15,1,423,Rain,High,10.6,0
+Air India,DEL,6,0,1046,Clear,Medium,2.2,0
+IndiGo,DEL,11,1,1131,Clear,Medium,2.7,0
+IndiGo,BOM,10,0,2184,Clear,High,2.7,0
+IndiGo,DEL,13,4,1540,Clear,Medium,39.2,1
+Vistara,DEL,14,0,1016,Rain,Medium,49.7,1
+Vistara,CCU,18,2,1172,Cloudy,Medium,0.1,0
+SpiceJet,DEL,13,6,423,Cloudy,Low,0.3,0
+IndiGo,CCU,7,3,1003,Rain,Medium,1.6,0
+Vistara,HYD,15,4,1383,Rain,Low,1.1,0
+SpiceJet,BLR,6,4,290,Clear,Low,0.4,0
+SpiceJet,BLR,21,2,2043,Clear,Medium,2.2,0
+Air India,BOM,19,4,1254,Clear,Low,60.0,1
+IndiGo,BLR,9,1,1784,Rain,High,0.9,0
+IndiGo,DEL,10,4,787,Rain,Medium,3.2,0
+Vistara,CCU,5,4,1880,Cloudy,Medium,34.8,1
+Air India,BOM,11,6,965,Clear,High,5.3,0
+IndiGo,DEL,5,6,2060,Clear,Medium,0.3,0
+IndiGo,BLR,22,0,1268,Rain,Medium,0.5,0
+Air India,BLR,7,2,1491,Clear,Medium,1.5,0
+IndiGo,BOM,17,3,647,Cloudy,High,0.7,0
+Vistara,BLR,15,2,2190,Clear,Low,6.9,0
+SpiceJet,DEL,9,4,625,Clear,Low,0.3,0
+SpiceJet,BLR,20,5,314,Cloudy,High,92.2,1
+Air India,DEL,7,1,1107,Storm,Low,13.9,0
+Air India,DEL,21,6,1877,Rain,Medium,28.0,1
+Air India,DEL,19,6,2046,Clear,Medium,45.6,1
+Air India,BOM,17,6,1921,Clear,Medium,1.7,0
+IndiGo,BOM,21,0,1328,Rain,High,3.7,0
+IndiGo,BOM,12,2,2037,Cloudy,High,22.1,1
+IndiGo,DEL,10,0,1209,Clear,Low,3.1,0
+Air India,DEL,7,0,1182,Cloudy,Medium,5.7,0
+IndiGo,BLR,22,0,602,Clear,Medium,5.6,0
+IndiGo,DEL,12,3,1786,Clear,Medium,1.1,0
+IndiGo,BLR,20,0,866,Rain,High,41.1,1
+Air India,CCU,11,2,630,Cloudy,Medium,4.4,0
+IndiGo,BOM,23,6,970,Clear,Low,2.8,0
+Vistara,CCU,21,6,1426,Clear,High,3.4,0
+Air India,DEL,10,6,776,Storm,High,28.0,1
+IndiGo,DEL,14,0,949,Cloudy,Low,1.3,0
+Air India,HYD,20,4,893,Cloudy,High,17.0,1
+IndiGo,HYD,9,4,1412,Clear,Low,0.9,0
+Vistara,HYD,5,0,1642,Storm,Low,51.6,1
+Air India,DEL,10,6,1567,Rain,Medium,51.6,1
+SpiceJet,HYD,16,2,525,Clear,High,15.0,0
+IndiGo,BOM,7,6,926,Clear,Low,3.0,0
+Air India,BOM,11,0,1514,Cloudy,Low,1.6,0
+Air India,DEL,22,4,671,Rain,Medium,36.0,1
+Vistara,CCU,6,0,385,Rain,Medium,2.5,0
+Air India,DEL,5,6,877,Storm,Low,13.6,0
+Air India,HYD,13,4,1573,Cloudy,Low,5.3,0
+IndiGo,BLR,5,0,1544,Clear,High,0.9,0
+IndiGo,HYD,5,1,503,Clear,Medium,4.1,0
+Air India,BLR,8,2,1569,Rain,High,5.1,0
+Air India,HYD,6,0,629,Clear,Low,2.2,0
+IndiGo,DEL,20,0,1695,Clear,Medium,28.4,1
+SpiceJet,DEL,7,6,1354,Cloudy,High,8.5,0
+Vistara,BLR,14,6,496,Clear,Medium,12.4,0
+IndiGo,BOM,18,3,932,Rain,Low,34.4,1
+Air India,DEL,16,6,1846,Clear,Medium,1.7,0
+IndiGo,DEL,17,4,1093,Clear,Medium,2.8,0
+SpiceJet,BOM,11,0,1591,Clear,Low,1.4,0
+IndiGo,DEL,21,5,1709,Cloudy,High,0.2,0
+Air India,DEL,6,0,309,Cloudy,Medium,5.8,0
+SpiceJet,CCU,7,5,2066,Clear,Medium,4.3,0
+SpiceJet,BOM,21,2,904,Clear,Low,1.2,0
+IndiGo,CCU,6,0,1797,Clear,Medium,10.5,0
+Vistara,CCU,8,1,1160,Cloudy,Medium,33.8,1
+IndiGo,DEL,8,4,1375,Storm,High,18.5,1
+IndiGo,BLR,5,5,953,Rain,Medium,2.0,0
+Air India,BLR,7,3,1913,Clear,High,6.5,0
+IndiGo,BLR,15,1,478,Cloudy,Medium,4.2,0
+SpiceJet,DEL,17,6,1997,Clear,Medium,15.7,1
+SpiceJet,DEL,6,5,654,Clear,High,16.0,1
+IndiGo,DEL,22,2,1972,Clear,Medium,5.3,0
+Vistara,BLR,6,3,297,Clear,Medium,0.2,0
+IndiGo,CCU,18,6,276,Clear,High,29.9,1
+Air India,BLR,20,2,431,Rain,High,4.3,0
+IndiGo,BLR,14,0,1318,Clear,Low,0.7,0
+Vistara,CCU,14,1,769,Cloudy,Low,1.9,0
+IndiGo,BLR,7,4,1415,Rain,Medium,0.4,0
+IndiGo,DEL,9,6,1848,Cloudy,High,18.6,1
+Air India,HYD,21,5,302,Clear,Medium,32.2,1
+Vistara,BOM,11,4,1276,Cloudy,Medium,4.6,0
+Vistara,DEL,5,2,1691,Clear,Medium,10.6,0
+SpiceJet,BOM,18,3,1077,Clear,Low,3.1,0
+Vistara,CCU,17,0,2053,Clear,Low,1.8,0
+Vistara,DEL,6,2,1541,Rain,Low,5.1,0
+Air India,BOM,5,4,317,Rain,Low,2.8,0
+IndiGo,DEL,7,6,1305,Rain,Medium,26.5,1
+SpiceJet,DEL,5,6,998,Cloudy,Medium,5.8,0
+Air India,DEL,16,5,506,Clear,Low,4.8,0
+IndiGo,HYD,7,0,2103,Rain,Medium,38.8,1
+IndiGo,HYD,16,5,684,Rain,Medium,4.2,0
+SpiceJet,DEL,8,1,412,Clear,Medium,1.2,0
+IndiGo,BOM,23,4,683,Storm,Medium,1.0,0
+Vistara,DEL,18,6,1854,Rain,Low,12.3,0
+IndiGo,DEL,12,6,1419,Clear,Medium,41.8,1
+IndiGo,BLR,13,4,1848,Clear,Low,5.8,0
+SpiceJet,BLR,6,2,1150,Clear,Low,1.7,0
+IndiGo,BLR,6,3,478,Rain,Low,45.6,1
+IndiGo,BOM,15,4,1005,Clear,Medium,0.1,0
+Air India,BLR,5,3,639,Clear,Low,0.4,0
+Vistara,DEL,17,2,1335,Cloudy,Medium,6.2,0
+IndiGo,DEL,12,2,775,Rain,Low,80.4,1
+IndiGo,CCU,7,4,2141,Rain,Low,81.3,1
+SpiceJet,HYD,15,0,985,Cloudy,High,8.7,0
+Vistara,CCU,15,6,862,Clear,Medium,5.5,0
+Air India,CCU,19,0,2169,Clear,Low,1.6,0
+IndiGo,BLR,8,6,1264,Cloudy,Medium,0.9,0
+IndiGo,CCU,15,0,582,Clear,Low,9.8,0
+IndiGo,BOM,21,3,1186,Cloudy,High,1.1,0
+IndiGo,DEL,10,2,746,Storm,Low,3.3,0
+SpiceJet,DEL,20,4,1647,Cloudy,Medium,8.1,0
+IndiGo,DEL,18,3,1368,Cloudy,High,31.1,1
+Air India,DEL,13,6,1674,Cloudy,Low,8.1,0
+SpiceJet,BOM,21,0,2083,Rain,Low,1.6,0
+Air India,BLR,23,6,1671,Clear,Medium,0.6,0
+IndiGo,HYD,9,4,914,Clear,High,4.8,0
+SpiceJet,BLR,23,5,642,Clear,Medium,7.3,0
+SpiceJet,DEL,5,0,1282,Cloudy,Medium,4.2,0
+SpiceJet,HYD,7,0,1125,Clear,Low,0.8,0
+IndiGo,BOM,5,2,860,Clear,Medium,16.8,1
+IndiGo,DEL,11,2,1831,Cloudy,Medium,0.4,0
+Vistara,BOM,22,5,2023,Clear,Medium,3.0,0
+IndiGo,BOM,16,6,993,Cloudy,Low,8.0,0
+IndiGo,DEL,16,2,1577,Clear,Medium,2.7,0
+Air India,HYD,6,5,2169,Clear,Low,4.9,0
+Air India,HYD,14,0,273,Clear,Medium,0.2,0
+Vistara,BLR,12,5,961,Clear,Medium,4.7,0
+IndiGo,DEL,14,0,1688,Storm,High,0.7,0
+Vistara,HYD,9,4,1220,Storm,High,25.2,1
+IndiGo,BLR,8,2,1794,Cloudy,Medium,41.0,1
+Air India,DEL,23,2,1175,Cloudy,Medium,5.1,0
+Air India,BLR,15,1,375,Rain,Low,36.7,1
+IndiGo,BOM,12,2,1095,Rain,High,22.4,1
+IndiGo,BOM,6,6,1038,Clear,Medium,6.3,0
+IndiGo,DEL,19,5,1898,Clear,Medium,4.5,0
+Vistara,BOM,13,2,537,Cloudy,Medium,0.4,0
+Air India,DEL,12,2,552,Storm,High,20.9,1
+Vistara,DEL,17,3,525,Clear,High,4.6,0
+SpiceJet,DEL,7,4,1356,Clear,High,38.4,1
+Air India,CCU,15,1,2191,Clear,Medium,2.6,0
+SpiceJet,BOM,21,5,1456,Clear,Medium,43.4,1
+IndiGo,BOM,13,6,1841,Cloudy,High,21.6,1
+IndiGo,BOM,5,5,1909,Clear,Medium,15.6,1
+SpiceJet,CCU,9,3,1421,Rain,Medium,27.7,1
+SpiceJet,BLR,6,2,1437,Rain,Medium,27.5,1
+IndiGo,CCU,14,2,723,Clear,Medium,41.4,1
+Air India,BOM,11,5,2122,Rain,Medium,1.6,0
+Air India,DEL,7,3,1786,Rain,Medium,2.8,0
+Vistara,BLR,18,0,1950,Clear,High,4.2,0
+Air India,BOM,8,4,2168,Clear,High,1.1,0
+IndiGo,HYD,11,0,930,Rain,Medium,61.8,1
+IndiGo,HYD,23,6,530,Clear,Low,11.3,0
+Air India,BOM,6,2,1926,Clear,Medium,6.3,0
+Air India,CCU,9,2,1172,Clear,Medium,6.1,0
+Vistara,BLR,11,0,2119,Clear,Medium,0.3,0
+Air India,DEL,14,1,1604,Cloudy,High,12.8,0
+IndiGo,BOM,9,6,751,Clear,Low,2.3,0
+IndiGo,DEL,23,3,941,Cloudy,Medium,6.8,0
+SpiceJet,HYD,5,6,1439,Clear,High,3.1,0
+SpiceJet,DEL,23,6,1018,Rain,High,49.4,1
+IndiGo,BOM,15,0,799,Clear,Medium,1.7,0
+IndiGo,BLR,5,2,659,Rain,Low,6.4,0
+Air India,DEL,7,5,1516,Rain,Medium,26.0,1
+IndiGo,DEL,6,3,318,Clear,Medium,28.4,1
+SpiceJet,BLR,10,3,432,Cloudy,Medium,31.0,1
+IndiGo,DEL,11,3,332,Clear,Medium,7.0,0
+IndiGo,BOM,17,4,1681,Rain,Medium,70.9,1
+Vistara,BOM,10,6,307,Cloudy,Medium,13.7,0
+IndiGo,DEL,18,6,1068,Clear,Medium,39.7,1
+IndiGo,DEL,10,4,486,Clear,Medium,4.9,0
+IndiGo,HYD,10,4,1395,Clear,Medium,4.3,0
+IndiGo,CCU,10,2,317,Rain,Medium,0.9,0
+IndiGo,DEL,11,0,300,Rain,Medium,1.6,0
+IndiGo,CCU,20,4,1051,Clear,High,39.9,1
+IndiGo,BLR,9,0,1606,Clear,Medium,51.3,1
+IndiGo,BLR,10,4,463,Clear,Medium,32.9,1
+Air India,BLR,23,3,1217,Cloudy,Medium,1.0,0
+SpiceJet,BLR,17,5,1830,Clear,High,6.0,0
+IndiGo,HYD,8,6,1469,Clear,Medium,41.3,1
+IndiGo,BOM,21,3,1713,Rain,Medium,90.2,1
+Air India,BLR,8,4,865,Clear,High,4.4,0
+Vistara,BOM,8,3,2086,Cloudy,Low,4.7,0
+Vistara,DEL,13,2,534,Clear,Medium,1.7,0
+IndiGo,BLR,18,0,1430,Clear,Medium,2.2,0
+IndiGo,DEL,8,0,1099,Cloudy,High,26.2,1
+IndiGo,DEL,19,5,311,Clear,Medium,1.3,0
+IndiGo,DEL,7,6,2090,Clear,Low,0.9,0
+Air India,DEL,19,0,1619,Storm,High,43.3,1
+IndiGo,BLR,6,2,694,Rain,Medium,0.1,0
+IndiGo,BLR,13,4,352,Cloudy,Medium,1.2,0
+IndiGo,BOM,17,4,1567,Clear,Low,8.1,0
+Air India,DEL,10,5,1312,Clear,Low,9.5,0
+IndiGo,BOM,16,4,347,Clear,Medium,6.5,0
+SpiceJet,BOM,18,0,2172,Rain,Medium,2.9,0
+IndiGo,HYD,17,1,1650,Rain,High,0.9,0
+Vistara,BLR,12,3,1152,Clear,Medium,0.4,0
+IndiGo,BOM,19,0,714,Storm,Medium,46.4,1
+SpiceJet,BOM,18,2,778,Clear,Low,0.4,0
+Vistara,CCU,11,2,1130,Cloudy,Medium,12.4,0
+Vistara,HYD,18,6,361,Clear,Low,1.7,0
+SpiceJet,BOM,22,2,967,Clear,Medium,2.0,0
+SpiceJet,BOM,20,6,674,Rain,Low,5.6,0
+Air India,DEL,18,4,470,Rain,Medium,41.1,1
+SpiceJet,CCU,19,4,495,Clear,Medium,2.1,0
+IndiGo,BOM,20,5,923,Clear,High,2.7,0
+Air India,DEL,10,5,996,Cloudy,Low,0.4,0
+Air India,CCU,18,1,932,Clear,Medium,20.1,1
+Vistara,BLR,8,2,1595,Cloudy,Medium,1.3,0
+Air India,DEL,11,3,1268,Cloudy,Low,36.5,1
+IndiGo,DEL,22,6,625,Clear,Low,9.3,0
+Air India,DEL,10,0,2146,Clear,Medium,4.2,0
+IndiGo,BLR,21,3,1673,Clear,Medium,2.5,0
+IndiGo,DEL,13,1,1166,Rain,High,8.1,0
+Air India,CCU,8,1,345,Clear,Low,30.5,1
+IndiGo,CCU,6,5,2033,Cloudy,Medium,17.4,1
+IndiGo,BLR,15,1,1701,Clear,Medium,79.7,1
+IndiGo,BLR,13,5,1150,Cloudy,Medium,2.8,0
+IndiGo,BOM,14,6,565,Clear,Medium,56.7,1
+IndiGo,DEL,5,5,459,Clear,High,0.3,0
+IndiGo,HYD,10,1,815,Cloudy,Medium,89.2,1
+SpiceJet,DEL,5,0,698,Cloudy,High,14.3,0
+IndiGo,DEL,10,3,658,Clear,Medium,30.1,1
+Vistara,BOM,22,3,1044,Clear,High,79.9,1
+Vistara,DEL,7,5,340,Storm,High,44.0,1
+Air India,BOM,18,2,884,Clear,High,34.1,1
+IndiGo,BLR,5,1,1948,Clear,Medium,4.2,0
+Air India,HYD,15,6,1938,Clear,High,58.1,1
+SpiceJet,BLR,22,6,266,Clear,Low,0.4,0
+Air India,HYD,11,4,1573,Cloudy,Medium,0.7,0
+SpiceJet,BOM,8,4,2182,Cloudy,Medium,21.8,1
+Air India,HYD,15,6,1377,Clear,Medium,1.8,0
+Air India,BOM,10,3,1011,Cloudy,Medium,22.6,1
+IndiGo,DEL,21,1,1207,Clear,Low,3.6,0
+SpiceJet,CCU,21,4,665,Cloudy,Low,4.0,0
+IndiGo,DEL,17,3,1024,Clear,Low,5.6,0
+SpiceJet,DEL,17,5,2077,Clear,Medium,1.0,0
+Vistara,DEL,16,5,1443,Cloudy,High,76.7,1
+IndiGo,BOM,18,3,1090,Clear,Medium,38.4,1
+Air India,BOM,13,2,492,Clear,High,0.5,0
+IndiGo,BLR,23,2,2017,Clear,High,7.2,0
+SpiceJet,CCU,11,4,566,Cloudy,Medium,6.8,0
+IndiGo,BOM,5,4,1657,Clear,Medium,0.2,0
+Vistara,BLR,18,3,841,Cloudy,Medium,28.1,1
+IndiGo,BOM,17,3,793,Rain,Low,8.1,0
+Vistara,HYD,23,6,583,Cloudy,Medium,5.8,0
+SpiceJet,DEL,12,1,981,Clear,Medium,0.9,0
+Air India,DEL,13,1,1570,Rain,Medium,28.6,1
+SpiceJet,BOM,15,5,1062,Clear,Medium,51.3,1
+SpiceJet,BLR,12,6,298,Rain,Low,3.8,0
+Vistara,HYD,19,4,764,Cloudy,High,2.1,0
+IndiGo,BLR,13,2,562,Clear,Low,0.9,0
+Air India,HYD,19,2,1033,Rain,High,21.4,1
+IndiGo,BOM,13,3,2010,Clear,Low,10.1,0
+Air India,DEL,9,0,2127,Clear,Medium,0.9,0
+IndiGo,DEL,23,3,2195,Clear,Medium,10.8,0
+Air India,DEL,15,1,469,Cloudy,Medium,5.6,0
+Air India,BOM,18,1,1200,Cloudy,Medium,2.8,0
+Air India,BOM,16,3,338,Rain,Low,47.2,1
+Air India,BOM,11,6,1215,Clear,Medium,2.7,0
+SpiceJet,BLR,23,1,1374,Cloudy,High,2.3,0
+SpiceJet,BOM,12,6,1758,Cloudy,Medium,97.6,1
+Air India,BLR,23,3,906,Cloudy,Medium,2.9,0
+Air India,BLR,13,6,320,Clear,High,22.8,1
+Vistara,BOM,5,2,1135,Clear,Medium,31.1,1
+IndiGo,BOM,5,6,1082,Cloudy,High,20.0,1
+IndiGo,BLR,23,4,1467,Clear,Medium,11.9,0
+IndiGo,BLR,15,4,444,Clear,Medium,0.9,0
+Air India,BOM,12,3,1445,Clear,Low,65.6,1
+IndiGo,BOM,20,3,1031,Clear,Low,2.5,0
+SpiceJet,BLR,16,3,1691,Clear,Medium,2.0,0
+SpiceJet,BLR,17,5,2168,Clear,High,3.4,0
+IndiGo,DEL,18,5,693,Cloudy,Low,0.1,0
+Vistara,BOM,8,0,1719,Storm,High,3.3,0
+SpiceJet,CCU,6,4,499,Clear,Medium,47.2,1
+IndiGo,DEL,18,5,2170,Clear,Medium,96.4,1
+IndiGo,HYD,5,5,1187,Rain,High,2.1,0
+IndiGo,DEL,18,3,1704,Clear,High,59.9,1
+IndiGo,BOM,7,2,1766,Storm,Medium,1.8,0
+IndiGo,BOM,9,4,1435,Cloudy,Medium,5.6,0
+Vistara,DEL,18,4,999,Clear,Low,3.9,0
+Air India,CCU,16,2,1720,Clear,Medium,3.6,0
+IndiGo,BOM,19,2,1178,Clear,High,8.2,0
+SpiceJet,CCU,16,2,1535,Rain,Medium,5.6,0
+Air India,BOM,5,0,1445,Clear,Medium,0.0,0
+Vistara,HYD,20,0,1154,Rain,Low,1.8,0
+SpiceJet,CCU,9,0,478,Cloudy,Medium,0.5,0
+Air India,BLR,7,2,820,Rain,Medium,1.1,0
+IndiGo,DEL,21,3,2078,Rain,Medium,33.2,1
+Vistara,BLR,8,2,1264,Clear,Medium,1.0,0
+SpiceJet,BLR,15,6,1490,Clear,High,5.9,0
+Vistara,CCU,14,1,754,Rain,High,37.2,1
+IndiGo,BOM,19,2,1626,Clear,Medium,1.8,0
+Vistara,DEL,5,1,1199,Clear,Low,4.8,0
+Air India,DEL,7,2,676,Clear,High,4.3,0
+IndiGo,BLR,12,4,534,Clear,High,3.1,0
+Air India,CCU,13,2,1020,Rain,High,2.4,0
+SpiceJet,DEL,19,2,1352,Clear,Medium,6.4,0
+IndiGo,HYD,16,4,796,Cloudy,Low,2.7,0
+Air India,CCU,7,5,728,Storm,High,3.5,0
+SpiceJet,DEL,23,1,775,Clear,Medium,86.4,1
+IndiGo,DEL,13,0,822,Cloudy,Medium,40.7,1
+Air India,BLR,23,1,1691,Clear,Medium,13.3,0
+Air India,BLR,23,4,1223,Clear,Medium,2.2,0
+IndiGo,DEL,5,6,1164,Clear,Medium,5.8,0
+Vistara,HYD,14,1,566,Clear,Medium,2.5,0
+SpiceJet,BLR,13,0,1311,Clear,Medium,0.1,0
+IndiGo,CCU,14,3,2126,Clear,Medium,13.0,0
+Vistara,HYD,10,6,1703,Clear,Low,1.6,0
+Vistara,HYD,15,3,1121,Clear,High,1.0,0
+IndiGo,BOM,14,6,848,Cloudy,Medium,5.3,0
+SpiceJet,DEL,8,4,936,Clear,Medium,22.5,1
+IndiGo,BOM,10,0,302,Rain,Medium,3.2,0
+Vistara,DEL,7,2,306,Rain,Medium,85.6,1
+Air India,BLR,21,5,1763,Cloudy,Medium,1.6,0
+Air India,DEL,17,3,1894,Cloudy,Low,0.5,0
+IndiGo,BOM,12,1,2138,Cloudy,High,0.0,0
+Vistara,DEL,12,1,1470,Cloudy,Low,1.8,0
+IndiGo,BOM,6,4,2061,Rain,High,1.8,0
+IndiGo,DEL,10,3,1061,Storm,Medium,23.5,1
+IndiGo,BLR,22,4,745,Clear,Low,8.2,0
+SpiceJet,HYD,5,2,728,Cloudy,Medium,1.5,0
+IndiGo,DEL,7,2,711,Rain,Medium,3.1,0
+Vistara,HYD,21,4,1703,Clear,High,3.8,0
+Air India,HYD,14,0,269,Clear,High,4.3,0
+IndiGo,BOM,5,3,2093,Cloudy,Medium,1.3,0
+IndiGo,BLR,14,2,1760,Cloudy,Medium,40.2,1
+IndiGo,BOM,19,5,992,Clear,High,31.8,1
+Air India,DEL,11,5,1618,Clear,Medium,1.3,0
+SpiceJet,BLR,12,2,513,Clear,Medium,40.5,1
+IndiGo,DEL,16,1,1091,Cloudy,Medium,43.7,1
+SpiceJet,HYD,16,1,462,Rain,Medium,3.7,0
+IndiGo,CCU,22,1,468,Rain,Medium,3.7,0
+SpiceJet,HYD,9,1,262,Clear,Medium,7.1,0
+Vistara,BLR,10,5,1801,Clear,High,18.6,1
+SpiceJet,BLR,7,0,1700,Rain,Medium,2.7,0
+SpiceJet,CCU,17,0,1991,Cloudy,Medium,11.2,0
+SpiceJet,DEL,15,3,2163,Clear,Medium,1.4,0
+IndiGo,DEL,11,1,2131,Clear,High,5.3,0
+IndiGo,BLR,18,5,2185,Clear,Medium,2.0,0
+IndiGo,BOM,12,5,280,Rain,High,29.2,1
+Air India,BOM,8,5,1779,Cloudy,Medium,1.7,0
+SpiceJet,DEL,15,3,1660,Clear,Medium,18.5,1
+Air India,BLR,13,3,566,Rain,High,7.4,0
+Vistara,DEL,12,2,516,Cloudy,High,34.5,1
+IndiGo,DEL,13,1,2156,Rain,Medium,5.9,0
+SpiceJet,DEL,22,3,1970,Clear,Medium,0.9,0
+IndiGo,BOM,9,6,889,Clear,Low,44.7,1
+IndiGo,HYD,10,1,395,Rain,Low,23.7,1
+SpiceJet,BOM,15,0,900,Storm,High,10.7,0
+Vistara,BLR,5,3,260,Storm,High,1.7,0
+Air India,HYD,7,2,1590,Rain,Low,6.2,0
+IndiGo,BOM,15,5,991,Clear,High,2.2,0
+Air India,HYD,14,5,345,Clear,Medium,2.3,0
+IndiGo,BLR,17,6,2160,Clear,High,32.4,1
+Vistara,BLR,7,2,1860,Rain,High,34.5,1
+SpiceJet,DEL,21,6,2014,Clear,High,14.0,0
+IndiGo,DEL,14,0,2194,Cloudy,High,31.5,1
+IndiGo,CCU,7,2,277,Rain,High,30.9,1
+IndiGo,HYD,10,1,1761,Storm,Medium,2.7,0
+Vistara,CCU,9,6,1785,Rain,Low,2.0,0
+Air India,CCU,13,4,1774,Cloudy,Medium,1.0,0
+SpiceJet,DEL,13,2,766,Clear,High,11.3,0
+Air India,HYD,13,1,1011,Storm,Low,3.4,0
+Air India,BOM,13,5,2061,Clear,High,19.9,1
+IndiGo,HYD,22,4,378,Clear,Low,1.0,0
+Vistara,DEL,23,5,1500,Storm,High,38.8,1
+IndiGo,BOM,14,3,1795,Cloudy,Medium,22.7,1
+Air India,HYD,23,1,1806,Clear,High,4.7,0
+SpiceJet,HYD,20,2,1414,Clear,High,15.1,1
+Air India,BLR,20,4,1745,Clear,Medium,3.0,0
+Vistara,BOM,9,1,2023,Rain,Medium,3.1,0
+IndiGo,BOM,13,0,1743,Cloudy,Low,0.4,0
+Air India,CCU,11,5,476,Clear,High,0.5,0
+IndiGo,BOM,6,3,726,Cloudy,High,51.8,1
+Air India,BOM,6,2,844,Rain,Medium,48.5,1
+IndiGo,BLR,16,3,919,Rain,Low,49.8,1
+IndiGo,BOM,12,5,953,Clear,Medium,1.6,0
+IndiGo,BLR,20,0,678,Cloudy,Low,43.0,1
+IndiGo,BOM,17,3,1582,Clear,High,8.1,0
+Air India,HYD,6,1,464,Clear,Medium,2.4,0
+Air India,CCU,20,0,1786,Clear,High,43.0,1
+Air India,CCU,14,0,1534,Clear,High,13.1,0
+IndiGo,BLR,15,3,2123,Cloudy,High,31.3,1
+IndiGo,BOM,23,3,262,Clear,Medium,28.1,1
+IndiGo,BLR,17,3,826,Clear,Medium,2.1,0
+Air India,HYD,5,5,2001,Clear,High,3.4,0
+IndiGo,BLR,8,3,1212,Clear,Medium,1.2,0
+IndiGo,BLR,13,4,1343,Cloudy,High,1.9,0
+IndiGo,HYD,5,5,306,Clear,Medium,4.6,0
+Air India,BLR,8,4,1736,Clear,Low,1.9,0
+IndiGo,HYD,20,6,743,Storm,High,49.3,1
+Air India,DEL,7,1,2128,Clear,High,0.4,0
+Air India,BOM,8,5,979,Rain,Low,166.1,1
+SpiceJet,BLR,14,4,617,Cloudy,Medium,0.8,0
+Air India,DEL,6,4,1407,Cloudy,Low,2.3,0
+Air India,HYD,9,0,1180,Cloudy,Medium,1.2,0
+IndiGo,BLR,22,3,1168,Clear,Medium,4.5,0
+SpiceJet,DEL,16,6,2102,Rain,Medium,0.5,0
+Air India,HYD,23,4,960,Rain,Low,5.3,0
+Air India,BLR,11,0,1025,Clear,Medium,37.7,1
+Air India,HYD,16,2,1466,Cloudy,Medium,2.1,0
+IndiGo,BOM,9,3,582,Clear,Low,1.4,0
+Air India,HYD,12,5,1865,Rain,Medium,1.7,0
+SpiceJet,BOM,8,3,698,Rain,Medium,31.6,1
+Vistara,BLR,20,5,721,Clear,Medium,1.3,0
+Vistara,DEL,8,5,270,Rain,Medium,8.0,0
+Air India,BLR,8,1,918,Storm,Low,33.1,1
+Air India,BLR,13,1,1386,Cloudy,Low,2.1,0
+SpiceJet,BLR,13,6,1624,Clear,High,0.3,0
+IndiGo,BOM,10,4,2002,Rain,High,13.5,0
+SpiceJet,HYD,11,5,1766,Cloudy,High,6.3,0
+Air India,BLR,10,6,875,Clear,High,8.1,0
+IndiGo,DEL,22,2,1859,Rain,Medium,2.5,0
+IndiGo,CCU,16,0,629,Cloudy,High,3.7,0
+SpiceJet,BLR,22,6,658,Rain,Medium,1.7,0
+IndiGo,CCU,23,4,948,Cloudy,High,41.4,1
+IndiGo,CCU,17,0,1301,Clear,High,18.4,1
+IndiGo,CCU,20,3,646,Storm,High,6.9,0
+IndiGo,HYD,7,0,2005,Cloudy,Medium,5.6,0
+IndiGo,BLR,23,2,777,Clear,Medium,15.7,1
+SpiceJet,DEL,14,2,1014,Clear,Medium,7.4,0
+IndiGo,BLR,18,3,1429,Clear,Medium,0.5,0
+SpiceJet,HYD,9,3,1088,Cloudy,High,17.5,1
+Vistara,BLR,6,5,1037,Clear,Medium,0.6,0
+IndiGo,HYD,21,2,2170,Rain,Low,2.6,0
+IndiGo,DEL,13,5,1099,Storm,Medium,35.8,1
+Air India,BOM,7,6,470,Cloudy,Medium,58.6,1
+IndiGo,BOM,17,5,1674,Clear,Medium,6.8,0
+IndiGo,BOM,6,1,1625,Cloudy,Medium,1.0,0
+Vistara,DEL,13,4,676,Clear,Medium,46.7,1
+Vistara,DEL,18,1,1907,Rain,Medium,5.2,0
+SpiceJet,HYD,18,3,1014,Clear,Medium,7.6,0
+IndiGo,BOM,13,4,544,Rain,High,20.7,1
+SpiceJet,DEL,12,2,586,Clear,Medium,42.1,1
+SpiceJet,DEL,20,0,1643,Clear,Medium,2.7,0
+IndiGo,BOM,8,5,671,Storm,Low,32.1,1
+Air India,DEL,6,5,1165,Clear,Medium,5.0,0
+IndiGo,BLR,7,0,1681,Rain,Medium,2.0,0
+IndiGo,HYD,20,2,1913,Rain,Medium,24.4,1
+Air India,DEL,13,1,1204,Clear,High,14.5,0
+IndiGo,BLR,5,6,2019,Clear,Medium,0.8,0
+IndiGo,DEL,8,6,840,Cloudy,High,4.0,0
+SpiceJet,BOM,5,4,1951,Rain,Medium,85.2,1
+Vistara,CCU,20,3,738,Storm,Medium,32.6,1
+Air India,BLR,13,0,375,Clear,High,55.3,1
+SpiceJet,CCU,6,1,1664,Cloudy,Medium,19.5,1
+Vistara,DEL,9,0,1725,Clear,High,1.2,0
+IndiGo,BOM,16,5,2056,Cloudy,High,61.9,1
+Air India,BOM,16,0,2046,Rain,Medium,47.0,1
+IndiGo,BOM,20,4,449,Rain,High,53.0,1
+IndiGo,CCU,5,6,1461,Clear,High,42.7,1
+SpiceJet,DEL,6,2,1623,Clear,Medium,4.3,0
+Air India,HYD,5,4,1421,Clear,Low,4.0,0
+Air India,HYD,12,6,286,Clear,Medium,3.2,0
+IndiGo,BLR,18,2,337,Clear,High,3.1,0
+IndiGo,BOM,17,3,1557,Rain,High,0.9,0
+Vistara,BOM,8,1,1919,Clear,High,4.2,0
+IndiGo,BOM,17,2,599,Clear,Medium,4.3,0
+IndiGo,HYD,17,6,340,Cloudy,Low,1.8,0
+IndiGo,BOM,8,4,1037,Clear,Medium,20.4,1
+Air India,CCU,19,1,861,Clear,Medium,30.0,1
+Air India,BLR,13,3,2166,Rain,Low,26.0,1
+Air India,BOM,6,4,2055,Clear,Low,3.8,0
+IndiGo,BLR,12,0,1338,Clear,Low,22.2,1
+IndiGo,BOM,19,5,2102,Cloudy,Low,2.7,0
+SpiceJet,CCU,18,1,696,Clear,High,43.3,1
+Air India,DEL,10,2,2184,Clear,Medium,4.8,0
+Air India,CCU,19,2,1121,Clear,Medium,65.6,1
+SpiceJet,HYD,12,3,1178,Clear,Medium,3.9,0
+SpiceJet,HYD,13,6,348,Rain,High,3.8,0
+IndiGo,BOM,6,1,595,Clear,High,13.6,0
+IndiGo,HYD,23,1,629,Clear,Medium,3.1,0
+Air India,BOM,20,2,1201,Clear,Medium,1.6,0
+IndiGo,HYD,8,6,620,Storm,Medium,29.6,1
+SpiceJet,DEL,15,6,449,Clear,Medium,3.8,0
+Air India,BOM,19,3,1429,Rain,Medium,8.6,0
+SpiceJet,BOM,14,4,1951,Clear,Medium,7.0,0
+Vistara,BOM,9,6,386,Storm,Medium,1.0,0
+Air India,BOM,23,5,1343,Clear,Medium,1.2,0
+Vistara,HYD,10,4,2122,Clear,Medium,0.6,0
+Air India,DEL,11,3,1038,Clear,Medium,37.2,1
+Vistara,HYD,12,6,606,Clear,Medium,1.2,0
+IndiGo,DEL,21,1,405,Cloudy,Medium,8.3,0
+Air India,HYD,14,2,2075,Cloudy,Medium,27.4,1
+Air India,HYD,18,4,1040,Cloudy,Low,4.5,0
+IndiGo,BOM,22,0,455,Clear,Medium,14.4,0
+IndiGo,HYD,22,3,1939,Cloudy,Medium,21.6,1
+Vistara,CCU,21,5,1813,Clear,Medium,60.5,1
+Air India,HYD,22,1,1621,Storm,Medium,17.7,1
+IndiGo,BOM,23,5,414,Cloudy,Low,2.6,0
+IndiGo,BOM,23,2,410,Cloudy,Low,6.7,0
+IndiGo,HYD,17,6,676,Rain,Medium,2.2,0
+IndiGo,BOM,7,4,561,Cloudy,Low,3.3,0
+Vistara,HYD,7,1,1287,Cloudy,Medium,6.9,0
+Air India,BOM,20,5,1015,Clear,Medium,26.9,1
+IndiGo,HYD,11,0,1742,Cloudy,High,40.6,1
+Air India,DEL,20,1,447,Clear,Medium,11.0,0
+IndiGo,DEL,22,6,1669,Clear,Low,21.1,1
+IndiGo,CCU,17,6,2071,Rain,Medium,72.1,1
+SpiceJet,HYD,19,0,504,Clear,High,2.4,0
+Air India,CCU,10,2,1521,Cloudy,Medium,2.9,0
+Vistara,CCU,13,0,1242,Clear,High,25.8,1
+Air India,BOM,23,1,434,Clear,Medium,42.3,1
+Air India,BOM,20,6,821,Rain,Low,4.2,0
+SpiceJet,DEL,8,1,1786,Clear,Low,16.2,1
+Vistara,BOM,22,4,1944,Cloudy,High,56.3,1
+SpiceJet,DEL,14,5,968,Cloudy,High,44.5,1
+Vistara,CCU,21,6,457,Rain,High,29.2,1
+SpiceJet,DEL,14,2,727,Clear,Medium,5.8,0
+Vistara,DEL,16,4,1894,Rain,High,4.6,0
+IndiGo,DEL,8,3,1361,Clear,Low,4.6,0
+SpiceJet,DEL,11,0,1089,Clear,Medium,0.8,0
+Air India,DEL,18,1,276,Clear,Medium,6.5,0
+Air India,BLR,21,5,1776,Clear,High,6.1,0
+Air India,BOM,6,4,1157,Clear,Medium,5.8,0
+Vistara,BLR,6,3,1313,Clear,Medium,2.6,0
+Vistara,CCU,18,5,1895,Clear,Low,34.8,1
+IndiGo,BLR,13,4,1346,Cloudy,Medium,0.8,0
+SpiceJet,BLR,21,2,2059,Clear,Low,18.2,1
+SpiceJet,BOM,6,2,1341,Clear,High,6.8,0
+IndiGo,DEL,11,6,917,Clear,Low,0.2,0
+IndiGo,BOM,5,6,2049,Clear,Medium,16.7,1
+IndiGo,CCU,18,0,1502,Cloudy,Medium,35.6,1
+SpiceJet,BLR,21,5,1732,Rain,Medium,8.8,0
+Air India,DEL,7,0,692,Cloudy,Medium,5.4,0
+Vistara,BOM,11,6,1558,Cloudy,Medium,6.6,0
+Air India,HYD,21,4,1342,Clear,Medium,21.3,1
+Vistara,BLR,5,4,455,Storm,Medium,15.9,1
+IndiGo,BLR,23,4,745,Clear,High,34.2,1
+SpiceJet,CCU,21,4,2027,Clear,Medium,10.5,0
+IndiGo,BLR,7,1,1364,Clear,Medium,5.1,0
+Air India,BLR,7,5,1759,Clear,High,4.6,0
+SpiceJet,DEL,18,3,584,Rain,Medium,47.9,1
+Vistara,DEL,5,3,674,Clear,High,23.8,1
+SpiceJet,CCU,14,2,2085,Clear,High,5.0,0
+IndiGo,BLR,6,0,1069,Clear,High,17.2,1
+IndiGo,BOM,15,3,1979,Storm,Medium,3.2,0
+IndiGo,BLR,11,2,1826,Rain,Medium,1.5,0
+IndiGo,DEL,18,4,906,Rain,Medium,5.7,0
+SpiceJet,HYD,21,2,2101,Rain,Medium,58.2,1
+SpiceJet,DEL,14,6,1764,Rain,High,23.6,1
+SpiceJet,HYD,17,4,498,Clear,Medium,2.3,0
+Vistara,BLR,16,3,436,Clear,High,4.5,0
+SpiceJet,DEL,23,4,496,Clear,Medium,24.7,1
+SpiceJet,DEL,9,4,1693,Clear,Low,2.0,0
+IndiGo,HYD,9,4,529,Cloudy,Medium,2.0,0
+IndiGo,DEL,12,4,800,Clear,High,0.7,0
+Air India,DEL,18,6,1097,Clear,Medium,11.3,0
+Vistara,HYD,21,2,514,Cloudy,High,26.6,1
+IndiGo,BOM,10,3,894,Clear,Medium,37.7,1
+Air India,BOM,7,1,1572,Clear,High,1.3,0
+SpiceJet,DEL,16,3,2145,Clear,Medium,6.5,0
+IndiGo,HYD,16,6,1166,Cloudy,High,3.6,0
+IndiGo,BOM,12,4,1706,Clear,Medium,22.7,1
+Vistara,DEL,8,1,1283,Clear,Medium,7.2,0
+SpiceJet,BOM,21,6,1159,Clear,High,38.3,1
+IndiGo,DEL,21,5,1265,Cloudy,Low,4.3,0
+Vistara,BOM,19,3,2119,Clear,Medium,74.2,1
+IndiGo,DEL,16,1,365,Clear,High,1.5,0
+Vistara,DEL,9,2,1251,Rain,Medium,1.2,0
+IndiGo,BOM,12,5,350,Rain,High,17.6,1
+Air India,HYD,6,4,1956,Clear,Medium,21.2,1
+IndiGo,DEL,9,1,1422,Clear,High,1.6,0
+IndiGo,DEL,13,1,342,Clear,Medium,35.0,1
+Vistara,CCU,13,6,1466,Cloudy,Medium,11.3,0
+IndiGo,CCU,6,3,1099,Clear,High,0.2,0
+IndiGo,BLR,23,4,341,Rain,Medium,10.4,0
+IndiGo,DEL,10,2,2157,Rain,Low,63.5,1
+SpiceJet,BOM,14,0,987,Cloudy,Medium,0.5,0
+SpiceJet,DEL,13,2,296,Clear,Medium,2.4,0
+Vistara,DEL,13,4,1445,Rain,High,86.3,1
+IndiGo,BOM,21,2,981,Cloudy,Medium,66.5,1
+IndiGo,BLR,19,4,1530,Rain,High,68.7,1
+IndiGo,BOM,21,3,566,Clear,High,15.9,1
+Air India,BLR,12,2,1865,Cloudy,Medium,0.9,0
+Vistara,BOM,10,1,1069,Rain,Medium,1.2,0
+SpiceJet,BOM,13,1,1070,Storm,Medium,21.2,1
+Air India,HYD,15,1,1817,Cloudy,Low,1.7,0
+IndiGo,HYD,11,5,1319,Clear,Medium,1.4,0
+Vistara,BOM,13,2,252,Clear,Medium,1.5,0
+Air India,BLR,7,5,1378,Cloudy,High,20.4,1
+IndiGo,DEL,16,2,1509,Rain,Medium,40.8,1
+IndiGo,DEL,18,2,858,Cloudy,Low,1.3,0
+IndiGo,HYD,15,6,602,Clear,Medium,1.8,0
+IndiGo,DEL,21,6,354,Clear,High,5.8,0
+IndiGo,BOM,23,2,1900,Cloudy,Medium,31.2,1
+Air India,BOM,22,1,258,Rain,Medium,8.6,0
+Air India,DEL,6,5,1387,Clear,High,2.1,0
+IndiGo,DEL,21,0,1880,Clear,Low,5.8,0
+Air India,BOM,11,3,936,Rain,Medium,6.0,0
+Vistara,CCU,13,4,640,Clear,Medium,33.8,1
+SpiceJet,BLR,12,4,1644,Clear,Medium,4.0,0
+Air India,BOM,10,0,1478,Clear,High,2.9,0
+IndiGo,DEL,21,0,279,Clear,Low,0.2,0
+Vistara,BLR,17,1,1375,Clear,High,0.4,0
+IndiGo,DEL,23,0,250,Cloudy,Medium,3.2,0
+IndiGo,BLR,23,3,1029,Cloudy,High,0.1,0
+Vistara,HYD,12,6,842,Cloudy,High,2.8,0
+Air India,BOM,18,2,1875,Cloudy,High,30.6,1
+SpiceJet,BOM,14,3,2155,Clear,Low,0.7,0
+Air India,DEL,14,1,1611,Clear,Medium,2.8,0
+Air India,DEL,19,0,1682,Clear,High,2.3,0
+IndiGo,BOM,18,4,294,Clear,Medium,38.7,1
+IndiGo,CCU,22,1,374,Cloudy,Medium,58.2,1
+IndiGo,DEL,19,3,1764,Clear,High,6.6,0
+IndiGo,BLR,16,4,1085,Cloudy,High,7.2,0
+Vistara,BLR,22,5,1238,Clear,Medium,11.4,0
+IndiGo,DEL,6,1,1599,Clear,High,1.1,0
+Air India,DEL,19,4,926,Clear,Low,20.8,1
+SpiceJet,BOM,12,6,1579,Clear,High,26.7,1
+SpiceJet,BLR,13,3,1667,Cloudy,High,2.9,0
+Air India,BOM,19,0,718,Rain,Low,32.4,1
+Air India,HYD,10,1,1587,Clear,Low,1.6,0
+Vistara,HYD,21,5,580,Cloudy,High,91.4,1
+SpiceJet,HYD,14,5,855,Rain,Medium,39.7,1
+SpiceJet,CCU,11,2,1771,Clear,Low,1.7,0
+Vistara,HYD,11,1,2166,Clear,Medium,31.5,1
+SpiceJet,HYD,12,2,376,Clear,Medium,9.6,0
+IndiGo,HYD,22,1,1514,Clear,Medium,15.0,0
+Air India,HYD,6,5,1361,Rain,High,14.3,0
+IndiGo,HYD,14,5,1431,Clear,Medium,0.2,0
+Air India,CCU,20,0,1784,Clear,Medium,1.3,0
+Vistara,BOM,13,5,386,Cloudy,Low,0.1,0
+Air India,BLR,15,5,1691,Clear,Medium,14.7,0
+Air India,BOM,11,4,794,Cloudy,Medium,3.8,0
+IndiGo,HYD,7,6,550,Clear,High,5.7,0
+Vistara,BOM,17,0,1121,Clear,High,2.2,0
+IndiGo,HYD,22,4,302,Clear,Medium,54.1,1
+IndiGo,HYD,14,0,1479,Clear,High,7.8,0
+IndiGo,CCU,13,6,1352,Clear,Low,2.8,0
+IndiGo,DEL,7,3,1249,Cloudy,Medium,2.9,0
+Air India,BLR,22,0,309,Cloudy,High,33.7,1
+Air India,HYD,21,5,1737,Cloudy,Medium,45.7,1
+IndiGo,CCU,22,5,318,Clear,High,2.7,0
+IndiGo,CCU,11,3,762,Storm,Low,17.7,1
+IndiGo,BLR,16,2,1021,Clear,High,10.5,0
+IndiGo,BLR,13,0,1619,Rain,Low,39.0,1
+IndiGo,DEL,9,6,1045,Cloudy,Low,3.0,0
+SpiceJet,CCU,8,1,1842,Cloudy,Medium,1.0,0
+IndiGo,DEL,12,5,2072,Clear,High,21.2,1
+IndiGo,HYD,15,4,1741,Cloudy,Medium,2.7,0
+IndiGo,HYD,7,4,325,Cloudy,Medium,0.2,0
+IndiGo,BOM,18,4,1753,Clear,Low,1.1,0
+IndiGo,DEL,13,6,652,Rain,Low,2.7,0
+IndiGo,DEL,21,0,1982,Clear,Low,0.2,0
+Vistara,HYD,10,6,2158,Clear,High,3.7,0
+IndiGo,BOM,5,0,414,Cloudy,Low,4.3,0
+Air India,DEL,10,6,442,Rain,Medium,34.1,1
+Air India,BLR,23,1,1609,Clear,Medium,3.3,0
+IndiGo,DEL,11,5,529,Clear,Medium,1.2,0
+Air India,HYD,18,0,2138,Clear,Medium,0.2,0
+SpiceJet,BOM,21,3,1303,Clear,Low,0.2,0
+SpiceJet,DEL,10,3,1368,Clear,Medium,20.0,1
+IndiGo,DEL,17,6,1927,Clear,Medium,2.2,0
+IndiGo,BOM,8,0,673,Rain,Low,67.8,1
+IndiGo,BOM,11,0,1333,Clear,Medium,13.9,0
+Air India,HYD,10,4,2197,Clear,Low,1.6,0
+SpiceJet,BOM,17,0,293,Clear,High,43.6,1
+IndiGo,BOM,21,5,590,Clear,High,0.5,0
+IndiGo,DEL,9,0,534,Clear,Low,9.6,0
+Vistara,DEL,10,6,904,Clear,Medium,0.1,0
+IndiGo,CCU,20,3,503,Clear,Medium,11.9,0
+Air India,DEL,13,6,585,Clear,High,0.8,0
+SpiceJet,CCU,14,0,1912,Cloudy,Medium,12.8,0
+IndiGo,BOM,18,1,1155,Rain,Medium,0.2,0
+IndiGo,DEL,7,3,948,Clear,Low,3.9,0
+IndiGo,DEL,21,0,1066,Clear,Low,8.1,0
+Vistara,DEL,11,0,2142,Clear,Medium,8.3,0
+IndiGo,HYD,17,2,1207,Clear,Medium,3.9,0
+IndiGo,BOM,13,5,1164,Cloudy,High,3.4,0
+IndiGo,BOM,19,4,2059,Cloudy,High,0.3,0
+IndiGo,BLR,16,0,322,Clear,Medium,6.3,0
+Air India,BLR,8,0,1182,Clear,Medium,7.4,0
+IndiGo,CCU,8,4,1709,Clear,High,2.7,0
+Air India,CCU,21,2,1253,Clear,High,3.2,0
+Air India,BLR,14,5,1943,Storm,High,56.3,1
+SpiceJet,HYD,10,2,1979,Clear,High,0.4,0
+IndiGo,HYD,7,2,905,Clear,Medium,4.0,0
+Vistara,BOM,7,1,1844,Clear,Medium,6.1,0
+Air India,BLR,22,1,725,Clear,Medium,51.4,1
+IndiGo,DEL,23,4,717,Clear,Low,0.2,0
+SpiceJet,HYD,12,3,2156,Clear,Medium,1.0,0
+Vistara,CCU,8,4,275,Clear,Medium,1.2,0
+IndiGo,DEL,12,0,938,Clear,Medium,0.9,0
+Vistara,HYD,7,3,1477,Cloudy,Low,64.1,1
+Air India,CCU,15,3,1056,Clear,Medium,30.1,1
+Air India,DEL,16,6,1897,Clear,Medium,2.7,0
+Vistara,BLR,23,2,740,Rain,Medium,48.6,1
+IndiGo,CCU,11,0,1328,Clear,Low,1.9,0
+SpiceJet,CCU,8,4,494,Storm,Medium,2.6,0
+IndiGo,DEL,7,1,661,Rain,Low,52.3,1
+SpiceJet,BOM,12,6,588,Clear,Medium,4.0,0
+Air India,BLR,16,2,1695,Clear,Medium,9.2,0
+IndiGo,DEL,6,5,645,Rain,High,42.4,1
+IndiGo,BOM,19,4,1555,Clear,Medium,0.7,0
+IndiGo,DEL,13,3,923,Clear,Medium,92.5,1
+IndiGo,DEL,20,4,1351,Cloudy,High,35.2,1
+IndiGo,BLR,13,1,1954,Clear,Medium,5.8,0
+IndiGo,BLR,7,0,1933,Rain,High,10.9,0
+IndiGo,BLR,5,5,271,Cloudy,Low,1.2,0
+IndiGo,HYD,15,6,1779,Rain,Medium,9.8,0
+SpiceJet,BOM,15,6,2113,Cloudy,Low,10.0,0
+SpiceJet,DEL,20,2,1552,Cloudy,Medium,0.7,0
+SpiceJet,DEL,21,2,615,Clear,High,8.7,0
+IndiGo,DEL,8,2,1546,Storm,Medium,50.2,1
+Vistara,BOM,10,4,1490,Storm,Medium,43.2,1
+Air India,DEL,8,4,1541,Rain,Medium,1.8,0
+IndiGo,DEL,7,5,1086,Rain,High,17.2,1
+IndiGo,DEL,5,6,1274,Cloudy,Medium,31.3,1
+SpiceJet,BLR,6,2,1521,Clear,Medium,0.4,0
+IndiGo,BLR,14,4,1154,Rain,High,19.4,1
+Air India,CCU,7,3,1758,Clear,Medium,50.0,1
+Vistara,HYD,8,6,1633,Clear,Medium,36.2,1
+IndiGo,BLR,7,2,841,Clear,Low,1.1,0
+IndiGo,DEL,18,1,1440,Cloudy,Low,8.1,0
+Vistara,BLR,17,2,1725,Cloudy,High,4.1,0
+Air India,DEL,23,4,1205,Clear,Medium,30.7,1
+IndiGo,BOM,7,6,1644,Clear,High,12.3,0
+Vistara,BOM,8,5,496,Clear,Low,21.3,1
+Vistara,BOM,13,0,1003,Clear,Medium,0.5,0
+Air India,DEL,17,3,1618,Clear,Medium,1.8,0
+Air India,BLR,7,1,1995,Cloudy,Medium,0.3,0
+IndiGo,HYD,9,2,1509,Clear,Medium,31.7,1
+IndiGo,HYD,13,6,1544,Clear,Medium,6.0,0
+Air India,BLR,5,6,917,Clear,Medium,1.0,0
+IndiGo,BLR,12,1,1616,Clear,High,25.7,1
+Air India,DEL,19,0,944,Rain,Medium,3.5,0
+SpiceJet,HYD,15,4,351,Clear,Medium,8.5,0
+IndiGo,BLR,13,2,731,Clear,Medium,0.0,0
+Air India,DEL,14,3,1441,Cloudy,Medium,10.7,0
+IndiGo,BOM,22,6,2125,Clear,Low,2.5,0
+Vistara,CCU,14,6,1216,Rain,High,0.5,0
+IndiGo,BLR,15,6,1927,Storm,Low,6.5,0
+Air India,BOM,22,5,1767,Cloudy,Low,5.5,0
+Air India,BLR,7,6,1344,Storm,Medium,0.3,0
+IndiGo,BOM,6,5,1818,Clear,Low,1.9,0
+SpiceJet,BOM,13,6,1033,Clear,Low,75.0,1
+SpiceJet,BOM,11,3,1113,Clear,Low,1.0,0
+Air India,BOM,8,0,1686,Clear,Low,1.1,0
+SpiceJet,BLR,7,5,1495,Clear,Medium,35.1,1
+Vistara,DEL,21,6,1279,Clear,High,9.3,0
+IndiGo,HYD,16,2,1094,Clear,Medium,6.7,0
+Air India,BOM,18,2,2152,Clear,Medium,0.3,0
+IndiGo,BLR,7,4,378,Cloudy,Medium,0.6,0
+SpiceJet,BLR,11,4,357,Clear,Medium,5.3,0
+Air India,BLR,16,4,1184,Clear,Medium,6.0,0
+IndiGo,BLR,15,2,316,Clear,Medium,1.7,0
+IndiGo,CCU,18,5,914,Cloudy,Medium,0.6,0
+Vistara,BOM,17,5,1358,Clear,Medium,1.9,0
+IndiGo,HYD,12,6,1040,Cloudy,Low,0.1,0
+SpiceJet,BLR,19,4,646,Clear,High,1.8,0
+IndiGo,DEL,9,0,805,Clear,High,2.3,0
+Vistara,BOM,6,5,1428,Storm,High,76.3,1
+IndiGo,BOM,22,0,2105,Clear,Low,0.7,0
+IndiGo,DEL,5,1,1773,Clear,High,3.7,0
+Vistara,BOM,10,1,1317,Clear,Medium,6.6,0
+Vistara,BOM,7,1,519,Clear,Low,2.0,0
+IndiGo,BLR,9,5,723,Clear,High,6.6,0
+Air India,DEL,12,3,1109,Clear,High,30.6,1
+SpiceJet,HYD,7,1,731,Clear,Low,0.7,0
+Vistara,BOM,13,0,1592,Rain,High,7.8,0
+IndiGo,BLR,22,1,964,Clear,Low,5.5,0
+Air India,DEL,7,4,1876,Clear,Medium,58.7,1
+SpiceJet,BOM,22,5,774,Rain,Low,25.2,1
+SpiceJet,DEL,12,2,1217,Clear,Low,1.5,0
+SpiceJet,BLR,16,0,1643,Rain,High,1.7,0
+Air India,BOM,13,3,651,Clear,Medium,3.4,0
+IndiGo,CCU,11,5,1734,Cloudy,Medium,0.1,0
+Vistara,BOM,7,0,1392,Rain,High,2.6,0
+Vistara,BLR,16,5,1512,Clear,High,26.2,1
+SpiceJet,DEL,22,1,1136,Rain,High,17.3,1
+IndiGo,BLR,14,1,2073,Cloudy,High,1.9,0
+IndiGo,BOM,16,4,1755,Rain,High,15.2,1
+SpiceJet,BOM,17,0,624,Clear,Medium,4.1,0
+IndiGo,DEL,12,2,1333,Clear,Medium,2.6,0
+Vistara,DEL,7,0,2011,Clear,High,18.9,1
+IndiGo,DEL,14,1,794,Storm,Low,1.1,0
+SpiceJet,CCU,21,5,1296,Clear,Low,3.3,0
+Vistara,BOM,10,1,1721,Clear,Medium,1.6,0
+IndiGo,DEL,21,0,782,Rain,Medium,68.8,1
+IndiGo,CCU,21,1,1259,Clear,Medium,29.7,1
+Air India,DEL,9,0,1328,Cloudy,High,43.3,1
+Air India,BOM,15,4,596,Clear,Medium,3.0,0
+IndiGo,BLR,19,6,596,Cloudy,Medium,22.3,1
+Air India,CCU,14,1,1347,Clear,Medium,8.0,0
+Vistara,BLR,18,5,598,Clear,Medium,34.6,1
+Air India,BOM,22,2,2099,Clear,Low,37.4,1
+IndiGo,CCU,16,0,1271,Clear,Low,9.7,0
+IndiGo,DEL,20,4,1625,Clear,Medium,9.9,0
+IndiGo,CCU,20,1,1023,Clear,Medium,20.9,1
+IndiGo,HYD,20,3,832,Cloudy,Medium,43.3,1
+IndiGo,CCU,21,3,1198,Clear,Medium,1.6,0
+SpiceJet,DEL,9,4,1636,Clear,Low,49.9,1
+IndiGo,DEL,5,0,1025,Clear,Medium,3.9,0
+Vistara,BLR,7,1,801,Clear,Medium,3.3,0
+IndiGo,BOM,9,5,530,Cloudy,Medium,1.9,0
+IndiGo,BLR,18,6,1308,Clear,High,2.3,0
+SpiceJet,CCU,14,0,1575,Rain,Medium,2.9,0
+Vistara,BLR,13,2,1276,Cloudy,Low,27.0,1
+IndiGo,BOM,5,6,747,Rain,Medium,1.4,0
+IndiGo,BOM,17,2,732,Cloudy,Low,17.9,1
+IndiGo,DEL,11,3,985,Clear,Low,0.6,0
+Air India,DEL,19,6,928,Storm,Medium,28.5,1
+Air India,DEL,7,6,647,Rain,Low,18.4,1
+IndiGo,HYD,10,4,2087,Cloudy,Medium,18.2,1
+IndiGo,BLR,6,4,893,Clear,High,4.9,0
+Air India,BLR,10,4,738,Clear,Medium,4.3,0
+Vistara,BOM,22,1,1432,Cloudy,High,1.6,0
+Air India,BLR,14,6,1812,Clear,High,0.6,0
+Air India,HYD,13,0,1156,Cloudy,Medium,0.8,0
+IndiGo,CCU,10,0,1551,Clear,Medium,2.5,0
+IndiGo,BLR,10,4,435,Clear,Medium,89.3,1
+IndiGo,HYD,17,5,1288,Clear,Medium,42.3,1
+SpiceJet,BOM,23,5,379,Clear,Medium,31.4,1
+Vistara,BOM,19,4,518,Clear,Low,58.4,1
+Vistara,HYD,19,2,1404,Rain,Low,3.4,0
+Vistara,BOM,13,2,648,Cloudy,High,5.2,0
+Vistara,BOM,6,2,321,Rain,Low,2.9,0
+Vistara,BOM,18,1,599,Cloudy,Medium,0.9,0
+IndiGo,BOM,20,2,1757,Cloudy,High,1.1,0
+IndiGo,BLR,14,0,1394,Clear,Medium,7.0,0
+IndiGo,BLR,6,2,994,Rain,Medium,1.9,0
+Air India,BOM,18,6,2148,Rain,Low,2.1,0
+IndiGo,DEL,22,4,1002,Cloudy,High,8.6,0
+SpiceJet,HYD,9,0,1960,Clear,Medium,5.3,0
+Air India,BOM,8,2,922,Cloudy,Medium,0.3,0
+Air India,CCU,19,1,299,Clear,High,4.7,0
+IndiGo,DEL,11,1,464,Clear,Low,32.9,1
+IndiGo,BLR,18,4,783,Cloudy,Medium,58.8,1
+IndiGo,BLR,18,6,613,Rain,Low,1.0,0
+Vistara,HYD,10,4,556,Clear,Low,4.5,0
+Air India,DEL,5,3,997,Clear,Medium,1.4,0
+SpiceJet,CCU,15,1,2152,Rain,Medium,1.4,0
+IndiGo,BLR,12,1,640,Clear,Medium,10.8,0
+IndiGo,BLR,21,5,709,Clear,Medium,7.0,0
+IndiGo,BOM,11,4,2190,Cloudy,High,0.3,0
+SpiceJet,DEL,9,3,642,Rain,High,12.4,0
+SpiceJet,BOM,21,4,1868,Clear,Low,4.9,0
+IndiGo,DEL,18,5,1460,Clear,High,17.7,1
+Vistara,BOM,16,5,2058,Clear,Low,0.8,0
+IndiGo,BLR,23,0,1334,Clear,Medium,5.0,0
+Vistara,BOM,19,2,1407,Cloudy,Medium,4.4,0
+IndiGo,DEL,21,0,690,Rain,Medium,26.9,1
+IndiGo,DEL,20,2,1371,Clear,Low,3.1,0
+SpiceJet,DEL,12,4,1557,Clear,Medium,0.9,0
+IndiGo,DEL,6,1,2174,Clear,Low,4.3,0
+IndiGo,BLR,16,1,439,Clear,Low,14.4,0
+Air India,DEL,19,3,555,Clear,Medium,12.8,0
+IndiGo,CCU,23,3,287,Clear,Medium,6.8,0
+SpiceJet,DEL,17,4,1791,Rain,Medium,49.2,1
+Vistara,DEL,15,0,410,Clear,Medium,5.7,0
+Vistara,HYD,15,1,2035,Cloudy,Medium,2.3,0
+IndiGo,BOM,7,5,961,Clear,Medium,5.3,0
+Air India,BOM,5,4,812,Rain,High,14.8,0
+IndiGo,CCU,5,6,2151,Storm,High,51.7,1
+IndiGo,CCU,22,5,1654,Clear,Low,26.2,1
+IndiGo,BLR,20,5,1317,Clear,Medium,0.5,0
+Vistara,DEL,9,3,1983,Cloudy,Medium,2.9,0
+Vistara,BLR,13,6,1721,Clear,Low,32.8,1
+SpiceJet,CCU,14,2,1493,Clear,Medium,8.1,0
+Air India,CCU,9,6,876,Clear,Medium,5.4,0
+Air India,DEL,13,2,2172,Rain,Medium,33.0,1
+Air India,BOM,11,3,1652,Clear,Medium,1.1,0
+Air India,BOM,18,4,2093,Clear,Medium,55.7,1
+Air India,DEL,19,2,2134,Clear,Medium,5.2,0
+IndiGo,BLR,6,1,1321,Cloudy,Medium,41.5,1
+IndiGo,DEL,13,6,947,Clear,Medium,11.6,0
+Vistara,BOM,23,3,2096,Rain,High,0.3,0
+Air India,DEL,21,6,2198,Cloudy,Medium,4.1,0
+Vistara,BOM,20,2,487,Clear,Low,2.9,0
+IndiGo,DEL,18,6,1494,Clear,Low,1.6,0
+Air India,BOM,5,4,1424,Rain,Medium,29.2,1
+IndiGo,DEL,23,5,1709,Cloudy,High,2.6,0
+IndiGo,CCU,18,5,2152,Clear,Medium,33.4,1
+IndiGo,DEL,21,1,741,Clear,Low,3.6,0
+IndiGo,BLR,22,5,2152,Clear,Low,0.2,0
+Vistara,DEL,9,6,1504,Clear,Low,3.6,0
+IndiGo,DEL,5,4,410,Clear,Medium,7.5,0
+Air India,DEL,17,6,1246,Clear,High,39.9,1
+Air India,DEL,13,5,510,Clear,Medium,3.4,0
+IndiGo,DEL,5,4,2114,Rain,High,7.6,0
+Air India,BOM,10,3,1738,Rain,Low,4.0,0
+IndiGo,BLR,23,6,2014,Rain,Medium,22.7,1
+Vistara,DEL,11,1,1424,Cloudy,High,1.9,0
+SpiceJet,BOM,9,3,1023,Cloudy,Medium,2.3,0
+SpiceJet,BLR,17,5,1085,Clear,High,5.5,0
+Air India,DEL,17,6,2096,Cloudy,Medium,6.1,0
+IndiGo,BOM,11,1,545,Clear,Medium,32.0,1
+Vistara,DEL,21,0,1975,Clear,Medium,1.2,0
+IndiGo,DEL,16,2,1072,Storm,Low,36.7,1
+IndiGo,BOM,8,6,1401,Rain,High,1.7,0
+IndiGo,CCU,11,3,1550,Clear,Medium,6.7,0
+SpiceJet,CCU,21,0,410,Cloudy,Low,47.1,1
+Air India,CCU,6,0,539,Clear,High,41.6,1
+SpiceJet,BOM,5,2,563,Clear,Medium,5.2,0
+SpiceJet,DEL,17,2,1768,Clear,High,35.3,1
+IndiGo,BOM,13,0,399,Clear,High,9.6,0
+Vistara,DEL,9,3,1441,Cloudy,Medium,6.6,0
+Air India,DEL,13,3,460,Clear,Medium,3.9,0
+Air India,DEL,8,1,1747,Clear,High,77.2,1
+IndiGo,BOM,12,1,2155,Storm,Low,78.2,1
+Vistara,BOM,9,4,1057,Clear,Medium,0.1,0
+IndiGo,DEL,16,6,663,Clear,High,2.5,0
+IndiGo,BLR,17,6,1117,Clear,Low,0.6,0
+Air India,BOM,22,3,1597,Clear,High,40.2,1
+IndiGo,HYD,6,0,1668,Clear,Medium,3.3,0
+IndiGo,DEL,11,6,1491,Cloudy,High,3.9,0
+Air India,BLR,10,6,1384,Rain,Medium,0.4,0
+IndiGo,DEL,16,1,1480,Clear,Medium,7.5,0
+Vistara,BOM,15,2,673,Clear,High,5.7,0
+IndiGo,DEL,21,0,653,Clear,Low,1.6,0
+SpiceJet,DEL,22,5,2065,Rain,Medium,6.1,0
+Air India,BLR,19,5,1379,Clear,High,0.0,0
+Air India,DEL,8,0,1929,Clear,High,27.1,1
+Air India,DEL,5,4,1469,Storm,High,29.4,1
+Air India,CCU,22,2,1137,Cloudy,Medium,2.0,0
+Vistara,DEL,22,3,1362,Clear,Medium,9.2,0
+IndiGo,BLR,9,1,1598,Clear,Medium,5.4,0
+IndiGo,BLR,5,5,613,Clear,Medium,11.0,0
+SpiceJet,DEL,17,2,1151,Storm,Medium,11.9,0
+SpiceJet,BOM,16,5,1659,Clear,Low,1.9,0
+IndiGo,DEL,21,1,419,Clear,Low,0.6,0
+Air India,HYD,15,4,392,Cloudy,Medium,11.2,0
+Vistara,DEL,19,2,562,Clear,Medium,0.3,0
+SpiceJet,DEL,19,6,1402,Clear,Medium,3.4,0
+Vistara,BOM,5,3,714,Rain,Low,1.1,0
+Air India,CCU,7,5,1100,Clear,High,6.2,0
+Air India,HYD,19,0,510,Rain,High,2.7,0
+IndiGo,CCU,8,4,738,Rain,Medium,0.2,0
+Vistara,BLR,8,0,284,Clear,High,13.6,0
+IndiGo,BLR,19,2,1824,Cloudy,High,41.1,1
+SpiceJet,BOM,8,1,1159,Rain,Low,5.9,0
+IndiGo,CCU,7,0,592,Cloudy,Low,1.6,0
+Air India,BOM,5,4,1276,Cloudy,Low,4.8,0
+SpiceJet,BOM,13,1,2069,Clear,Low,7.9,0
+Air India,BLR,17,3,1858,Clear,Medium,2.4,0
+Vistara,BLR,18,5,1974,Cloudy,Medium,2.5,0
+IndiGo,DEL,22,1,1041,Clear,High,3.0,0
+Air India,BOM,17,4,953,Clear,Medium,37.3,1
+IndiGo,BOM,19,2,866,Clear,Medium,22.4,1
+IndiGo,HYD,9,2,845,Clear,High,5.2,0
+Air India,BOM,11,4,2043,Rain,High,57.5,1
+IndiGo,HYD,10,4,518,Rain,High,19.0,1
+IndiGo,BOM,6,4,1910,Rain,High,5.3,0
+Air India,HYD,23,1,2036,Clear,High,1.3,0
+Air India,DEL,9,4,1895,Clear,Medium,0.7,0
+Air India,CCU,13,1,1473,Rain,High,1.2,0
+IndiGo,BOM,11,1,1918,Clear,Low,2.1,0
+IndiGo,DEL,5,6,311,Cloudy,Medium,2.8,0
+IndiGo,DEL,22,0,1843,Cloudy,Medium,1.6,0
+SpiceJet,DEL,9,2,1246,Clear,Low,1.8,0
+Vistara,BOM,6,3,2118,Clear,Low,4.1,0
+IndiGo,BLR,11,1,417,Cloudy,Low,1.1,0
+Air India,CCU,7,5,2063,Clear,Medium,5.8,0
+IndiGo,BLR,23,3,1368,Rain,Low,0.9,0
+IndiGo,BLR,8,5,452,Cloudy,Medium,2.8,0
+IndiGo,BOM,10,2,1242,Clear,High,2.6,0
+IndiGo,HYD,10,6,322,Cloudy,Medium,9.2,0
+SpiceJet,HYD,5,5,411,Clear,Medium,2.3,0
+Vistara,BOM,5,2,1286,Clear,Low,12.5,0
+IndiGo,CCU,14,6,1840,Storm,High,5.3,0
+Air India,BOM,9,6,460,Cloudy,Low,1.5,0
+SpiceJet,HYD,6,4,761,Cloudy,Medium,8.5,0
+Vistara,CCU,10,0,1013,Rain,Medium,1.5,0
+Air India,BLR,10,4,1305,Clear,High,47.5,1
+IndiGo,DEL,13,4,251,Clear,High,67.2,1
+Air India,BLR,23,2,1496,Clear,High,1.8,0
+IndiGo,DEL,10,1,1220,Clear,Medium,0.3,0
+Vistara,HYD,18,3,2126,Clear,Medium,2.0,0
+IndiGo,BOM,19,5,837,Clear,Medium,2.0,0
+SpiceJet,BLR,5,2,1212,Cloudy,Low,0.8,0
+IndiGo,CCU,14,3,409,Clear,Medium,2.7,0
+IndiGo,DEL,13,0,2038,Cloudy,High,24.6,1
+Vistara,BOM,14,4,1876,Rain,High,4.1,0
+Air India,BLR,8,6,941,Storm,Medium,0.6,0
+Air India,BOM,13,5,1147,Clear,Low,0.7,0
+Vistara,DEL,7,3,1922,Rain,Low,42.0,1
+Vistara,DEL,22,0,826,Rain,Medium,33.2,1
+IndiGo,BOM,16,3,709,Clear,Low,3.6,0
+Air India,BLR,5,6,721,Clear,Medium,51.7,1
+Air India,BLR,14,0,1629,Clear,Low,1.1,0
+Air India,DEL,22,1,661,Cloudy,Low,9.1,0
+IndiGo,BOM,19,5,422,Cloudy,Medium,2.8,0
+IndiGo,BOM,10,3,572,Clear,High,1.4,0
+Vistara,DEL,21,1,2172,Cloudy,Medium,67.4,1
+Vistara,HYD,8,0,1952,Clear,Medium,5.0,0
+SpiceJet,BOM,9,2,2110,Clear,Medium,0.8,0
+Vistara,BLR,7,4,790,Rain,High,8.4,0
+SpiceJet,CCU,22,5,1112,Storm,Medium,2.5,0
+SpiceJet,BLR,18,6,1207,Rain,Medium,41.5,1
+SpiceJet,BLR,14,3,1271,Clear,Medium,2.0,0
+Air India,DEL,17,2,302,Clear,Medium,0.8,0
+Air India,DEL,9,6,1415,Clear,Medium,2.9,0
+IndiGo,DEL,6,5,325,Clear,High,19.4,1
+Air India,HYD,21,1,786,Clear,High,0.1,0
+IndiGo,HYD,23,4,820,Rain,High,20.1,1
+IndiGo,DEL,5,5,1565,Cloudy,High,3.7,0
+Air India,DEL,5,1,1998,Clear,Low,29.5,1
+IndiGo,BOM,15,6,1612,Clear,Medium,0.6,0
+IndiGo,BLR,5,2,1099,Clear,Low,0.7,0
+SpiceJet,BLR,18,3,1273,Clear,Medium,39.8,1
+Vistara,BLR,22,3,1249,Cloudy,Medium,13.7,0
+IndiGo,CCU,10,4,538,Clear,Medium,2.1,0
+IndiGo,BOM,10,6,2116,Rain,Medium,0.2,0
+IndiGo,BLR,21,2,2042,Clear,High,0.8,0
+SpiceJet,BLR,11,2,718,Clear,Medium,3.1,0
+SpiceJet,BOM,9,5,474,Storm,High,57.8,1
+IndiGo,CCU,6,6,571,Clear,High,0.4,0
+SpiceJet,DEL,20,6,1476,Clear,High,2.2,0
+IndiGo,BLR,22,5,307,Cloudy,Low,37.8,1
+IndiGo,HYD,6,4,451,Clear,Medium,3.3,0
+Vistara,CCU,20,5,1514,Clear,Medium,3.4,0
+IndiGo,BOM,8,6,534,Clear,High,4.5,0
+IndiGo,BOM,7,0,384,Clear,Low,5.2,0
+Air India,HYD,12,4,290,Clear,Medium,1.0,0
+Air India,HYD,13,0,1626,Clear,Medium,6.1,0
+Vistara,BOM,21,4,958,Rain,Medium,1.7,0
+Vistara,HYD,18,2,804,Rain,High,14.9,0
+IndiGo,DEL,7,2,1497,Clear,Low,5.5,0
+IndiGo,BLR,16,6,582,Clear,Medium,21.0,1
+SpiceJet,HYD,21,4,1267,Clear,Medium,2.1,0
+IndiGo,BOM,17,3,1193,Clear,Medium,80.2,1
+Vistara,BOM,9,6,1565,Clear,Low,2.3,0
+Air India,CCU,7,0,1466,Rain,Medium,1.3,0
+IndiGo,HYD,13,4,1566,Clear,Medium,2.3,0
+SpiceJet,CCU,13,1,665,Clear,High,55.5,1
+IndiGo,BOM,11,1,523,Cloudy,Medium,3.1,0
+Air India,CCU,7,1,1290,Rain,High,9.4,0
+Air India,DEL,7,3,361,Clear,Low,5.3,0
+Air India,BOM,15,4,1135,Clear,High,4.3,0
+SpiceJet,BOM,22,5,1469,Storm,Medium,0.7,0
+Air India,HYD,16,3,1850,Clear,Medium,30.3,1
+Vistara,CCU,13,6,1523,Cloudy,Medium,47.9,1
+Vistara,HYD,22,2,2189,Cloudy,Low,2.2,0
+Air India,BLR,18,1,1335,Clear,Low,36.1,1
+IndiGo,BOM,18,0,1120,Clear,High,2.1,0
+SpiceJet,BOM,15,0,729,Clear,High,59.9,1
+Vistara,BOM,19,3,1562,Clear,Low,90.7,1
+IndiGo,DEL,14,2,1830,Clear,Medium,2.7,0
+Air India,BOM,16,5,875,Rain,Medium,1.3,0
+Air India,HYD,16,0,397,Cloudy,Medium,11.5,0
+IndiGo,BLR,19,1,270,Rain,Medium,11.8,0
+SpiceJet,HYD,22,6,1483,Storm,High,3.8,0
+IndiGo,BOM,10,0,1542,Cloudy,Medium,1.9,0
+SpiceJet,BLR,18,2,484,Clear,Medium,58.0,1
+SpiceJet,DEL,5,1,294,Clear,Medium,2.4,0
+SpiceJet,BOM,15,3,1526,Cloudy,Medium,36.3,1
+IndiGo,BOM,22,6,1025,Cloudy,Low,2.6,0
+IndiGo,DEL,17,1,1064,Clear,High,3.0,0
+SpiceJet,DEL,10,2,761,Cloudy,Medium,4.7,0
+SpiceJet,BLR,16,3,1650,Clear,High,4.3,0
+Air India,BOM,11,5,1702,Clear,High,0.7,0
+Vistara,BOM,13,6,351,Rain,Medium,39.6,1
+IndiGo,DEL,9,0,423,Clear,Medium,6.1,0
+Vistara,BLR,16,3,1332,Clear,Low,1.6,0
+IndiGo,BOM,8,5,1426,Cloudy,Medium,3.6,0
+IndiGo,BOM,13,0,532,Cloudy,Medium,56.6,1
+Air India,BLR,22,5,558,Clear,Low,2.8,0
+IndiGo,DEL,19,1,1580,Cloudy,Low,89.2,1
+IndiGo,CCU,12,3,1136,Clear,High,0.7,0
+IndiGo,DEL,23,6,483,Cloudy,Medium,1.8,0
+Air India,BOM,5,4,1438,Clear,Medium,1.9,0
+SpiceJet,DEL,23,6,393,Storm,Medium,30.7,1
+IndiGo,BLR,11,4,699,Rain,Medium,0.9,0
+Air India,BOM,20,1,1640,Clear,Medium,4.3,0
+SpiceJet,HYD,23,4,683,Clear,High,6.2,0
+IndiGo,BOM,16,4,373,Clear,Medium,1.6,0
+IndiGo,BLR,16,2,2121,Cloudy,Low,4.0,0
+Vistara,DEL,19,0,687,Cloudy,Medium,0.2,0
+SpiceJet,DEL,9,4,1254,Cloudy,Low,0.4,0
+Air India,BOM,8,4,1858,Rain,High,26.0,1
+SpiceJet,BLR,11,5,2180,Clear,Low,7.6,0
+IndiGo,BOM,14,0,1828,Cloudy,Low,4.9,0
+IndiGo,CCU,19,3,912,Clear,Medium,4.5,0
+SpiceJet,BLR,9,5,1915,Cloudy,Low,2.1,0
+IndiGo,CCU,15,6,274,Clear,Medium,0.5,0
+SpiceJet,BOM,5,6,885,Rain,Medium,6.7,0
+Air India,HYD,5,1,638,Clear,High,0.5,0
+SpiceJet,BLR,23,1,1279,Clear,Low,3.5,0
+Air India,BLR,21,4,1988,Clear,Medium,40.2,1
+IndiGo,CCU,21,3,1758,Rain,Medium,23.2,1
+IndiGo,BLR,11,1,2196,Clear,Low,0.2,0
+IndiGo,CCU,14,0,517,Clear,Medium,4.5,0
+SpiceJet,HYD,17,1,1716,Clear,High,38.2,1
+IndiGo,DEL,9,2,1662,Clear,High,6.6,0
+IndiGo,BLR,19,5,1140,Rain,High,45.5,1
+IndiGo,BOM,18,0,440,Storm,Medium,3.0,0
+IndiGo,CCU,12,0,453,Rain,Medium,0.1,0
+SpiceJet,HYD,13,1,2030,Rain,High,2.9,0
+IndiGo,DEL,10,6,825,Clear,Low,2.2,0
+Vistara,DEL,20,6,1492,Clear,Medium,3.4,0
+IndiGo,DEL,23,3,2093,Cloudy,High,13.9,0
+Air India,BOM,23,0,1211,Cloudy,High,2.2,0
+Air India,DEL,19,0,659,Clear,High,2.0,0
+IndiGo,HYD,11,6,1195,Cloudy,Low,1.1,0
+Vistara,BLR,19,3,697,Clear,Medium,54.2,1
+Vistara,HYD,9,0,603,Clear,Low,18.8,1
+Vistara,DEL,22,5,1831,Clear,High,0.4,0
+IndiGo,BOM,10,3,924,Rain,Medium,134.6,1
+IndiGo,DEL,12,2,1585,Cloudy,Low,4.4,0
+Air India,CCU,6,3,1667,Clear,High,33.5,1
+IndiGo,DEL,6,1,1321,Rain,Medium,19.3,1
+SpiceJet,DEL,12,6,1304,Rain,Medium,0.2,0
+Air India,DEL,15,5,602,Clear,High,19.7,1
+Air India,HYD,5,1,1282,Rain,Medium,25.6,1
+SpiceJet,DEL,21,5,1715,Clear,Medium,0.2,0
+SpiceJet,BLR,7,1,630,Clear,Low,5.9,0
+IndiGo,HYD,23,3,702,Clear,Low,55.4,1
+IndiGo,HYD,10,5,1596,Clear,Low,17.4,1
+Air India,DEL,12,0,2164,Clear,Medium,3.1,0
+Air India,DEL,8,5,1014,Clear,Medium,0.5,0
+IndiGo,BOM,20,1,1865,Clear,Medium,29.1,1
+IndiGo,DEL,18,4,606,Cloudy,Medium,66.8,1
+SpiceJet,BLR,6,3,1360,Cloudy,Low,21.3,1
+SpiceJet,BOM,7,0,2090,Clear,Medium,4.0,0
+Air India,BOM,16,5,1111,Clear,High,71.7,1
+IndiGo,DEL,21,1,1238,Clear,Low,0.9,0
+IndiGo,BLR,7,6,552,Rain,Medium,4.7,0
+Air India,DEL,9,5,1279,Rain,Low,3.2,0
+IndiGo,BLR,15,1,1391,Clear,Medium,2.5,0
+Air India,DEL,7,4,2163,Cloudy,Medium,2.8,0
+SpiceJet,CCU,10,2,641,Cloudy,Low,0.5,0
+IndiGo,BLR,5,4,964,Storm,Medium,22.3,1
+IndiGo,DEL,14,3,1512,Clear,High,29.8,1
+IndiGo,DEL,18,2,2088,Clear,Low,1.6,0
+Vistara,BOM,12,4,713,Cloudy,Medium,3.5,0
+Air India,DEL,9,1,1605,Clear,Medium,15.4,1
+IndiGo,DEL,13,6,1964,Clear,Low,4.9,0
+Vistara,HYD,14,6,1484,Clear,Medium,1.8,0
+Air India,BLR,8,1,1082,Clear,Medium,3.4,0
+Air India,DEL,7,5,707,Cloudy,Low,104.3,1
+Vistara,BLR,8,6,811,Cloudy,High,41.8,1
+IndiGo,DEL,23,0,350,Clear,Medium,0.5,0
+IndiGo,CCU,18,5,546,Rain,Medium,5.0,0
+Air India,DEL,7,6,1103,Clear,Low,3.5,0
+IndiGo,HYD,10,1,523,Storm,Low,70.6,1
+SpiceJet,HYD,12,4,269,Clear,Medium,3.9,0
+IndiGo,DEL,8,5,1600,Rain,Medium,27.7,1
+IndiGo,DEL,21,2,388,Rain,Medium,24.7,1
+IndiGo,BOM,22,1,525,Rain,Medium,3.0,0
+Air India,HYD,9,2,1410,Rain,Medium,55.3,1
+IndiGo,BLR,5,2,2047,Clear,Medium,0.1,0
+IndiGo,BLR,10,5,1662,Cloudy,High,1.3,0
+Vistara,HYD,16,2,313,Cloudy,Medium,1.6,0
+IndiGo,HYD,20,2,577,Clear,Medium,21.8,1
+IndiGo,BOM,11,6,1693,Storm,High,89.2,1
+IndiGo,BOM,10,4,1678,Clear,Medium,52.9,1
+IndiGo,BLR,9,6,1012,Clear,High,1.4,0
+IndiGo,DEL,5,4,2101,Rain,High,6.3,0
+Air India,HYD,5,6,1982,Clear,Medium,31.6,1
+IndiGo,DEL,13,1,1699,Clear,Medium,0.9,0
+Vistara,DEL,16,6,1709,Clear,High,8.4,0
+Vistara,HYD,5,6,1780,Cloudy,High,4.3,0
+IndiGo,BOM,8,0,539,Rain,Low,6.0,0
+IndiGo,DEL,22,2,1616,Clear,Medium,8.8,0
+IndiGo,DEL,23,2,2082,Cloudy,Medium,18.8,1
+Air India,BLR,17,2,688,Cloudy,High,6.6,0
+IndiGo,HYD,14,5,278,Cloudy,High,0.2,0
+Vistara,DEL,16,4,953,Cloudy,High,17.1,1
+SpiceJet,DEL,12,1,775,Storm,Medium,12.4,0
+SpiceJet,BOM,8,4,2101,Clear,High,21.5,1
+Air India,CCU,12,6,1119,Clear,Low,4.4,0
+Vistara,DEL,18,3,1539,Cloudy,Medium,4.3,0
+IndiGo,CCU,17,6,2164,Clear,Medium,2.1,0
+IndiGo,CCU,17,4,1788,Clear,Medium,0.6,0
+IndiGo,BOM,16,6,1710,Clear,Medium,21.7,1
+Vistara,HYD,6,6,2138,Clear,Low,5.5,0
+Air India,BLR,16,0,1593,Rain,Low,0.2,0
+SpiceJet,BOM,21,5,701,Clear,High,0.7,0
+IndiGo,BOM,17,1,1667,Cloudy,Low,0.4,0
+Vistara,HYD,16,5,877,Cloudy,Medium,0.9,0
+Air India,HYD,9,5,895,Clear,Low,4.4,0
+Air India,HYD,20,1,1507,Clear,Medium,3.1,0
+Vistara,CCU,13,0,865,Clear,Medium,43.5,1
+IndiGo,BOM,9,2,297,Clear,Medium,0.9,0
+IndiGo,HYD,14,2,2199,Clear,Medium,2.9,0
+Air India,HYD,7,3,1363,Cloudy,Medium,4.7,0
+IndiGo,DEL,22,0,1556,Clear,High,18.3,1
+IndiGo,DEL,18,0,1826,Clear,Low,0.5,0
+IndiGo,BOM,11,3,1487,Clear,High,1.2,0
+IndiGo,HYD,20,5,1440,Clear,Low,3.3,0
+Vistara,BOM,6,2,1794,Clear,High,2.6,0
+Air India,BLR,12,2,826,Rain,Low,3.4,0
+IndiGo,DEL,17,1,1865,Clear,Medium,2.4,0
+IndiGo,BOM,5,1,1662,Clear,Medium,20.9,1
+Air India,BLR,18,2,605,Cloudy,Medium,2.2,0
+Air India,DEL,20,1,534,Cloudy,High,64.9,1
+Vistara,CCU,16,2,1965,Cloudy,Low,4.9,0
+Vistara,DEL,8,1,1994,Clear,Medium,1.7,0
+IndiGo,CCU,19,4,2187,Cloudy,High,2.6,0
+IndiGo,DEL,11,2,446,Clear,High,8.3,0
+Air India,CCU,18,5,1996,Rain,Medium,15.3,1
+Air India,BLR,16,4,1933,Clear,Medium,6.1,0
+Air India,DEL,6,4,1746,Cloudy,High,14.0,0
+Air India,DEL,6,4,1220,Cloudy,High,1.8,0
+Air India,DEL,5,6,1241,Cloudy,High,2.7,0
+IndiGo,BLR,6,1,1085,Clear,High,7.1,0
+IndiGo,HYD,10,6,307,Cloudy,Medium,3.5,0
+IndiGo,BOM,5,1,1226,Cloudy,Medium,2.6,0
+IndiGo,BOM,22,0,712,Clear,Medium,51.9,1
+IndiGo,BLR,22,5,640,Clear,Low,3.5,0
+SpiceJet,BLR,8,6,359,Clear,High,9.3,0
+IndiGo,BLR,10,0,1142,Clear,Medium,2.3,0
+IndiGo,BOM,19,4,343,Cloudy,Low,4.0,0
+Air India,BLR,17,3,1906,Clear,Medium,17.0,1
+SpiceJet,CCU,16,1,1984,Cloudy,Medium,19.5,1
+IndiGo,BOM,23,3,1811,Cloudy,Low,64.4,1
+SpiceJet,DEL,16,4,836,Cloudy,Medium,0.1,0
+Vistara,DEL,17,4,567,Cloudy,Medium,22.1,1
+Air India,BLR,14,3,1234,Cloudy,Medium,10.4,0
+Air India,BOM,14,6,1563,Clear,Low,1.9,0
+IndiGo,CCU,10,1,290,Clear,Medium,9.3,0
+Vistara,BLR,14,4,1920,Rain,Low,36.9,1
+IndiGo,BLR,22,2,1105,Storm,High,1.8,0
+Vistara,HYD,12,6,1848,Clear,Medium,48.8,1
+Air India,DEL,7,1,402,Rain,High,12.7,0
+IndiGo,HYD,16,6,1079,Storm,Low,1.5,0
+IndiGo,DEL,19,4,1143,Clear,Low,24.5,1
+SpiceJet,BLR,23,1,343,Cloudy,Medium,1.1,0
+Air India,CCU,15,5,1629,Cloudy,High,3.0,0
+IndiGo,HYD,19,1,2065,Clear,High,1.8,0
+SpiceJet,HYD,9,1,1304,Clear,Medium,1.7,0
+Vistara,BOM,13,2,1021,Clear,Medium,4.0,0
+Air India,HYD,12,4,1490,Rain,Low,3.5,0
+Air India,BLR,11,2,953,Clear,Medium,1.8,0
+IndiGo,BLR,18,3,951,Rain,Medium,1.7,0
+SpiceJet,DEL,21,3,1731,Cloudy,High,4.1,0
+IndiGo,DEL,11,1,1402,Cloudy,Medium,3.9,0
+Vistara,BLR,7,1,764,Clear,High,53.3,1
+IndiGo,DEL,20,2,1044,Clear,High,0.0,0
+Air India,HYD,21,1,1877,Clear,Low,3.4,0
+IndiGo,HYD,22,6,1280,Clear,Medium,1.3,0
+IndiGo,CCU,9,2,398,Clear,High,3.6,0
+SpiceJet,DEL,18,2,1921,Clear,Medium,22.0,1
+Air India,CCU,18,4,1694,Clear,Medium,3.6,0
+Air India,DEL,20,5,770,Cloudy,High,22.3,1
+Vistara,BOM,20,4,2133,Clear,Low,1.9,0
+Vistara,HYD,23,3,2106,Clear,High,55.3,1
+Vistara,DEL,14,6,2191,Rain,Medium,73.2,1
+IndiGo,DEL,6,6,986,Clear,Medium,5.7,0
+Air India,DEL,8,1,2051,Rain,Medium,4.6,0
+Vistara,BOM,21,1,1822,Cloudy,Medium,20.1,1
+IndiGo,HYD,21,2,1947,Clear,Low,3.8,0
+IndiGo,DEL,5,5,1316,Rain,Low,0.4,0
+SpiceJet,DEL,11,6,793,Rain,Medium,2.0,0
+Air India,BLR,9,4,692,Cloudy,Medium,38.9,1
+Air India,DEL,11,4,2134,Clear,Medium,2.1,0
+Vistara,HYD,17,1,1229,Clear,Low,1.4,0
+Air India,CCU,14,4,2059,Clear,Low,0.3,0
+Air India,HYD,14,1,1331,Cloudy,Low,55.9,1
+IndiGo,HYD,13,3,1292,Clear,Medium,2.6,0
+IndiGo,BOM,17,1,392,Clear,Low,1.2,0
+IndiGo,HYD,17,0,1034,Clear,Low,1.2,0
+SpiceJet,DEL,5,6,1334,Clear,Medium,0.8,0
+SpiceJet,DEL,7,6,463,Clear,Medium,4.4,0
+IndiGo,BLR,11,4,565,Clear,Medium,2.8,0
+IndiGo,DEL,13,4,1401,Rain,Medium,8.7,0
+Vistara,CCU,23,1,733,Clear,High,50.9,1
+IndiGo,BLR,21,4,1616,Clear,Medium,1.2,0
+Air India,CCU,17,5,1147,Clear,Medium,32.4,1
+Air India,BOM,5,3,1037,Clear,Low,7.8,0
+SpiceJet,BOM,6,1,478,Cloudy,Low,10.8,0
+IndiGo,HYD,13,2,1041,Clear,Medium,14.1,0
+Air India,DEL,16,5,1307,Storm,Low,24.2,1
+IndiGo,BLR,17,1,1367,Storm,Medium,0.9,0
+Air India,BLR,7,6,776,Rain,Medium,2.4,0
+IndiGo,CCU,21,5,304,Rain,Low,8.1,0
+Air India,HYD,14,6,2072,Clear,Low,52.8,1
+Air India,DEL,16,3,2117,Cloudy,Low,1.0,0
+IndiGo,BOM,5,1,2013,Clear,Medium,0.4,0
+IndiGo,BLR,20,0,815,Rain,Low,3.8,0
+IndiGo,DEL,15,3,1425,Clear,Medium,3.7,0
+IndiGo,BOM,9,2,524,Clear,Medium,2.9,0
+IndiGo,BOM,11,0,2015,Clear,Medium,21.5,1
+Vistara,DEL,11,6,260,Cloudy,High,18.2,1
+IndiGo,BOM,5,6,1167,Cloudy,High,0.8,0
+SpiceJet,DEL,22,2,1920,Clear,Medium,3.2,0
+Vistara,BLR,20,4,1664,Clear,Medium,2.3,0
+IndiGo,DEL,21,2,1933,Clear,Medium,3.9,0
+Air India,HYD,11,3,1217,Rain,High,3.0,0
+Vistara,DEL,15,4,435,Clear,Medium,14.8,0
+Air India,CCU,13,2,265,Clear,Low,0.5,0
+Air India,DEL,14,5,546,Cloudy,High,7.6,0
+Air India,BLR,16,1,362,Cloudy,Low,2.0,0
+IndiGo,BOM,13,4,1123,Rain,High,6.6,0
+Air India,DEL,19,6,348,Cloudy,Low,1.3,0
+Vistara,BOM,6,5,612,Rain,Low,8.3,0
+Vistara,HYD,8,0,1067,Clear,High,0.6,0
+IndiGo,CCU,21,0,1684,Clear,Medium,0.2,0
+SpiceJet,BOM,21,4,1564,Storm,Medium,2.4,0
+IndiGo,DEL,20,6,363,Clear,High,20.2,1
+Vistara,HYD,12,5,2011,Rain,High,44.0,1
+IndiGo,BLR,13,6,1321,Clear,Medium,10.5,0
+Vistara,DEL,5,1,930,Clear,High,0.7,0
+SpiceJet,HYD,10,3,996,Clear,Medium,1.4,0
+IndiGo,BOM,18,5,1904,Cloudy,Low,45.9,1
+IndiGo,BLR,11,4,1156,Rain,High,1.5,0
+SpiceJet,BOM,14,5,729,Clear,Medium,2.2,0
+IndiGo,BOM,7,1,1078,Clear,High,15.3,1
+Air India,DEL,14,3,383,Clear,Low,30.7,1
+Vistara,HYD,18,3,548,Clear,Low,2.3,0
+Air India,DEL,15,6,863,Clear,Low,0.3,0
+IndiGo,HYD,15,1,679,Storm,Medium,0.4,0
+Air India,HYD,22,2,931,Clear,High,0.4,0
+IndiGo,HYD,9,0,376,Clear,Medium,1.3,0
+Vistara,DEL,10,1,1439,Clear,Low,42.3,1
+IndiGo,DEL,16,6,474,Clear,Medium,0.6,0
+IndiGo,BOM,14,5,673,Clear,Medium,10.4,0
+IndiGo,BLR,23,1,2156,Cloudy,Medium,0.4,0
+Vistara,CCU,6,4,261,Cloudy,Medium,2.9,0
+IndiGo,BOM,7,4,795,Rain,Low,33.5,1
+Vistara,HYD,11,6,1225,Clear,Medium,2.5,0
+SpiceJet,DEL,13,2,848,Cloudy,Medium,12.5,0
+SpiceJet,BOM,21,6,875,Rain,Medium,2.9,0
+Vistara,DEL,14,2,497,Rain,Medium,9.6,0
+SpiceJet,HYD,13,5,1075,Rain,Medium,2.2,0
+Vistara,DEL,8,2,1722,Clear,Medium,38.0,1
+IndiGo,DEL,13,4,1396,Storm,Low,6.5,0
+SpiceJet,HYD,15,2,2052,Rain,Low,12.3,0
+Air India,BLR,16,5,1614,Rain,High,1.1,0
+Air India,DEL,16,4,1790,Cloudy,Low,10.2,0
+Vistara,DEL,13,2,1091,Storm,High,30.3,1
+Vistara,BOM,7,6,1444,Clear,Medium,3.8,0
+SpiceJet,BOM,7,4,1377,Cloudy,Medium,3.9,0
+Air India,DEL,7,3,1835,Cloudy,High,43.4,1
+Air India,BLR,16,0,1227,Cloudy,Medium,41.3,1
+IndiGo,DEL,21,6,1038,Cloudy,Low,1.0,0
+IndiGo,BLR,21,5,386,Clear,Low,45.5,1
+IndiGo,BOM,10,4,1926,Clear,Medium,7.0,0
+IndiGo,DEL,6,5,1099,Clear,Medium,9.5,0
+IndiGo,DEL,16,4,1807,Cloudy,High,41.7,1
+SpiceJet,DEL,5,1,1572,Cloudy,Medium,4.7,0
+Air India,DEL,16,1,253,Rain,Medium,18.6,1
+Vistara,BOM,12,0,1520,Rain,Medium,1.1,0
+Air India,CCU,20,0,1201,Cloudy,Low,4.6,0
+IndiGo,HYD,16,5,717,Clear,High,1.6,0
+IndiGo,BOM,19,5,766,Cloudy,Low,32.1,1
+IndiGo,BLR,12,1,1494,Rain,High,0.9,0
+Vistara,BLR,20,4,418,Cloudy,Low,1.0,0
+IndiGo,HYD,14,0,1432,Rain,Medium,2.8,0
+Air India,DEL,16,2,1900,Storm,Low,45.3,1
+Vistara,BOM,11,5,419,Clear,High,2.0,0
+Vistara,BOM,13,5,265,Cloudy,Low,1.5,0
+IndiGo,DEL,20,6,368,Clear,Medium,0.4,0
+IndiGo,BOM,12,2,1673,Clear,High,1.3,0
+IndiGo,HYD,5,6,1903,Clear,Medium,0.5,0
+IndiGo,CCU,12,5,2176,Clear,Low,1.5,0
+IndiGo,DEL,12,2,306,Clear,High,35.3,1
+Air India,BOM,12,2,1189,Cloudy,Medium,34.4,1
+Vistara,BOM,6,0,343,Clear,Low,5.6,0
+Air India,BOM,7,6,973,Clear,Medium,1.9,0
+Air India,BLR,11,1,850,Clear,High,4.7,0
+IndiGo,DEL,13,1,1431,Clear,Medium,59.2,1
+SpiceJet,HYD,5,2,2022,Rain,High,37.3,1
+Air India,CCU,12,0,1819,Clear,Medium,7.4,0
+Vistara,BLR,11,5,374,Clear,Medium,0.6,0
+Vistara,BLR,5,4,718,Storm,Medium,13.6,0
+IndiGo,BLR,9,1,786,Rain,Medium,44.2,1
+IndiGo,BOM,10,1,738,Cloudy,Medium,0.3,0
+IndiGo,DEL,7,0,938,Cloudy,Low,2.6,0
+Air India,BLR,19,6,1433,Clear,Medium,41.8,1
+Vistara,DEL,6,3,1692,Cloudy,High,11.4,0
+IndiGo,HYD,15,4,2082,Clear,Medium,1.7,0
+SpiceJet,BOM,17,1,1620,Clear,Low,1.3,0
+Air India,BOM,20,1,831,Clear,Low,42.0,1
+IndiGo,BOM,15,3,609,Cloudy,Low,2.9,0
+IndiGo,CCU,15,1,984,Clear,High,31.1,1
+Air India,DEL,19,4,1809,Clear,Medium,2.2,0
+SpiceJet,DEL,21,6,2186,Clear,Medium,27.1,1
+Air India,DEL,9,2,1014,Cloudy,High,30.5,1
+IndiGo,BLR,20,4,593,Clear,Medium,0.8,0
+SpiceJet,CCU,13,6,259,Clear,High,0.8,0
+IndiGo,DEL,6,6,400,Clear,High,3.1,0
+Vistara,CCU,16,0,1491,Rain,Medium,31.6,1
+IndiGo,DEL,23,0,1400,Clear,Medium,1.6,0
+IndiGo,BLR,7,6,1504,Rain,Medium,5.7,0
+Air India,DEL,5,6,297,Clear,High,27.2,1
+Air India,BOM,22,2,1102,Clear,Low,34.0,1
+Air India,BLR,16,3,601,Clear,Medium,11.9,0
+Air India,BLR,9,4,906,Clear,Medium,5.8,0
+Vistara,DEL,20,4,1463,Clear,Medium,23.9,1
+Air India,HYD,12,5,787,Clear,High,66.0,1
+Air India,CCU,11,2,1536,Rain,Medium,4.1,0
+Air India,BOM,10,6,813,Clear,Low,36.6,1
+IndiGo,BLR,16,0,1245,Clear,Medium,0.4,0
+Air India,HYD,7,0,1145,Clear,High,31.6,1
+IndiGo,DEL,11,6,998,Clear,Medium,0.9,0
+Air India,HYD,10,1,495,Clear,High,0.3,0
+IndiGo,BOM,6,6,1373,Clear,High,0.5,0
+Vistara,HYD,19,2,2180,Clear,High,0.2,0
+Air India,DEL,5,2,1504,Clear,Medium,1.5,0
+Vistara,BOM,23,0,1704,Rain,Medium,19.5,1
+Air India,BLR,6,6,1816,Cloudy,High,86.0,1
+IndiGo,BLR,11,2,324,Rain,High,3.9,0
+SpiceJet,HYD,6,1,1795,Clear,Low,1.2,0
+Air India,CCU,11,3,722,Rain,Low,1.4,0
+SpiceJet,DEL,16,1,1546,Clear,Medium,2.9,0
+Air India,DEL,6,5,2168,Clear,High,0.5,0
+Air India,BOM,14,0,1993,Rain,High,4.6,0
+Vistara,BOM,19,3,1058,Clear,Medium,1.6,0
+Air India,BOM,13,2,1884,Clear,Low,5.4,0
+IndiGo,HYD,7,0,1456,Rain,Medium,16.2,1
+Air India,HYD,18,0,509,Cloudy,High,1.8,0
+SpiceJet,DEL,8,3,717,Clear,Medium,6.8,0
+Vistara,BOM,5,2,2115,Clear,Low,0.2,0
+IndiGo,BLR,13,0,2034,Clear,Medium,35.3,1
+Air India,BOM,10,0,1988,Storm,High,21.7,1
+SpiceJet,DEL,5,5,999,Clear,Medium,38.0,1
+Air India,BOM,19,5,875,Clear,Low,30.1,1
+SpiceJet,BOM,16,4,1821,Clear,Medium,31.6,1
+Air India,DEL,22,5,289,Rain,High,57.7,1
+IndiGo,HYD,14,0,2000,Cloudy,Medium,1.7,0
+SpiceJet,BOM,13,4,1427,Clear,Medium,0.4,0
+IndiGo,BLR,21,5,1483,Storm,Low,1.1,0
+IndiGo,BOM,6,1,1104,Clear,Medium,37.0,1
+Air India,HYD,11,3,2159,Rain,High,1.7,0
+SpiceJet,DEL,20,5,1711,Clear,High,0.7,0
+Vistara,DEL,10,4,354,Clear,Medium,7.1,0
+IndiGo,BOM,21,1,1272,Clear,High,37.2,1
+IndiGo,BOM,10,4,1926,Storm,Medium,0.9,0
+Vistara,BOM,12,5,399,Rain,High,6.2,0
+IndiGo,HYD,22,0,1686,Cloudy,Low,4.2,0
+IndiGo,DEL,9,3,727,Clear,Medium,2.9,0
+IndiGo,DEL,23,3,1237,Clear,High,26.8,1
+Air India,BOM,5,2,1970,Clear,High,29.6,1
+Vistara,HYD,10,0,1210,Clear,High,1.0,0
+SpiceJet,HYD,16,0,323,Clear,Medium,1.5,0
+SpiceJet,HYD,16,5,290,Cloudy,High,15.4,1
+IndiGo,BLR,22,5,1686,Cloudy,Medium,23.2,1
+IndiGo,HYD,23,2,2065,Rain,Medium,31.6,1
+Air India,BLR,17,6,819,Clear,Medium,2.9,0
+IndiGo,DEL,17,6,2074,Clear,Medium,5.3,0
+IndiGo,BLR,11,4,1132,Clear,Medium,4.6,0
+IndiGo,HYD,20,4,364,Clear,High,7.2,0
+IndiGo,BOM,17,6,1285,Cloudy,Medium,18.3,1
+Air India,BLR,5,4,2148,Rain,Low,3.7,0
+SpiceJet,BOM,20,6,737,Clear,Low,28.8,1
+IndiGo,BOM,11,6,2123,Clear,High,0.4,0
+Air India,DEL,14,1,1521,Rain,Low,0.6,0
+SpiceJet,BLR,14,4,1022,Clear,High,1.1,0
+SpiceJet,HYD,20,5,1602,Clear,Low,0.4,0
+SpiceJet,DEL,10,5,1031,Cloudy,Medium,36.5,1
+Air India,BOM,12,2,415,Cloudy,High,5.7,0
+SpiceJet,DEL,5,6,1947,Clear,Medium,1.2,0
+IndiGo,DEL,11,3,979,Rain,High,39.7,1
+IndiGo,CCU,6,2,1353,Rain,Low,0.9,0
+IndiGo,BOM,16,1,1701,Clear,Medium,1.8,0
+Air India,BOM,21,2,411,Clear,Medium,56.1,1
+IndiGo,DEL,13,6,1657,Cloudy,High,2.5,0
+IndiGo,CCU,22,5,962,Cloudy,Low,2.5,0
+SpiceJet,DEL,23,5,1311,Clear,Medium,3.9,0
+IndiGo,HYD,6,6,1141,Clear,Medium,6.1,0
+IndiGo,BOM,14,1,1766,Cloudy,High,9.5,0
+IndiGo,DEL,15,4,615,Clear,High,21.9,1
+Air India,BLR,12,2,459,Clear,High,2.3,0
+IndiGo,DEL,20,5,1051,Clear,Medium,27.5,1
+IndiGo,BLR,12,2,480,Clear,Medium,3.7,0
+IndiGo,DEL,6,5,723,Rain,High,0.1,0
+SpiceJet,HYD,15,5,1532,Cloudy,High,11.8,0
+Vistara,HYD,8,5,1846,Clear,High,4.1,0
+Air India,HYD,11,6,1602,Rain,High,3.5,0
+Air India,DEL,14,5,869,Clear,High,90.9,1
+Vistara,BLR,18,2,1838,Clear,Low,70.8,1
+Vistara,CCU,10,3,1041,Clear,Medium,0.4,0
+Air India,DEL,12,3,603,Cloudy,High,0.9,0
+Vistara,DEL,6,0,1724,Cloudy,Medium,37.1,1
+Vistara,HYD,12,4,1257,Rain,Low,0.2,0
+SpiceJet,DEL,16,3,972,Clear,Medium,13.8,0
+Air India,BLR,16,2,1538,Clear,Medium,7.2,0
+IndiGo,HYD,10,0,1663,Clear,High,3.4,0
+IndiGo,DEL,6,3,686,Storm,High,91.8,1
+Air India,BLR,15,4,478,Clear,Low,11.5,0
+Air India,BLR,17,0,1258,Cloudy,Medium,4.4,0
+IndiGo,BOM,6,4,350,Cloudy,Low,1.2,0
+Air India,HYD,14,1,1494,Clear,High,34.4,1
+Air India,DEL,6,1,1107,Clear,Low,1.7,0
+SpiceJet,BOM,13,2,668,Clear,Medium,0.1,0
+IndiGo,HYD,17,2,1417,Cloudy,Medium,0.4,0
+IndiGo,DEL,18,6,982,Storm,Medium,7.0,0
+SpiceJet,HYD,18,0,1007,Clear,Medium,1.4,0
+SpiceJet,DEL,19,2,671,Storm,Medium,12.2,0
+Vistara,BOM,9,5,1568,Clear,Medium,2.8,0
+Vistara,DEL,21,1,2010,Clear,Low,22.9,1
+Vistara,BLR,11,6,1456,Rain,Medium,14.5,0
+IndiGo,HYD,12,5,711,Rain,Medium,3.0,0
+IndiGo,HYD,19,6,1875,Clear,Medium,42.4,1
+IndiGo,CCU,11,6,485,Cloudy,High,0.6,0
+Air India,BLR,6,0,815,Rain,Medium,10.8,0
+Vistara,HYD,18,3,318,Cloudy,High,2.9,0
+IndiGo,BOM,17,5,1904,Cloudy,Low,0.7,0
+Air India,CCU,16,0,337,Clear,High,46.2,1
+IndiGo,BLR,7,3,1315,Clear,Low,2.8,0
+IndiGo,CCU,17,4,623,Cloudy,Medium,0.0,0
+IndiGo,DEL,8,5,663,Clear,Medium,6.0,0
+IndiGo,BOM,15,2,1436,Clear,Medium,0.7,0
+Vistara,HYD,14,6,1817,Clear,Low,2.6,0
+IndiGo,DEL,19,4,284,Clear,High,11.9,0
+SpiceJet,DEL,23,0,559,Clear,Medium,0.8,0
+SpiceJet,CCU,8,1,809,Clear,High,3.9,0
+IndiGo,BOM,7,6,2089,Clear,Medium,14.4,0
+IndiGo,DEL,15,0,363,Clear,Medium,4.5,0
+SpiceJet,BOM,23,0,598,Rain,High,7.2,0
+IndiGo,BOM,8,2,1037,Cloudy,Low,0.5,0
+Vistara,BLR,14,6,884,Clear,Medium,9.4,0
+IndiGo,CCU,12,4,344,Clear,Medium,0.1,0
+SpiceJet,CCU,11,1,1303,Clear,Medium,4.2,0
+SpiceJet,BLR,17,2,1434,Cloudy,Low,2.4,0
+IndiGo,BLR,10,6,595,Cloudy,Medium,1.7,0
+IndiGo,BOM,14,1,1592,Cloudy,Medium,1.3,0
+Vistara,HYD,21,4,360,Cloudy,Medium,4.6,0
+IndiGo,DEL,12,3,1676,Clear,Low,1.0,0
+Air India,DEL,5,5,755,Clear,Medium,1.4,0
+Air India,CCU,21,5,687,Clear,High,22.2,1
+IndiGo,HYD,10,5,632,Clear,Low,6.9,0
+SpiceJet,BOM,19,0,1943,Clear,Medium,48.5,1
+SpiceJet,BLR,19,3,1229,Cloudy,High,56.5,1
+IndiGo,BOM,14,4,1596,Clear,High,3.0,0
+SpiceJet,BOM,6,2,647,Cloudy,Low,2.7,0
+IndiGo,BOM,23,4,360,Clear,Medium,20.7,1
+IndiGo,DEL,17,4,324,Clear,Low,3.7,0
+Air India,BLR,13,2,1109,Cloudy,High,13.0,0
+Vistara,BOM,21,0,886,Clear,Medium,19.3,1
+IndiGo,BOM,19,6,1747,Clear,Medium,40.4,1
+IndiGo,DEL,19,5,1787,Clear,Medium,40.1,1
+Air India,CCU,8,6,856,Cloudy,Medium,0.2,0
+SpiceJet,BLR,17,2,1095,Clear,Low,4.9,0
+IndiGo,CCU,10,2,994,Rain,High,5.0,0
+IndiGo,DEL,6,2,1566,Storm,Medium,46.5,1
+SpiceJet,BLR,11,0,1477,Rain,Medium,0.0,0
+IndiGo,HYD,6,1,1519,Clear,High,3.8,0
+IndiGo,BOM,7,2,358,Cloudy,Low,0.2,0
+IndiGo,DEL,18,6,908,Clear,Low,15.0,0
+IndiGo,DEL,14,1,2135,Rain,Medium,5.2,0
+Air India,DEL,12,3,916,Clear,High,2.9,0
+Vistara,BOM,8,3,590,Clear,Low,6.9,0
+Air India,BOM,19,2,639,Clear,High,1.8,0
+SpiceJet,DEL,17,6,302,Rain,Medium,37.0,1
+Vistara,BLR,16,0,1772,Rain,Medium,21.3,1
+IndiGo,DEL,8,6,260,Clear,Medium,5.1,0
+IndiGo,BOM,7,5,1412,Clear,Low,2.3,0
+Vistara,BLR,7,2,1029,Cloudy,Low,21.8,1
+IndiGo,DEL,5,5,434,Rain,High,3.7,0
+SpiceJet,DEL,23,3,1974,Cloudy,Medium,0.1,0
+SpiceJet,DEL,11,6,1696,Clear,Medium,2.6,0
+IndiGo,DEL,17,0,1848,Cloudy,High,3.3,0
+Air India,BOM,23,0,2076,Rain,Low,55.9,1
+IndiGo,DEL,22,3,2028,Clear,Medium,9.8,0
+IndiGo,DEL,11,6,1616,Clear,Medium,38.8,1
+Air India,CCU,14,0,1290,Clear,Low,3.4,0
+IndiGo,CCU,13,5,1609,Clear,High,17.2,1
+SpiceJet,DEL,5,6,1125,Rain,High,2.3,0
+Vistara,BOM,19,3,603,Clear,Medium,33.8,1
+SpiceJet,BOM,15,6,1002,Clear,High,19.0,1
+IndiGo,HYD,12,5,1160,Clear,Low,0.0,0
+IndiGo,HYD,15,1,340,Rain,High,0.5,0
+IndiGo,DEL,18,5,1902,Rain,High,74.1,1
+IndiGo,DEL,5,4,2023,Clear,Low,0.5,0
+Vistara,BOM,17,0,1068,Cloudy,Medium,2.6,0
+IndiGo,HYD,21,3,1217,Clear,High,7.5,0
+IndiGo,CCU,18,4,1889,Rain,Medium,33.6,1
+SpiceJet,DEL,16,5,1137,Cloudy,Medium,48.6,1
+IndiGo,BLR,6,5,1591,Clear,Medium,29.4,1
+IndiGo,DEL,19,3,1254,Storm,Low,53.5,1
+IndiGo,BLR,19,2,778,Clear,Low,23.0,1
+Air India,CCU,14,1,1798,Cloudy,Low,2.2,0
+SpiceJet,BOM,16,0,625,Clear,Medium,51.6,1
+IndiGo,DEL,16,4,687,Cloudy,Medium,37.9,1
+Vistara,BLR,7,6,1598,Clear,Medium,6.0,0
+Vistara,BOM,9,0,1634,Clear,Low,0.8,0
+SpiceJet,HYD,20,4,2111,Clear,Low,41.3,1
+IndiGo,BOM,23,4,1636,Storm,Medium,0.4,0
+IndiGo,HYD,10,1,298,Clear,Low,0.4,0
+Vistara,DEL,12,1,1906,Cloudy,Medium,62.2,1
+IndiGo,DEL,22,1,1057,Clear,Medium,25.3,1
+Air India,BOM,8,4,266,Rain,Medium,20.3,1
+SpiceJet,DEL,9,2,1379,Clear,Medium,25.4,1
+IndiGo,BOM,6,5,582,Cloudy,High,24.7,1
+SpiceJet,BLR,9,2,1061,Storm,Low,0.4,0
+Vistara,DEL,17,0,1168,Clear,High,10.4,0
+SpiceJet,DEL,11,0,394,Clear,Medium,3.2,0
+Air India,DEL,23,2,1908,Rain,Low,3.1,0
+Vistara,DEL,21,2,1245,Clear,Medium,19.0,1
+Air India,HYD,22,5,2131,Clear,Low,39.7,1
+SpiceJet,CCU,18,3,1156,Clear,Medium,0.2,0
+SpiceJet,DEL,18,1,1409,Rain,High,24.8,1
+SpiceJet,HYD,14,1,1834,Rain,High,0.3,0
+IndiGo,HYD,23,3,663,Cloudy,Medium,22.7,1
+IndiGo,CCU,6,2,2022,Cloudy,High,6.9,0
+IndiGo,BOM,18,4,609,Clear,Medium,2.1,0
+Air India,BOM,7,6,2192,Clear,Low,0.5,0
+Air India,BOM,11,2,1496,Clear,High,5.6,0
+Air India,HYD,9,3,1261,Clear,Low,1.4,0
+IndiGo,HYD,16,5,659,Clear,Low,1.1,0
+SpiceJet,BOM,19,1,1359,Cloudy,Low,43.8,1
+Vistara,DEL,6,3,1328,Clear,Medium,1.3,0
+IndiGo,HYD,16,2,2168,Clear,Medium,1.6,0
+SpiceJet,HYD,9,4,1877,Clear,Medium,4.0,0
+SpiceJet,BOM,6,5,1191,Clear,Medium,0.9,0
+Air India,BLR,12,0,1010,Clear,High,8.2,0
+IndiGo,BOM,16,1,1004,Clear,High,7.1,0
+SpiceJet,BOM,8,0,988,Clear,Low,7.1,0
+Vistara,BLR,12,0,276,Clear,Low,3.0,0
+SpiceJet,HYD,23,0,320,Cloudy,Medium,5.3,0
+Vistara,CCU,11,4,1715,Rain,Low,89.3,1
+Vistara,BOM,23,6,745,Cloudy,Medium,6.4,0
+IndiGo,BOM,20,2,1052,Cloudy,Medium,7.0,0
+Air India,BOM,12,6,1611,Rain,High,5.0,0
+Air India,DEL,15,5,1434,Clear,Low,5.1,0
+Vistara,BOM,18,5,952,Cloudy,Medium,4.7,0
+IndiGo,DEL,13,5,1717,Clear,Medium,41.0,1
+IndiGo,BOM,12,1,558,Clear,High,13.5,0
+Vistara,DEL,11,3,1171,Clear,Medium,1.2,0
+IndiGo,BOM,7,3,456,Clear,High,0.6,0
+SpiceJet,HYD,5,4,1286,Rain,High,40.0,1
+IndiGo,DEL,11,5,435,Clear,Low,0.6,0
+Vistara,BLR,20,0,2086,Cloudy,Medium,6.6,0
+Vistara,CCU,9,4,1535,Rain,Medium,9.3,0
+IndiGo,BLR,8,5,728,Clear,Medium,21.3,1
+SpiceJet,DEL,11,0,1444,Clear,Medium,36.2,1
+IndiGo,BOM,16,2,932,Clear,Medium,2.2,0
+Air India,BLR,9,6,1261,Clear,High,1.1,0
+Air India,BOM,9,0,576,Storm,Low,1.1,0
+SpiceJet,DEL,7,1,1225,Cloudy,Medium,2.9,0
+IndiGo,BOM,11,5,458,Cloudy,Low,4.9,0
+IndiGo,BLR,9,1,548,Clear,Medium,2.6,0
+SpiceJet,DEL,20,4,1388,Cloudy,Medium,15.4,1
+Air India,BLR,22,6,1226,Cloudy,Medium,26.4,1
+Air India,DEL,12,3,822,Clear,Medium,0.1,0
+IndiGo,BOM,6,3,366,Clear,Medium,33.6,1
+IndiGo,HYD,6,3,1075,Clear,Medium,2.4,0
+Vistara,DEL,11,2,2055,Clear,Medium,9.2,0
+IndiGo,BLR,13,2,1630,Rain,Low,0.3,0
+IndiGo,BOM,15,3,363,Cloudy,High,34.1,1
+Vistara,BOM,10,6,2078,Clear,Medium,0.6,0
+IndiGo,CCU,11,6,1075,Rain,High,6.4,0
+SpiceJet,BOM,10,6,1372,Clear,Medium,15.3,1
+IndiGo,DEL,14,0,251,Clear,Medium,4.3,0
+Vistara,CCU,18,2,854,Rain,Low,45.4,1
+SpiceJet,HYD,5,5,1782,Rain,High,43.0,1
+Vistara,BLR,14,3,894,Cloudy,Medium,1.0,0
+IndiGo,DEL,17,2,574,Clear,Medium,1.2,0
+Air India,DEL,17,2,426,Storm,Medium,81.5,1
+SpiceJet,BLR,15,0,2053,Cloudy,Medium,2.3,0
+IndiGo,DEL,14,2,1835,Cloudy,Medium,4.4,0
+IndiGo,DEL,17,2,335,Clear,High,5.8,0
+IndiGo,HYD,12,2,2054,Clear,Low,4.7,0
+Vistara,BOM,15,3,1850,Rain,High,1.8,0
+SpiceJet,DEL,11,1,951,Rain,High,25.2,1
+Air India,DEL,13,1,1530,Cloudy,High,17.7,1
+SpiceJet,BOM,7,6,753,Clear,High,34.4,1
+Air India,BLR,11,2,736,Cloudy,Medium,0.6,0
+Air India,HYD,7,1,1643,Clear,Medium,24.8,1
+Air India,DEL,9,4,644,Clear,Low,1.1,0
+Air India,DEL,12,3,942,Clear,High,10.3,0
+IndiGo,BLR,14,4,947,Clear,Low,6.3,0
+Vistara,BOM,22,1,543,Cloudy,High,29.4,1
+SpiceJet,BOM,5,5,1865,Clear,Low,0.7,0
+IndiGo,CCU,22,1,1563,Clear,Low,25.5,1
+Air India,BLR,11,5,1930,Rain,Low,1.0,0
+IndiGo,BOM,18,2,1271,Cloudy,Medium,5.3,0
+Vistara,CCU,17,2,591,Clear,Low,1.9,0
+Vistara,DEL,23,2,795,Clear,Low,7.3,0
+Vistara,CCU,7,2,939,Cloudy,Low,0.3,0
+IndiGo,BOM,23,4,2086,Clear,Medium,10.7,0
+IndiGo,BOM,6,3,713,Clear,High,15.5,1
+IndiGo,CCU,21,0,1601,Clear,Medium,2.0,0
+IndiGo,BOM,17,3,489,Clear,Medium,1.8,0
+IndiGo,BOM,14,1,2114,Cloudy,Low,2.5,0
+IndiGo,DEL,12,0,1510,Clear,Low,4.3,0
+Vistara,BLR,6,5,1089,Clear,Medium,1.3,0
+IndiGo,BLR,20,2,924,Clear,Low,1.0,0
+IndiGo,DEL,18,4,941,Clear,Low,11.6,0
+SpiceJet,BLR,22,1,689,Clear,Low,1.7,0
+Air India,BLR,18,2,1419,Rain,Medium,2.4,0
+SpiceJet,BOM,23,2,1938,Clear,High,31.0,1
+Air India,DEL,21,0,720,Clear,Low,4.7,0
+Vistara,BOM,13,6,1709,Clear,Medium,1.1,0
+Air India,DEL,18,2,1354,Cloudy,Medium,2.2,0
+Air India,DEL,10,4,1758,Clear,High,6.6,0
+SpiceJet,BOM,20,3,1751,Rain,Low,5.9,0
+Air India,DEL,16,3,326,Cloudy,High,34.9,1
+IndiGo,DEL,13,4,291,Clear,High,2.6,0
+Air India,BLR,16,3,2034,Cloudy,High,0.8,0
+IndiGo,BOM,10,0,553,Clear,High,2.6,0
+SpiceJet,CCU,16,4,1370,Storm,Low,13.5,0
+IndiGo,CCU,14,0,1718,Storm,High,5.5,0
+IndiGo,BLR,11,3,1232,Clear,High,0.8,0
+IndiGo,CCU,23,2,262,Cloudy,Low,36.0,1
+SpiceJet,HYD,6,3,270,Clear,Low,0.8,0
+IndiGo,BOM,19,0,1555,Clear,High,0.5,0
+SpiceJet,HYD,8,4,2000,Rain,Low,25.6,1
+Vistara,DEL,9,2,919,Rain,High,7.1,0
+IndiGo,BLR,7,0,1310,Clear,Medium,60.0,1
+SpiceJet,BOM,6,0,2070,Cloudy,Medium,1.2,0
+IndiGo,DEL,7,3,1859,Cloudy,Low,1.7,0
+IndiGo,DEL,20,4,1303,Clear,Medium,27.5,1
+SpiceJet,CCU,22,3,1528,Cloudy,Medium,3.0,0
+Vistara,BOM,16,5,2124,Cloudy,High,61.7,1
+IndiGo,DEL,5,5,1803,Cloudy,Low,18.1,1
+Air India,DEL,21,6,1060,Storm,Low,44.7,1
+IndiGo,BOM,16,6,1601,Clear,Low,2.8,0
+Air India,HYD,14,6,891,Clear,Low,1.5,0
+Air India,HYD,23,5,2045,Clear,High,2.0,0
+Air India,BOM,12,3,432,Clear,Low,0.7,0
+Air India,DEL,11,3,689,Clear,Low,2.6,0
+IndiGo,DEL,19,4,924,Rain,High,24.5,1
+SpiceJet,BOM,15,1,644,Clear,Low,1.3,0
+SpiceJet,HYD,18,4,1410,Cloudy,Low,47.9,1
+SpiceJet,HYD,18,4,1639,Clear,Medium,43.0,1
+IndiGo,BOM,20,3,1986,Clear,Medium,8.3,0
+Air India,BLR,11,5,1227,Rain,High,1.3,0
+IndiGo,BOM,6,4,1461,Cloudy,Medium,1.7,0
+IndiGo,BLR,14,6,1418,Clear,Medium,2.5,0
+IndiGo,BOM,17,6,256,Rain,Medium,0.3,0
+Air India,BLR,20,5,1631,Clear,High,0.1,0
+SpiceJet,BOM,10,2,295,Clear,Medium,1.9,0
+IndiGo,CCU,19,1,1317,Clear,Medium,0.2,0
+SpiceJet,BOM,20,2,2199,Cloudy,Medium,3.5,0
+Air India,DEL,20,4,1786,Clear,Medium,33.6,1
+SpiceJet,DEL,20,6,1237,Rain,Medium,47.8,1
+Air India,BOM,23,6,871,Clear,Low,12.2,0
+Air India,BLR,17,4,1882,Clear,Medium,1.9,0
+Air India,BLR,12,4,1925,Rain,Low,8.5,0
+Vistara,BLR,13,6,967,Clear,Medium,42.7,1
+Air India,DEL,19,4,459,Clear,Medium,7.9,0
+Air India,BLR,9,0,1385,Clear,Medium,4.9,0
+Air India,BLR,16,3,1486,Clear,Low,1.9,0
+SpiceJet,BOM,15,2,2071,Clear,High,3.1,0
+IndiGo,BOM,17,4,1985,Clear,Medium,39.7,1
+Air India,DEL,13,4,696,Cloudy,Medium,0.1,0
+Air India,BOM,19,2,742,Clear,Low,0.4,0
+Vistara,HYD,6,2,2194,Clear,Medium,9.9,0
+Air India,CCU,19,0,887,Cloudy,Medium,4.1,0
+Air India,BLR,20,2,1143,Clear,High,6.4,0
+Vistara,BOM,21,5,845,Cloudy,Medium,62.8,1
+Air India,BLR,22,4,1017,Cloudy,Low,8.0,0
+IndiGo,HYD,11,6,1350,Clear,Medium,55.4,1
+IndiGo,BOM,5,6,820,Clear,Low,4.1,0
+IndiGo,HYD,17,5,1055,Clear,Low,9.0,0
+IndiGo,DEL,6,1,937,Clear,Medium,4.6,0
+Air India,DEL,10,2,460,Clear,Low,0.6,0
+SpiceJet,DEL,18,0,1784,Cloudy,High,2.1,0
+SpiceJet,DEL,16,0,1988,Cloudy,Medium,3.3,0
+IndiGo,HYD,16,1,1209,Clear,Low,4.4,0
+Air India,BOM,19,1,649,Rain,High,7.2,0
+IndiGo,DEL,8,0,1503,Clear,Medium,4.4,0
+Vistara,BOM,20,5,1291,Rain,Low,27.5,1
+IndiGo,BOM,16,3,1324,Rain,Medium,66.4,1
+Air India,BOM,12,4,1409,Clear,High,1.9,0
+IndiGo,DEL,13,4,1649,Clear,Medium,1.4,0
+Air India,BLR,14,6,329,Clear,Medium,1.3,0
+IndiGo,DEL,15,1,443,Rain,Medium,6.3,0
+SpiceJet,HYD,11,2,436,Clear,Medium,2.8,0
+IndiGo,DEL,9,2,551,Rain,Low,1.4,0
+Vistara,HYD,8,3,2144,Clear,Medium,2.5,0
+Air India,HYD,11,3,1673,Clear,High,1.5,0
+SpiceJet,DEL,9,5,1545,Cloudy,Medium,0.2,0
+SpiceJet,DEL,14,3,1612,Clear,Low,4.5,0
+Vistara,CCU,22,1,315,Clear,Medium,6.7,0
+IndiGo,BOM,7,3,665,Rain,Low,5.7,0
+IndiGo,BLR,10,6,1798,Clear,Medium,5.4,0
+IndiGo,DEL,5,4,1152,Rain,Medium,0.6,0
+IndiGo,DEL,23,4,1241,Storm,Medium,26.3,1
+Air India,BOM,18,1,1712,Clear,High,32.5,1
+Vistara,CCU,9,0,396,Clear,Medium,0.4,0
+Vistara,DEL,12,1,1807,Clear,Medium,3.2,0
+Air India,HYD,18,0,1577,Cloudy,High,10.3,0
+Air India,BLR,23,3,1037,Storm,Medium,30.3,1
+Vistara,DEL,15,6,1223,Rain,High,2.6,0
+Vistara,BOM,10,3,394,Rain,High,53.2,1
+IndiGo,DEL,18,4,649,Clear,Medium,13.8,0
+Air India,BOM,18,5,730,Clear,Medium,1.6,0
+SpiceJet,BLR,17,5,1961,Clear,Medium,4.0,0
+IndiGo,BOM,5,4,469,Rain,High,8.3,0
+Air India,DEL,18,5,818,Clear,Low,0.5,0
+Vistara,BLR,5,1,506,Clear,High,65.3,1
+Vistara,BLR,22,2,804,Clear,Medium,9.5,0
+Vistara,BOM,21,2,270,Clear,Medium,6.3,0
+SpiceJet,BLR,15,5,781,Clear,Medium,1.1,0
+IndiGo,DEL,17,2,1661,Clear,High,22.1,1
+IndiGo,BLR,6,6,1746,Rain,Low,3.1,0
+Air India,BOM,21,1,989,Rain,Medium,82.1,1
+Air India,BOM,10,1,1626,Clear,High,42.7,1
+Air India,DEL,9,5,1456,Rain,Medium,0.6,0
+Air India,BLR,18,5,2011,Clear,Medium,2.7,0
+IndiGo,BLR,22,4,1819,Rain,High,37.3,1
+SpiceJet,BOM,14,2,697,Clear,High,4.5,0
+IndiGo,HYD,14,0,1397,Cloudy,Low,7.4,0
+IndiGo,HYD,15,2,1783,Clear,Medium,3.2,0
+IndiGo,DEL,10,3,845,Clear,Low,23.3,1
+IndiGo,BLR,16,2,1367,Cloudy,Low,2.1,0
+Vistara,BOM,23,6,1030,Cloudy,Medium,42.5,1
+Air India,CCU,12,6,851,Cloudy,Low,1.7,0
+IndiGo,DEL,19,5,638,Clear,Medium,0.2,0
+SpiceJet,BOM,19,0,319,Clear,Medium,1.2,0
+Air India,BOM,21,0,1712,Cloudy,High,2.0,0
+IndiGo,DEL,18,3,1846,Clear,Medium,24.5,1
+IndiGo,BLR,22,4,1520,Clear,Low,6.5,0
+IndiGo,BOM,18,4,720,Clear,High,90.4,1
+Air India,DEL,23,2,286,Clear,High,3.1,0
+IndiGo,BOM,18,0,1481,Clear,Medium,0.6,0
+IndiGo,CCU,20,2,639,Clear,High,64.7,1
+IndiGo,HYD,21,5,1320,Cloudy,Medium,1.2,0
+Air India,BOM,23,6,2141,Cloudy,Medium,64.6,1
+IndiGo,BOM,16,6,258,Rain,Medium,3.2,0
+SpiceJet,DEL,18,4,1375,Cloudy,Low,0.7,0
+IndiGo,HYD,23,0,2188,Clear,Medium,8.8,0
+Air India,BLR,12,6,901,Rain,Medium,5.6,0
+Air India,BLR,7,1,1837,Cloudy,High,41.8,1
+Air India,HYD,21,1,1864,Clear,Low,1.2,0
+IndiGo,DEL,17,6,1198,Clear,Low,0.7,0
+SpiceJet,BLR,13,3,848,Cloudy,Medium,1.1,0
+Vistara,DEL,18,1,1576,Cloudy,Low,2.7,0
+IndiGo,DEL,5,3,1457,Cloudy,High,28.9,1
+IndiGo,BOM,14,0,1179,Rain,Medium,8.0,0
+Vistara,BOM,10,2,625,Rain,High,20.4,1
+Air India,CCU,10,6,1701,Rain,Medium,2.9,0
+IndiGo,BOM,23,2,662,Cloudy,Low,0.4,0
+IndiGo,HYD,15,6,511,Storm,Low,1.8,0
+Air India,HYD,7,3,381,Rain,Medium,19.2,1
+SpiceJet,BLR,11,4,1120,Clear,High,44.0,1
+Air India,CCU,9,4,484,Cloudy,Medium,59.0,1
+Vistara,BOM,22,3,904,Clear,Low,1.1,0
+Air India,BOM,10,0,721,Clear,Medium,44.0,1
+IndiGo,DEL,11,6,1146,Clear,Low,3.6,0
+Air India,DEL,11,3,1766,Clear,Medium,1.1,0
+IndiGo,HYD,8,4,1128,Clear,Low,1.5,0
+IndiGo,BOM,19,3,1336,Clear,Medium,0.1,0
+IndiGo,BOM,15,4,529,Clear,Medium,3.3,0
+IndiGo,DEL,13,2,470,Cloudy,High,13.7,0
+SpiceJet,BOM,12,5,2154,Rain,Medium,73.7,1
+IndiGo,BLR,17,1,1458,Storm,Low,20.1,1
+Air India,BOM,6,4,280,Clear,High,9.2,0
+Air India,HYD,22,4,1352,Clear,High,25.1,1
+Air India,BLR,15,3,269,Rain,Medium,4.4,0
+SpiceJet,HYD,9,0,400,Clear,High,4.5,0
+SpiceJet,DEL,15,2,978,Storm,High,17.0,1
+SpiceJet,BLR,21,0,1530,Cloudy,Low,33.4,1
+IndiGo,DEL,8,3,1459,Clear,Medium,1.4,0
+Air India,BOM,14,4,1792,Clear,Medium,3.5,0
+Air India,HYD,16,3,600,Clear,Medium,11.9,0
+IndiGo,BLR,20,5,623,Clear,High,0.8,0
+IndiGo,DEL,15,2,1289,Clear,Medium,1.1,0
+IndiGo,HYD,18,2,1943,Rain,Medium,15.9,1
+Air India,DEL,19,3,1659,Cloudy,High,3.8,0
+IndiGo,BLR,21,1,1555,Clear,Medium,3.3,0
+IndiGo,CCU,11,5,433,Clear,Medium,0.8,0
+SpiceJet,BLR,18,5,1962,Clear,High,19.7,1
+Vistara,HYD,9,2,2169,Clear,Medium,2.5,0
+IndiGo,BLR,21,5,1385,Cloudy,Medium,3.6,0
+Vistara,HYD,23,0,906,Cloudy,Medium,1.6,0
+IndiGo,BLR,10,1,1541,Rain,High,6.9,0
+Vistara,BLR,15,1,1502,Clear,Medium,3.6,0
+Vistara,DEL,20,2,2061,Clear,Medium,6.8,0
+IndiGo,HYD,5,1,465,Rain,Medium,32.3,1
+SpiceJet,DEL,18,3,1254,Cloudy,High,3.9,0
+Vistara,CCU,20,5,1633,Cloudy,Low,95.1,1
+Vistara,DEL,21,3,930,Clear,Low,42.3,1
+Vistara,DEL,8,3,1888,Rain,High,27.8,1
+Air India,HYD,19,0,376,Clear,High,25.5,1
+IndiGo,DEL,19,1,455,Clear,Medium,6.6,0
+SpiceJet,BOM,5,5,1792,Rain,Medium,14.9,0
+Air India,BLR,18,5,495,Clear,Medium,1.1,0
+Air India,DEL,16,0,1066,Rain,Medium,2.5,0
+IndiGo,DEL,23,0,798,Clear,Medium,8.8,0
+Air India,BOM,5,5,1591,Clear,High,1.1,0
+IndiGo,DEL,23,1,273,Clear,Low,7.5,0
+SpiceJet,DEL,15,4,945,Rain,High,6.8,0
+IndiGo,DEL,10,5,2172,Rain,Low,2.4,0
+SpiceJet,BOM,12,5,969,Clear,High,10.8,0
+SpiceJet,BOM,19,3,1416,Clear,Low,7.1,0
+Air India,DEL,23,2,2176,Clear,Low,71.4,1
+Air India,BLR,11,5,1434,Clear,Low,9.4,0
+IndiGo,BLR,23,4,1722,Cloudy,Low,2.4,0
+Vistara,DEL,16,5,2119,Clear,Medium,3.8,0
+SpiceJet,BOM,8,3,1453,Clear,Medium,21.8,1
+IndiGo,HYD,16,6,1872,Clear,High,4.7,0
+IndiGo,BLR,20,5,1241,Cloudy,Medium,9.0,0
+IndiGo,BOM,6,0,1837,Cloudy,Medium,3.7,0
+Air India,BOM,6,2,1501,Cloudy,Medium,28.9,1
+Vistara,DEL,5,5,912,Cloudy,High,0.8,0
+SpiceJet,HYD,15,0,1338,Storm,Low,52.7,1
+IndiGo,CCU,6,4,902,Clear,Medium,6.7,0
+Vistara,CCU,22,2,1024,Rain,Low,22.1,1
+IndiGo,DEL,7,1,818,Cloudy,Low,1.7,0
+Vistara,BOM,6,3,1207,Clear,Medium,5.6,0
+IndiGo,DEL,9,6,926,Rain,Low,31.5,1
+Air India,BOM,19,6,1470,Cloudy,Low,31.5,1
+Vistara,BOM,22,2,970,Cloudy,High,0.4,0
+IndiGo,BLR,9,0,1207,Clear,Low,7.2,0
+SpiceJet,DEL,14,6,523,Clear,Medium,0.2,0
+Vistara,CCU,19,6,1003,Rain,Medium,42.2,1
+IndiGo,DEL,20,4,944,Clear,High,3.4,0
+IndiGo,DEL,7,4,2124,Clear,Medium,7.6,0
+SpiceJet,HYD,20,3,1121,Clear,Low,57.4,1
+IndiGo,BLR,21,0,291,Clear,High,4.3,0
+IndiGo,BOM,18,1,853,Rain,Medium,52.7,1
+Air India,BLR,15,1,1672,Cloudy,Medium,3.8,0
+SpiceJet,DEL,12,6,572,Rain,Medium,24.4,1
+IndiGo,DEL,21,0,567,Clear,Medium,4.4,0
+IndiGo,BOM,21,3,978,Clear,Medium,2.0,0
+SpiceJet,BOM,14,2,945,Clear,Medium,28.3,1
+Air India,BLR,19,0,1187,Clear,Low,3.0,0
+SpiceJet,DEL,12,6,316,Cloudy,Medium,5.9,0
+Air India,BLR,19,0,1655,Clear,High,13.1,0
+Vistara,HYD,6,5,667,Clear,Medium,1.8,0
+Air India,DEL,22,5,1636,Rain,High,66.4,1
+IndiGo,DEL,14,5,1350,Cloudy,Low,3.9,0
+Vistara,BOM,16,1,645,Clear,High,3.7,0
+Air India,HYD,8,6,1165,Cloudy,High,26.8,1
+IndiGo,BLR,15,4,321,Clear,Medium,2.7,0
+IndiGo,BLR,5,2,1618,Rain,Low,0.8,0
+SpiceJet,BOM,21,4,842,Cloudy,Medium,42.2,1
+IndiGo,DEL,19,2,997,Clear,Low,6.6,0
+IndiGo,BLR,13,1,556,Clear,Medium,2.6,0
+IndiGo,DEL,20,2,961,Clear,High,73.6,1
+Air India,HYD,20,3,1021,Cloudy,Medium,0.3,0
+IndiGo,DEL,7,4,688,Clear,Low,5.7,0
+Air India,BOM,6,1,2159,Cloudy,Medium,37.4,1
+IndiGo,BOM,9,1,795,Clear,Medium,6.1,0
+IndiGo,BOM,5,6,603,Clear,Medium,33.8,1
+Air India,BLR,15,3,1319,Clear,Low,0.7,0
+IndiGo,BOM,15,6,871,Clear,High,0.5,0
+Air India,CCU,15,2,1135,Clear,Low,0.9,0
+IndiGo,HYD,6,2,1663,Cloudy,Medium,16.5,1
+IndiGo,HYD,22,1,402,Rain,Medium,46.5,1
+IndiGo,BLR,23,3,1242,Clear,Low,5.0,0
+Air India,BLR,16,5,292,Cloudy,Medium,0.7,0
+IndiGo,BLR,5,3,335,Clear,Medium,1.1,0
+SpiceJet,BOM,12,2,430,Cloudy,Medium,11.8,0
+IndiGo,BOM,18,6,565,Clear,High,2.4,0
+Air India,BLR,19,4,931,Cloudy,Medium,3.2,0
+Air India,DEL,9,2,2073,Clear,Medium,4.1,0
+IndiGo,DEL,20,0,2017,Clear,High,62.9,1
+Air India,HYD,23,3,451,Cloudy,High,32.7,1
+IndiGo,DEL,14,4,2182,Clear,Low,8.5,0
+Air India,BLR,12,6,1488,Clear,High,13.3,0
+IndiGo,BLR,14,1,1329,Clear,High,1.9,0
+SpiceJet,DEL,5,1,1795,Storm,Low,42.5,1
+Vistara,CCU,14,6,1194,Clear,Medium,0.6,0
+IndiGo,DEL,5,3,767,Clear,Low,0.1,0
+Air India,CCU,5,0,1282,Rain,Medium,58.1,1
+SpiceJet,HYD,15,0,1663,Cloudy,High,1.4,0
+IndiGo,DEL,14,3,1581,Clear,Medium,0.8,0
+SpiceJet,DEL,23,4,581,Cloudy,Medium,42.6,1
+Air India,BOM,14,1,2079,Clear,Low,2.1,0
+Vistara,BOM,23,2,805,Clear,Medium,0.5,0
+Vistara,DEL,20,5,1848,Clear,High,45.8,1
+IndiGo,CCU,11,6,858,Cloudy,Low,8.0,0
+Air India,DEL,22,3,373,Rain,Medium,0.6,0
+Air India,HYD,14,2,2193,Clear,Medium,0.6,0
+IndiGo,DEL,16,2,1398,Clear,Medium,2.5,0
+IndiGo,CCU,6,0,668,Clear,Medium,0.1,0
+Vistara,DEL,9,0,250,Clear,Medium,2.5,0
+IndiGo,BOM,14,5,501,Clear,Medium,7.2,0
+Air India,BLR,10,0,581,Cloudy,Medium,0.6,0
+SpiceJet,DEL,16,5,2055,Clear,Medium,10.0,0
+IndiGo,HYD,6,1,595,Rain,Medium,29.8,1
+Air India,DEL,9,4,565,Clear,Medium,18.2,1
+Vistara,BLR,17,6,1883,Clear,High,46.1,1
+Air India,BLR,16,5,1964,Clear,Low,5.5,0
+IndiGo,BLR,23,5,657,Cloudy,Low,2.9,0
+IndiGo,DEL,22,1,1518,Clear,High,23.7,1
+Vistara,DEL,20,4,1292,Clear,Low,1.0,0
+IndiGo,DEL,5,4,1374,Clear,High,11.6,0
+Air India,BOM,16,2,857,Cloudy,Medium,8.5,0
+IndiGo,DEL,9,0,1715,Rain,High,1.9,0
+Air India,CCU,10,6,1967,Clear,Medium,2.8,0
+Vistara,BOM,8,1,1665,Clear,High,0.3,0
+Air India,BLR,13,6,2011,Clear,Medium,2.8,0
+Vistara,BOM,7,6,465,Clear,Medium,16.6,1
+IndiGo,DEL,15,0,1531,Storm,Medium,0.5,0
+Air India,BOM,8,5,2198,Clear,Low,3.7,0
+Vistara,BOM,14,4,1294,Cloudy,Medium,40.0,1
+Air India,BOM,16,1,2086,Rain,High,48.3,1
+IndiGo,BOM,8,5,929,Cloudy,Medium,1.6,0
+Vistara,BOM,6,0,1998,Clear,High,13.7,0
+IndiGo,CCU,20,1,2080,Cloudy,Medium,3.7,0
+Air India,DEL,19,6,1463,Clear,Medium,3.3,0
+Vistara,BOM,9,5,1623,Clear,High,0.5,0
+IndiGo,DEL,21,0,1269,Storm,Low,56.5,1
+IndiGo,BOM,9,1,868,Clear,Medium,30.6,1
+IndiGo,BLR,22,1,1295,Clear,Medium,8.8,0
+IndiGo,DEL,7,0,2126,Clear,Low,6.3,0
+IndiGo,BLR,17,1,279,Clear,Low,0.8,0
+SpiceJet,BOM,5,4,649,Cloudy,Medium,0.6,0
+IndiGo,DEL,8,0,1223,Cloudy,Low,26.7,1
+SpiceJet,CCU,12,2,911,Cloudy,High,0.7,0
+IndiGo,BOM,6,2,1466,Clear,Medium,3.5,0
+IndiGo,HYD,13,6,953,Clear,Low,0.7,0
+IndiGo,BOM,9,6,1534,Clear,Medium,7.0,0
+SpiceJet,CCU,6,5,457,Clear,Low,7.9,0
+Air India,BOM,23,2,897,Rain,High,43.0,1
+IndiGo,BOM,23,3,1600,Cloudy,Medium,0.2,0
+Vistara,HYD,23,3,1169,Rain,Low,3.3,0
+Air India,BOM,7,6,1641,Rain,Medium,2.9,0
+IndiGo,BOM,12,5,1490,Clear,Medium,7.4,0
+Vistara,CCU,11,6,890,Cloudy,Medium,0.3,0
+IndiGo,BLR,11,3,1085,Cloudy,Low,2.9,0
+IndiGo,BLR,12,6,2131,Storm,Low,0.2,0
+Air India,BLR,14,5,2126,Clear,Medium,6.4,0
+IndiGo,HYD,14,5,319,Cloudy,Medium,0.0,0
+IndiGo,HYD,10,4,1625,Clear,Medium,13.4,0
+SpiceJet,BLR,23,2,1207,Cloudy,Medium,14.9,0
+IndiGo,BOM,23,4,252,Rain,Low,2.5,0
+SpiceJet,DEL,11,2,1486,Rain,Medium,1.2,0
+Vistara,BLR,9,4,295,Clear,Low,7.7,0
+Air India,HYD,15,1,871,Clear,Medium,0.3,0
+SpiceJet,BOM,12,5,1596,Cloudy,Medium,4.2,0
+SpiceJet,DEL,23,3,1834,Cloudy,Low,85.8,1
+Vistara,BOM,13,4,1054,Rain,Medium,53.2,1
+IndiGo,BOM,5,1,1827,Clear,Low,39.8,1
+IndiGo,HYD,7,5,1886,Rain,Medium,22.1,1
+Air India,DEL,6,5,1122,Cloudy,Low,2.5,0
+Air India,BLR,12,1,587,Clear,Medium,1.6,0
+IndiGo,HYD,11,2,1535,Clear,Medium,2.6,0
+Air India,CCU,21,4,276,Cloudy,Low,22.7,1
+IndiGo,DEL,21,6,1991,Clear,Medium,5.9,0
+Vistara,CCU,7,5,1006,Rain,High,3.7,0
+IndiGo,BLR,22,3,1732,Cloudy,High,0.0,0
+IndiGo,HYD,16,2,1685,Clear,Low,3.3,0
+IndiGo,DEL,10,6,1172,Clear,Low,0.2,0
+IndiGo,BOM,12,6,2144,Storm,Medium,19.3,1
+IndiGo,BLR,13,6,1802,Cloudy,High,5.4,0
+IndiGo,BOM,8,2,1973,Rain,Medium,16.6,1
+IndiGo,BOM,21,3,433,Cloudy,Medium,4.6,0
+IndiGo,BLR,5,1,1193,Cloudy,Medium,2.8,0
+IndiGo,BLR,6,6,2106,Rain,Low,1.0,0
+IndiGo,DEL,10,6,1834,Cloudy,Medium,4.5,0
+IndiGo,BOM,7,1,1135,Clear,Medium,9.6,0
+IndiGo,DEL,6,1,387,Clear,Medium,1.5,0
+IndiGo,CCU,12,3,800,Clear,Medium,3.7,0
+IndiGo,CCU,12,2,1365,Cloudy,Medium,10.4,0
+IndiGo,BOM,7,3,1501,Clear,Medium,1.2,0
+SpiceJet,DEL,20,2,2052,Cloudy,Medium,66.1,1
+Vistara,DEL,21,4,431,Storm,Low,1.0,0
+Vistara,BOM,18,6,1022,Clear,High,0.9,0
+Air India,HYD,14,6,780,Clear,High,30.9,1
+Air India,BOM,23,3,2122,Cloudy,High,11.4,0
+IndiGo,DEL,11,5,573,Clear,Medium,57.3,1
+SpiceJet,DEL,13,4,680,Rain,Low,45.7,1
+SpiceJet,DEL,5,1,830,Clear,Medium,6.0,0
+SpiceJet,HYD,18,5,455,Clear,Medium,47.2,1
+Vistara,BLR,6,2,1504,Cloudy,Low,2.1,0
+Air India,BLR,17,4,1273,Clear,Medium,0.7,0
+SpiceJet,BOM,19,5,1337,Clear,Medium,33.6,1
+SpiceJet,CCU,9,6,2019,Clear,Low,8.0,0
+IndiGo,BOM,16,6,1094,Clear,High,5.2,0
+Vistara,HYD,10,5,856,Rain,Low,9.3,0
+IndiGo,CCU,12,3,982,Clear,Medium,6.3,0
+Vistara,BOM,15,2,1810,Clear,High,37.1,1
+SpiceJet,CCU,9,3,1280,Clear,Medium,4.0,0
+IndiGo,DEL,20,6,579,Clear,Low,1.8,0
+Air India,BLR,12,1,1595,Clear,Medium,5.5,0
+IndiGo,DEL,13,3,1703,Cloudy,High,12.7,0
+SpiceJet,BOM,20,4,737,Clear,High,35.1,1
+SpiceJet,DEL,9,0,1336,Cloudy,Medium,6.5,0
+Air India,DEL,13,4,1349,Clear,Low,57.1,1
+Vistara,DEL,23,1,591,Clear,Medium,6.3,0
+IndiGo,BOM,12,1,267,Clear,Low,20.4,1
+IndiGo,BLR,7,4,1650,Cloudy,High,1.6,0
+IndiGo,BOM,10,0,1450,Rain,Medium,3.5,0
+IndiGo,BOM,23,1,1641,Clear,High,4.9,0
+Air India,CCU,19,3,985,Storm,High,28.7,1
+IndiGo,CCU,20,4,1255,Clear,Medium,1.8,0
+IndiGo,DEL,9,0,2164,Cloudy,High,2.9,0
+Air India,BOM,20,2,689,Cloudy,Medium,35.6,1
+Vistara,BLR,12,2,1522,Clear,Low,0.3,0
+IndiGo,HYD,20,3,507,Clear,High,0.9,0
+Vistara,BOM,21,2,378,Clear,Medium,2.3,0
+Air India,HYD,8,0,2116,Cloudy,High,43.3,1
+IndiGo,DEL,22,3,503,Clear,Low,2.9,0
+Air India,BOM,17,5,1528,Rain,Medium,57.7,1
+IndiGo,BLR,18,4,1252,Clear,High,26.4,1
+IndiGo,BLR,19,2,1828,Rain,Low,16.3,1
+Air India,HYD,8,3,1315,Clear,Medium,4.8,0
+IndiGo,DEL,19,0,1609,Cloudy,Medium,29.7,1
+IndiGo,DEL,9,1,1993,Clear,Low,22.6,1
+Air India,DEL,10,3,1867,Clear,Low,1.2,0
+IndiGo,DEL,7,4,1657,Clear,High,6.5,0
+SpiceJet,DEL,8,3,566,Cloudy,Low,11.6,0
+IndiGo,BOM,23,6,580,Clear,Medium,37.9,1
+Vistara,BLR,11,4,1219,Cloudy,Medium,0.4,0
+SpiceJet,BLR,12,0,1534,Storm,Medium,65.0,1
+Vistara,BOM,14,3,1550,Clear,Medium,4.8,0
+SpiceJet,DEL,18,4,1784,Clear,Low,0.8,0
+IndiGo,BLR,15,0,451,Clear,High,6.2,0
+Air India,DEL,15,2,588,Clear,Low,20.4,1
+IndiGo,HYD,20,6,542,Clear,Medium,3.0,0
+SpiceJet,DEL,14,2,1305,Cloudy,High,0.2,0
+Air India,BLR,19,3,1486,Clear,Medium,3.7,0
+IndiGo,CCU,22,1,475,Clear,Medium,0.7,0
+Vistara,BLR,17,0,1943,Cloudy,High,4.9,0
+IndiGo,BLR,5,2,841,Clear,Low,1.3,0
+Air India,BLR,10,5,1537,Cloudy,Low,4.4,0
+SpiceJet,DEL,16,6,1715,Rain,Medium,29.7,1
+IndiGo,BLR,14,4,320,Clear,High,3.9,0
+Air India,CCU,10,5,1936,Clear,High,6.4,0
+SpiceJet,CCU,11,4,2142,Rain,High,12.8,0
+IndiGo,BOM,6,4,2119,Cloudy,High,1.1,0
+Air India,BOM,9,2,522,Cloudy,Low,2.1,0
+IndiGo,HYD,19,0,1015,Rain,Medium,2.2,0
+Air India,BLR,5,2,703,Clear,Low,3.6,0
+IndiGo,DEL,20,6,1129,Clear,High,8.5,0
+Vistara,DEL,11,3,2151,Cloudy,High,107.3,1
+Vistara,DEL,20,5,1738,Cloudy,Medium,49.4,1
+IndiGo,BOM,9,0,1753,Cloudy,High,2.4,0
+IndiGo,DEL,20,1,1072,Clear,Medium,1.3,0
+Air India,DEL,15,2,2076,Rain,Low,0.3,0
+SpiceJet,DEL,21,2,2044,Clear,Medium,1.7,0
+Air India,CCU,6,6,1822,Clear,High,0.6,0
+IndiGo,DEL,20,3,1838,Clear,Medium,49.9,1
+IndiGo,DEL,10,4,1520,Clear,Low,4.0,0
+Vistara,BOM,11,4,435,Cloudy,High,4.4,0
+Air India,DEL,5,2,804,Clear,Medium,6.8,0
+Vistara,CCU,23,6,1749,Cloudy,Medium,5.8,0
+Air India,CCU,17,1,887,Clear,Medium,1.3,0
+Vistara,BOM,23,0,586,Clear,Medium,2.4,0
+IndiGo,BOM,15,5,2097,Clear,Medium,52.2,1
+IndiGo,BOM,8,4,1202,Clear,Low,2.8,0
+Vistara,DEL,11,1,1928,Cloudy,High,3.4,0
+Vistara,BOM,13,6,804,Clear,Medium,4.6,0
+IndiGo,DEL,7,1,951,Clear,Medium,1.5,0
+IndiGo,DEL,22,1,919,Clear,High,29.5,1
+Air India,BLR,23,1,977,Clear,Low,16.1,1
+IndiGo,DEL,15,1,1103,Clear,High,59.5,1
+IndiGo,DEL,16,5,830,Storm,High,6.5,0
+Vistara,BOM,18,4,1837,Clear,High,0.9,0
+IndiGo,BOM,17,4,885,Clear,Low,1.3,0
+SpiceJet,DEL,6,6,1110,Rain,Medium,20.3,1
+IndiGo,DEL,15,0,1928,Cloudy,Medium,4.7,0
+IndiGo,DEL,19,4,1102,Clear,High,2.8,0
+Air India,DEL,20,0,270,Cloudy,High,46.8,1
+IndiGo,HYD,16,6,250,Rain,Medium,17.6,1
+Air India,CCU,22,4,1100,Clear,Medium,1.8,0
+IndiGo,BOM,16,5,1514,Clear,Low,18.2,1
+Vistara,BOM,12,3,2088,Rain,Medium,26.6,1
+SpiceJet,BLR,13,2,505,Rain,High,74.4,1
+Vistara,BLR,18,4,1308,Storm,High,42.4,1
+IndiGo,DEL,21,5,813,Clear,Medium,2.3,0
+IndiGo,DEL,9,1,1128,Rain,High,32.8,1
+IndiGo,BOM,10,6,1113,Clear,Low,3.8,0
+Air India,BLR,17,5,859,Cloudy,Medium,7.7,0
+IndiGo,DEL,19,0,285,Rain,Medium,35.5,1
+IndiGo,BOM,12,6,394,Clear,Medium,4.9,0
+IndiGo,BOM,17,1,1268,Clear,High,1.6,0
+IndiGo,DEL,5,4,687,Cloudy,Medium,55.8,1
+IndiGo,BOM,10,0,887,Rain,Low,7.4,0
+IndiGo,BLR,23,1,426,Clear,Low,46.6,1
+IndiGo,BOM,15,4,346,Rain,Medium,5.6,0
+Air India,DEL,21,4,497,Clear,Medium,3.9,0
+IndiGo,DEL,9,4,985,Clear,Medium,0.3,0
+IndiGo,HYD,10,2,568,Clear,Medium,3.8,0
+Air India,BOM,23,5,701,Rain,Low,4.5,0
+SpiceJet,DEL,23,0,838,Clear,High,54.4,1
+IndiGo,DEL,21,5,818,Cloudy,Medium,85.3,1
+Air India,HYD,11,2,271,Clear,Medium,2.0,0
+Vistara,HYD,20,4,478,Rain,Medium,7.2,0
+Air India,HYD,13,6,2102,Rain,Medium,1.6,0
+Vistara,BLR,21,1,1552,Clear,Medium,2.8,0
+SpiceJet,BOM,21,2,491,Clear,Low,0.1,0
+IndiGo,BOM,13,5,803,Clear,Medium,3.6,0
+Air India,DEL,10,6,997,Clear,Medium,0.7,0
+SpiceJet,BLR,23,1,2016,Rain,Medium,25.3,1
+Vistara,BLR,13,3,1965,Cloudy,High,0.7,0
+Air India,DEL,13,2,1752,Clear,Medium,9.5,0
+IndiGo,CCU,17,3,457,Cloudy,Medium,3.9,0
+Air India,BOM,22,2,1206,Clear,Medium,0.7,0
+IndiGo,DEL,7,0,1193,Clear,Medium,3.1,0
+SpiceJet,BOM,23,6,1493,Clear,Low,0.5,0
+Air India,HYD,13,4,1897,Clear,High,11.9,0
+SpiceJet,CCU,5,3,875,Cloudy,Medium,7.7,0
+Vistara,BOM,10,0,1336,Clear,Medium,39.1,1
+Air India,CCU,13,0,764,Cloudy,High,0.8,0
+Air India,HYD,17,3,660,Clear,Low,0.4,0
+SpiceJet,HYD,15,4,860,Cloudy,Medium,4.5,0
+SpiceJet,HYD,7,1,1684,Clear,Low,11.0,0
+Vistara,BOM,14,5,1103,Clear,Medium,2.2,0
+IndiGo,HYD,9,2,1578,Clear,High,7.4,0
+Air India,BLR,10,0,1597,Clear,Low,4.0,0
+IndiGo,BLR,18,3,956,Clear,High,4.5,0
+Vistara,DEL,20,1,2112,Clear,Medium,0.5,0
+Air India,HYD,7,0,340,Cloudy,Medium,2.1,0
+Air India,CCU,16,0,1998,Clear,Low,2.3,0
+IndiGo,BOM,13,1,265,Cloudy,Medium,14.9,0
+IndiGo,CCU,11,3,995,Cloudy,Medium,1.2,0
+SpiceJet,BOM,18,6,1859,Clear,Low,1.3,0
+IndiGo,DEL,9,1,1584,Cloudy,Medium,0.8,0
+IndiGo,DEL,19,0,877,Clear,Low,2.0,0
+Vistara,HYD,12,1,1976,Cloudy,High,35.0,1
+SpiceJet,BLR,6,2,518,Rain,Medium,5.5,0
+IndiGo,BOM,20,1,1557,Rain,Medium,51.1,1
+IndiGo,BLR,21,2,1261,Clear,High,36.8,1
+Vistara,BOM,15,6,653,Cloudy,Medium,3.4,0
+SpiceJet,BOM,18,2,2045,Clear,High,37.5,1
+Air India,HYD,7,4,1742,Clear,High,1.5,0
+IndiGo,BLR,11,4,266,Clear,Low,32.1,1
+IndiGo,HYD,11,0,419,Clear,Medium,11.7,0
+IndiGo,BLR,19,1,359,Cloudy,Medium,38.9,1
+SpiceJet,CCU,11,2,1060,Rain,Low,0.0,0
+IndiGo,DEL,18,3,1063,Clear,Medium,2.2,0
+IndiGo,DEL,10,0,1661,Cloudy,Low,22.6,1
+SpiceJet,DEL,16,4,1568,Cloudy,High,0.3,0
+Vistara,BLR,8,2,279,Rain,Medium,5.7,0
+SpiceJet,BLR,15,2,1178,Cloudy,Medium,4.0,0
+Air India,HYD,6,4,1780,Clear,Medium,6.8,0
+Air India,BOM,18,6,2000,Clear,High,14.4,0
+Air India,DEL,5,6,819,Cloudy,Medium,1.1,0
+IndiGo,BLR,23,6,335,Clear,High,4.1,0
+Air India,CCU,20,2,548,Rain,High,0.6,0
+Air India,BOM,15,0,913,Rain,Low,3.0,0
+Air India,DEL,22,1,1114,Rain,Low,51.4,1
+Vistara,BOM,20,2,935,Clear,Low,2.2,0
+Vistara,BOM,7,2,426,Cloudy,Medium,26.6,1
+IndiGo,DEL,19,1,913,Cloudy,Medium,45.7,1
+IndiGo,BOM,12,1,815,Clear,Medium,68.1,1
+IndiGo,BLR,21,1,1200,Clear,High,2.7,0
+IndiGo,BOM,21,4,404,Clear,Low,10.2,0
+IndiGo,BOM,23,3,1791,Clear,High,55.6,1
+IndiGo,DEL,13,0,1063,Storm,Medium,8.5,0
+SpiceJet,CCU,8,3,869,Rain,Medium,1.8,0
+Air India,BOM,7,5,2017,Clear,Low,0.1,0
+Vistara,BOM,8,2,1701,Clear,Medium,26.6,1
+IndiGo,DEL,23,2,516,Clear,High,2.7,0
+IndiGo,BLR,16,1,535,Clear,Medium,0.5,0
+IndiGo,HYD,11,2,254,Clear,Medium,15.9,1
+IndiGo,DEL,13,1,1343,Cloudy,Medium,1.3,0
+IndiGo,DEL,8,6,941,Cloudy,Medium,2.1,0
+Vistara,DEL,15,6,981,Rain,Medium,3.0,0
+IndiGo,BLR,13,2,1243,Rain,Medium,3.1,0
+IndiGo,CCU,20,6,1301,Clear,High,5.2,0
+Air India,BOM,5,5,251,Cloudy,Medium,2.6,0
+Air India,BOM,22,0,460,Clear,Low,3.6,0
+Air India,HYD,6,3,1788,Clear,High,26.6,1
+IndiGo,HYD,12,4,2109,Clear,Medium,0.4,0
+SpiceJet,DEL,11,2,1882,Clear,High,21.3,1
+IndiGo,DEL,18,3,2017,Clear,Medium,2.5,0
+Air India,BOM,17,3,1153,Clear,Low,2.7,0
+SpiceJet,HYD,8,4,1861,Clear,Medium,1.8,0
+Vistara,BLR,14,2,1970,Rain,Low,4.1,0
+IndiGo,BLR,15,4,1990,Clear,High,4.7,0
+Air India,HYD,13,1,541,Clear,High,2.1,0
+IndiGo,DEL,5,6,536,Storm,Medium,38.9,1
+IndiGo,BOM,8,0,1035,Cloudy,Medium,1.7,0
+IndiGo,DEL,14,0,1232,Clear,Medium,3.4,0
+SpiceJet,HYD,9,0,2118,Rain,Medium,2.1,0
+IndiGo,BLR,15,2,869,Clear,Low,5.5,0
+SpiceJet,BOM,8,4,1871,Clear,High,2.5,0
+IndiGo,DEL,18,6,1980,Clear,Medium,0.6,0
+Vistara,HYD,8,3,2132,Clear,Medium,31.6,1
+SpiceJet,HYD,17,1,619,Rain,Low,19.6,1
+IndiGo,BLR,20,2,721,Clear,High,24.8,1
+IndiGo,DEL,11,0,678,Cloudy,High,0.9,0
+IndiGo,CCU,7,3,1683,Cloudy,Medium,2.0,0
+Vistara,HYD,5,5,1589,Storm,Medium,0.5,0
+IndiGo,BLR,11,0,1043,Clear,High,1.3,0
+Air India,BLR,7,5,423,Clear,Medium,2.9,0
+Air India,CCU,21,1,1265,Rain,High,0.1,0
+SpiceJet,CCU,23,4,1678,Cloudy,High,2.1,0
+Air India,BLR,23,5,1174,Clear,High,0.4,0
+Air India,BOM,22,5,772,Clear,Low,41.6,1
+Vistara,BOM,16,4,1404,Rain,Medium,0.3,0
+IndiGo,HYD,11,4,1538,Cloudy,High,102.3,1
+SpiceJet,BLR,13,1,1402,Cloudy,Medium,5.5,0
+IndiGo,DEL,9,0,1952,Rain,High,1.8,0
+Air India,DEL,20,2,862,Clear,Medium,90.0,1
+Vistara,CCU,13,4,1438,Clear,High,60.4,1
+Air India,CCU,12,4,1917,Cloudy,Medium,26.5,1
+SpiceJet,CCU,18,5,664,Rain,Low,3.6,0
+IndiGo,BOM,12,2,799,Clear,Medium,1.0,0
+IndiGo,HYD,11,6,345,Cloudy,Low,4.3,0
+IndiGo,HYD,9,3,981,Clear,Medium,5.7,0
+Air India,BOM,6,1,336,Clear,High,2.2,0
+Air India,DEL,5,5,1705,Rain,Low,5.1,0
+IndiGo,CCU,12,0,423,Clear,High,4.7,0
+IndiGo,DEL,23,2,1600,Clear,Low,31.6,1
+IndiGo,BLR,9,5,1380,Rain,Medium,0.3,0
+IndiGo,BLR,17,5,2176,Clear,High,3.1,0
+IndiGo,BLR,11,1,929,Clear,Medium,2.1,0
+Vistara,DEL,10,1,922,Rain,High,4.0,0
+Air India,HYD,8,0,724,Clear,High,0.6,0
+IndiGo,DEL,15,0,1297,Cloudy,Medium,5.3,0
+SpiceJet,HYD,17,5,677,Clear,High,1.2,0
+SpiceJet,DEL,11,5,471,Clear,Low,4.6,0
+IndiGo,BLR,15,3,2099,Cloudy,Medium,8.7,0
+IndiGo,HYD,14,3,1574,Clear,Medium,2.7,0
+IndiGo,DEL,10,2,481,Rain,High,74.4,1
+IndiGo,DEL,18,1,1455,Rain,Medium,1.0,0
+SpiceJet,HYD,15,0,844,Rain,Medium,32.4,1
+Vistara,DEL,6,4,601,Clear,High,6.5,0
+IndiGo,DEL,14,0,1169,Clear,Low,4.0,0
+SpiceJet,BOM,12,0,1785,Rain,High,50.9,1
+IndiGo,CCU,20,5,250,Clear,Low,22.7,1
+Air India,BLR,10,4,942,Cloudy,Medium,2.1,0
+SpiceJet,BOM,23,3,2045,Rain,Medium,2.3,0
+IndiGo,CCU,16,1,1018,Clear,Medium,10.5,0
+IndiGo,BOM,7,1,443,Clear,Medium,8.3,0
+Air India,BOM,12,3,1085,Cloudy,High,65.4,1
+Vistara,BOM,21,2,1580,Cloudy,High,1.0,0
+IndiGo,BOM,9,3,2192,Clear,Low,3.2,0
+IndiGo,BOM,18,1,1476,Cloudy,Low,27.4,1
+IndiGo,BLR,19,1,348,Rain,Low,43.3,1
+Air India,DEL,18,0,1827,Clear,Medium,0.4,0
+Air India,BLR,6,2,1771,Clear,Low,2.0,0
+SpiceJet,DEL,12,1,1520,Cloudy,Medium,5.2,0
+SpiceJet,BOM,11,1,1998,Rain,High,0.0,0
+Vistara,DEL,11,3,1750,Storm,High,2.6,0
+SpiceJet,BLR,21,3,702,Clear,High,0.4,0
+IndiGo,HYD,5,1,1071,Rain,Low,70.3,1
+Air India,BOM,15,4,1239,Cloudy,Medium,3.3,0
+IndiGo,DEL,23,2,1202,Cloudy,Low,5.8,0
+IndiGo,DEL,21,2,1495,Clear,Medium,3.3,0
+Vistara,HYD,16,3,1618,Clear,Medium,1.8,0
+SpiceJet,DEL,23,0,452,Clear,High,13.0,0
+Vistara,HYD,12,2,1358,Clear,Medium,2.0,0
+IndiGo,BOM,16,4,325,Clear,Medium,28.7,1
+Air India,DEL,15,0,1247,Rain,Medium,46.5,1
+Air India,HYD,5,3,1073,Clear,High,18.3,1
+IndiGo,BOM,5,0,650,Rain,Low,0.0,0
+IndiGo,DEL,22,4,2182,Clear,High,6.8,0
+Air India,CCU,8,0,753,Rain,Low,4.5,0
+IndiGo,DEL,11,1,359,Clear,Low,8.5,0
+Vistara,BOM,16,2,949,Cloudy,High,7.2,0
+IndiGo,BOM,15,4,1726,Cloudy,Low,43.1,1
+IndiGo,BOM,14,5,268,Rain,Medium,4.4,0
+SpiceJet,HYD,23,3,1211,Clear,Low,66.2,1
+IndiGo,DEL,19,0,1063,Clear,Medium,8.8,0
+Vistara,CCU,22,2,1938,Rain,Medium,1.0,0
+SpiceJet,BLR,17,5,255,Clear,High,2.7,0
+IndiGo,CCU,23,0,283,Cloudy,High,23.2,1
+SpiceJet,HYD,16,5,1351,Clear,Medium,5.8,0
+Air India,CCU,15,2,599,Clear,Medium,5.8,0
+SpiceJet,BLR,20,0,1622,Cloudy,Low,4.0,0
+SpiceJet,BOM,21,4,792,Cloudy,Medium,128.7,1
+SpiceJet,BOM,6,0,1346,Cloudy,Medium,4.4,0
+Air India,BLR,22,2,323,Clear,Low,10.5,0
+IndiGo,BOM,18,1,1602,Cloudy,High,47.6,1
+SpiceJet,HYD,22,4,1260,Storm,Medium,5.8,0
+Vistara,DEL,18,0,250,Clear,Low,2.3,0
+Air India,HYD,22,0,768,Clear,High,2.9,0
+Air India,DEL,10,3,365,Clear,Medium,16.4,1
+Air India,CCU,8,6,337,Cloudy,Medium,11.1,0
+SpiceJet,DEL,8,0,1612,Clear,Low,27.8,1
+Vistara,DEL,9,3,1084,Cloudy,Medium,1.5,0
+IndiGo,HYD,9,5,1815,Clear,Medium,1.3,0
+IndiGo,HYD,13,2,752,Cloudy,Medium,0.4,0
+Air India,HYD,8,3,1649,Rain,Medium,9.5,0
+Air India,CCU,8,5,1449,Clear,Low,0.7,0
+Air India,DEL,14,5,1542,Clear,Low,1.8,0
+IndiGo,HYD,20,2,1864,Clear,Low,1.5,0
+IndiGo,BOM,7,5,1629,Clear,Medium,1.2,0
+Air India,BLR,14,4,1703,Clear,Low,0.1,0
+Air India,BOM,17,3,1692,Rain,High,1.7,0
+Air India,DEL,18,3,1121,Clear,Medium,26.8,1
+SpiceJet,BLR,6,6,1662,Clear,Low,0.5,0
+Air India,HYD,18,6,1892,Clear,Medium,17.7,1
+SpiceJet,DEL,5,6,1689,Clear,Low,8.3,0
+Air India,CCU,9,4,1434,Rain,Medium,19.0,1
+Air India,BLR,11,2,394,Clear,High,26.7,1
+Air India,DEL,21,0,1101,Clear,Medium,2.6,0
+IndiGo,BLR,8,0,373,Clear,Medium,1.1,0
+IndiGo,DEL,19,6,452,Storm,Medium,6.4,0
+Air India,DEL,23,2,954,Rain,Low,8.1,0
+Vistara,BLR,23,0,1155,Clear,High,0.4,0
+SpiceJet,DEL,10,1,1278,Cloudy,Medium,1.4,0
+IndiGo,DEL,6,0,2005,Rain,Medium,43.7,1
+Air India,HYD,9,3,1737,Cloudy,High,1.9,0
+IndiGo,DEL,19,4,1074,Clear,Medium,2.6,0
+SpiceJet,HYD,8,2,902,Cloudy,High,13.2,0
+SpiceJet,HYD,17,5,1639,Cloudy,Medium,47.9,1
+Air India,DEL,12,3,786,Clear,Low,11.1,0
+Air India,BOM,19,6,1973,Clear,Low,7.4,0
+IndiGo,DEL,16,5,1773,Clear,Medium,3.1,0
+Air India,BLR,16,0,1580,Clear,Medium,0.2,0
+Vistara,DEL,19,1,736,Clear,Medium,5.6,0
+SpiceJet,CCU,23,5,1462,Rain,Medium,1.6,0
+Air India,DEL,11,3,1850,Rain,Medium,6.9,0
+IndiGo,BLR,15,5,390,Clear,Medium,6.0,0
+IndiGo,DEL,16,2,595,Clear,Medium,1.8,0
+IndiGo,DEL,20,0,1254,Cloudy,Medium,2.3,0
+IndiGo,BOM,14,5,950,Clear,High,26.6,1
+IndiGo,BLR,12,5,1633,Clear,Low,0.2,0
+Vistara,CCU,21,4,1032,Rain,High,2.5,0
+Air India,DEL,23,2,2193,Clear,Low,4.9,0
+IndiGo,DEL,15,0,834,Clear,Low,2.8,0
+IndiGo,BOM,6,5,952,Cloudy,Medium,2.2,0
+IndiGo,BOM,10,4,256,Cloudy,Low,4.3,0
+SpiceJet,CCU,13,4,732,Clear,Medium,42.3,1
+IndiGo,CCU,18,1,709,Cloudy,Low,3.1,0
+SpiceJet,CCU,17,5,1737,Rain,Medium,1.8,0
+SpiceJet,DEL,20,5,908,Clear,Medium,2.4,0
+IndiGo,BOM,5,6,646,Cloudy,Low,0.5,0
+Air India,HYD,13,3,861,Clear,Medium,1.2,0
+Vistara,BOM,18,5,1347,Clear,Low,10.9,0
+IndiGo,BLR,23,2,1781,Clear,High,0.4,0
+IndiGo,DEL,7,4,2158,Clear,Low,11.5,0
+Vistara,BOM,21,4,342,Clear,Medium,25.7,1
+Vistara,HYD,5,5,1889,Rain,Medium,0.2,0
+Air India,DEL,8,5,1008,Clear,Medium,9.9,0
+Air India,CCU,21,0,1826,Rain,High,91.6,1
+IndiGo,BOM,19,5,323,Clear,Medium,5.3,0
+SpiceJet,DEL,23,5,1470,Rain,Medium,3.9,0
+Air India,DEL,16,3,2064,Clear,Medium,2.8,0
+IndiGo,DEL,16,3,326,Clear,Medium,3.4,0
+SpiceJet,BOM,15,5,1790,Cloudy,Medium,41.5,1
+Vistara,DEL,14,3,472,Rain,Low,31.8,1
+SpiceJet,BLR,14,2,2165,Clear,Low,12.2,0
+IndiGo,HYD,10,5,1701,Clear,Low,8.6,0
+IndiGo,BOM,21,5,2024,Cloudy,High,32.0,1
+Vistara,DEL,11,1,2000,Cloudy,High,62.0,1
+Vistara,BOM,16,5,865,Clear,Low,1.6,0
+Air India,HYD,17,2,1061,Cloudy,Medium,3.6,0
+Air India,BLR,15,0,1598,Clear,Medium,1.6,0
+Air India,DEL,16,6,591,Clear,Medium,2.1,0
+IndiGo,BLR,5,1,847,Cloudy,Medium,5.7,0
+IndiGo,BOM,11,1,443,Storm,Medium,31.5,1
+IndiGo,BOM,13,1,1982,Clear,Low,3.7,0
+IndiGo,DEL,12,3,733,Clear,Medium,3.2,0
+SpiceJet,CCU,22,1,1050,Clear,Low,0.2,0
+IndiGo,DEL,22,1,1132,Cloudy,Low,5.4,0
+IndiGo,DEL,18,2,982,Clear,Medium,6.0,0
+Air India,DEL,11,1,1767,Clear,Medium,7.3,0
+IndiGo,BLR,5,1,2032,Clear,High,18.9,1
+IndiGo,BOM,19,6,1367,Rain,Low,67.7,1
+Air India,DEL,21,4,1881,Clear,Medium,9.9,0
+IndiGo,BOM,14,0,466,Cloudy,High,25.4,1
+Air India,BLR,20,0,2134,Clear,Medium,3.3,0
+Vistara,BOM,22,5,476,Clear,High,86.5,1
+IndiGo,CCU,15,1,379,Clear,High,8.2,0
+Vistara,BOM,8,1,293,Clear,High,10.2,0
+Vistara,DEL,5,4,724,Clear,High,0.6,0
+SpiceJet,CCU,19,5,1882,Clear,Medium,5.0,0
+Air India,HYD,15,2,836,Clear,Medium,3.0,0
+Air India,BOM,7,5,1792,Clear,High,2.9,0
+Air India,HYD,6,2,1077,Clear,High,28.3,1
+SpiceJet,BOM,23,0,452,Clear,Low,17.1,1
+IndiGo,BOM,11,5,1172,Clear,Medium,36.1,1
+Vistara,HYD,11,6,703,Clear,Medium,34.6,1
+Air India,HYD,16,6,818,Cloudy,High,2.2,0
+SpiceJet,BOM,11,0,1258,Rain,Low,1.5,0
+IndiGo,BLR,22,3,1791,Cloudy,Medium,1.7,0
+IndiGo,BOM,17,4,1394,Clear,Medium,2.4,0
+Air India,DEL,11,0,685,Storm,Low,22.9,1
+Air India,CCU,10,6,1649,Storm,High,8.1,0
+Air India,BLR,21,0,1608,Clear,Medium,2.3,0
+IndiGo,BLR,16,1,712,Clear,Low,9.2,0
+IndiGo,BLR,22,6,1910,Cloudy,Medium,7.9,0
+Air India,BLR,11,3,1894,Storm,High,70.5,1
+IndiGo,BOM,5,4,1427,Rain,Medium,62.3,1
+Vistara,CCU,22,3,827,Cloudy,Medium,0.8,0
+IndiGo,BLR,9,5,940,Cloudy,Medium,6.3,0
+IndiGo,BLR,21,0,1106,Storm,High,20.6,1
+IndiGo,BOM,18,4,616,Clear,High,43.1,1
+Air India,BOM,9,0,846,Clear,Medium,0.3,0
+Air India,DEL,19,1,511,Rain,Medium,7.6,0
+Air India,BOM,6,3,551,Clear,High,0.3,0
+Vistara,DEL,12,3,1701,Clear,Medium,5.2,0
+IndiGo,BLR,11,1,500,Clear,Medium,4.5,0
+SpiceJet,HYD,17,5,1164,Clear,High,1.0,0
+IndiGo,BOM,15,2,1087,Clear,High,3.2,0
+IndiGo,BOM,16,6,340,Cloudy,Medium,2.6,0
+Air India,BLR,14,0,1871,Clear,High,4.7,0
+IndiGo,DEL,19,1,2168,Cloudy,Medium,3.1,0
+Air India,CCU,8,2,1494,Clear,Medium,4.1,0
+SpiceJet,BOM,18,4,1559,Rain,Low,11.7,0
+SpiceJet,DEL,5,2,703,Cloudy,Medium,17.4,1
+Air India,DEL,6,1,1896,Storm,Medium,4.2,0
+Air India,CCU,18,3,1779,Clear,Medium,1.8,0
+IndiGo,DEL,8,6,1104,Clear,High,10.3,0
+IndiGo,BLR,19,0,1626,Rain,Low,6.0,0
+IndiGo,DEL,7,1,2113,Rain,High,11.4,0
+Air India,DEL,7,3,1425,Clear,Medium,19.8,1
+Vistara,HYD,22,5,639,Cloudy,Low,2.9,0
+IndiGo,DEL,8,0,894,Cloudy,Low,0.2,0
+Air India,DEL,22,1,611,Clear,Medium,37.1,1
+SpiceJet,BOM,11,1,896,Cloudy,Medium,22.8,1
+SpiceJet,HYD,20,4,1986,Clear,Medium,28.1,1
+Air India,BOM,22,0,619,Clear,Medium,2.4,0
+Air India,DEL,7,4,1988,Rain,Medium,5.3,0
+SpiceJet,CCU,11,2,806,Clear,Low,1.9,0
+Vistara,BLR,15,2,1223,Rain,Medium,39.8,1
+IndiGo,HYD,21,6,1280,Cloudy,Low,1.6,0
+Vistara,HYD,8,5,495,Storm,Low,0.4,0
+IndiGo,BLR,8,5,608,Clear,Low,1.3,0
+SpiceJet,BOM,11,6,845,Clear,Medium,1.1,0
+IndiGo,BOM,8,1,366,Clear,Medium,0.3,0
+IndiGo,BLR,10,5,1720,Cloudy,High,0.8,0
+IndiGo,BLR,7,1,1315,Clear,High,57.5,1
+Air India,CCU,20,2,1899,Cloudy,Medium,0.1,0
+IndiGo,BLR,20,3,1933,Clear,Medium,1.9,0
+IndiGo,BOM,7,5,927,Clear,Low,1.4,0
+Air India,BOM,15,4,1843,Rain,Medium,14.6,0
+IndiGo,BLR,17,3,369,Rain,Medium,0.9,0
+SpiceJet,BOM,16,2,1087,Clear,Medium,31.4,1
+Vistara,HYD,23,4,1548,Cloudy,High,72.2,1
+Air India,BLR,17,3,1159,Clear,Low,7.0,0
+IndiGo,DEL,18,3,1692,Cloudy,Low,30.1,1
+IndiGo,BLR,5,4,1924,Clear,High,3.5,0
+Vistara,BLR,6,4,1076,Clear,Medium,2.5,0
+IndiGo,CCU,16,2,785,Clear,Medium,1.2,0
+IndiGo,BOM,22,0,1387,Clear,Low,3.1,0
+Vistara,BLR,12,2,1943,Rain,Medium,8.8,0
+Vistara,BOM,17,2,2175,Clear,High,3.0,0
+IndiGo,BLR,8,1,1840,Clear,Medium,4.3,0
+Air India,DEL,13,1,727,Clear,Medium,6.3,0
+Air India,CCU,19,6,650,Clear,Medium,4.0,0
+SpiceJet,CCU,17,1,1367,Cloudy,Medium,28.4,1
+IndiGo,BLR,7,5,1034,Clear,Medium,3.9,0
+IndiGo,BLR,21,0,1441,Cloudy,Medium,0.7,0
+Air India,DEL,22,6,2050,Rain,Low,23.9,1
+IndiGo,BLR,14,1,1320,Clear,Medium,3.5,0
+Air India,BOM,11,2,943,Rain,High,8.8,0
+IndiGo,BLR,15,5,1944,Clear,High,3.4,0
+Vistara,DEL,20,1,1106,Clear,High,1.9,0
+SpiceJet,BLR,13,3,1429,Clear,Medium,11.0,0
+Air India,BOM,5,5,513,Clear,High,7.8,0
+SpiceJet,BLR,6,0,1240,Clear,High,3.3,0
+IndiGo,BLR,20,0,1081,Clear,Low,8.1,0
+Air India,DEL,19,5,489,Rain,Medium,0.3,0
+IndiGo,BOM,19,1,662,Clear,Low,0.1,0
+Vistara,HYD,7,6,1621,Rain,High,6.6,0
+SpiceJet,BLR,8,6,602,Clear,High,4.5,0
+Vistara,DEL,12,6,507,Cloudy,High,4.1,0
+Vistara,BOM,9,6,362,Clear,Medium,1.3,0
+Vistara,BOM,12,5,301,Clear,High,0.2,0
+IndiGo,BLR,15,2,1097,Clear,Low,60.8,1
+Vistara,BLR,10,6,1202,Rain,Low,0.5,0
+Air India,DEL,7,2,1467,Rain,Medium,4.8,0
+Air India,BLR,12,4,1366,Clear,High,27.7,1
+Air India,HYD,18,0,1296,Cloudy,High,3.4,0
+IndiGo,HYD,16,6,2198,Cloudy,Medium,0.7,0
+IndiGo,DEL,11,4,737,Cloudy,Medium,6.1,0
+IndiGo,BOM,10,6,1639,Clear,Medium,3.9,0
+IndiGo,BOM,16,2,405,Cloudy,Low,3.1,0
+Air India,DEL,8,2,1904,Rain,High,18.0,1
+Vistara,BOM,20,3,957,Clear,Medium,13.8,0
+Air India,DEL,21,6,925,Clear,Low,4.1,0
+Air India,DEL,5,3,513,Clear,Medium,1.3,0
+Air India,BLR,23,5,1242,Rain,Medium,58.3,1
+Air India,DEL,5,1,1029,Clear,High,34.3,1
+IndiGo,BLR,13,5,2149,Clear,Low,2.5,0
+SpiceJet,DEL,17,5,597,Clear,Low,2.6,0
+IndiGo,BLR,11,6,1063,Rain,High,60.7,1
+SpiceJet,BOM,8,0,2005,Cloudy,Medium,21.3,1
+SpiceJet,HYD,5,2,1824,Clear,Medium,56.0,1
+Air India,HYD,18,0,1740,Clear,Low,1.2,0
+Vistara,BOM,5,2,1275,Cloudy,High,25.3,1
+IndiGo,BLR,14,5,1952,Clear,Medium,3.9,0
+Vistara,DEL,12,4,686,Clear,Low,29.3,1
+SpiceJet,BLR,23,5,1828,Storm,Low,3.9,0
+SpiceJet,DEL,22,5,1381,Clear,Low,60.1,1
+Air India,BOM,20,6,932,Clear,Low,5.1,0
+SpiceJet,DEL,18,6,675,Clear,Low,10.3,0
+Vistara,CCU,15,4,1267,Cloudy,Low,2.9,0
+Air India,BOM,11,6,255,Rain,Low,41.7,1
+SpiceJet,BLR,8,0,1643,Clear,Medium,3.3,0
+SpiceJet,BOM,23,5,709,Cloudy,Medium,38.3,1
+Air India,BOM,12,3,1008,Rain,Medium,33.1,1
+Vistara,DEL,13,6,626,Rain,High,11.6,0
+IndiGo,CCU,7,3,1157,Clear,Medium,2.6,0
+Air India,HYD,10,1,973,Clear,High,19.7,1
+IndiGo,DEL,17,5,616,Rain,High,18.2,1
+IndiGo,HYD,13,6,1982,Clear,High,2.7,0
+SpiceJet,BOM,16,0,1730,Clear,Low,2.6,0
+IndiGo,DEL,9,0,1006,Clear,Low,2.9,0
+IndiGo,BLR,6,4,362,Rain,Medium,1.3,0
+IndiGo,DEL,21,3,1898,Clear,Low,2.5,0
+Air India,DEL,13,3,1609,Clear,Low,1.0,0
+SpiceJet,BLR,11,0,1333,Cloudy,Low,9.8,0
+Vistara,DEL,10,4,1429,Clear,Medium,40.2,1
+IndiGo,CCU,17,3,264,Clear,High,6.6,0
+Air India,BLR,15,5,1174,Clear,Medium,20.7,1
+Air India,HYD,12,2,618,Clear,High,5.0,0
+Air India,BLR,22,2,1520,Storm,High,5.0,0
+Air India,HYD,22,0,2065,Clear,Low,0.5,0
+IndiGo,BOM,8,3,1285,Rain,Medium,3.4,0
+Air India,BLR,17,4,1428,Clear,Low,17.2,1
+Air India,BOM,23,1,1551,Clear,High,30.8,1
+Air India,CCU,14,5,2062,Clear,Medium,5.0,0
+Air India,DEL,5,6,324,Clear,Medium,7.0,0
+SpiceJet,BLR,7,1,854,Clear,Medium,0.1,0
+SpiceJet,HYD,17,4,773,Clear,Medium,16.0,1
+IndiGo,BOM,22,4,1647,Storm,High,28.4,1
+SpiceJet,HYD,7,0,1123,Clear,High,5.6,0
+Vistara,BOM,15,1,1755,Rain,Medium,0.4,0
+IndiGo,DEL,14,2,1171,Clear,Medium,1.9,0
+Air India,BLR,10,0,2152,Clear,Low,2.7,0
+IndiGo,BOM,17,2,1745,Cloudy,Low,31.8,1
+SpiceJet,DEL,21,1,285,Clear,Low,19.5,1
+IndiGo,DEL,9,6,2177,Clear,Medium,30.0,1
+SpiceJet,DEL,6,4,2106,Clear,High,43.8,1
+IndiGo,HYD,11,2,334,Clear,High,2.0,0
+Air India,CCU,10,5,1013,Cloudy,Low,3.1,0
+Vistara,BLR,18,0,2142,Clear,Medium,88.8,1
+IndiGo,DEL,15,4,1884,Storm,Low,38.3,1
+Vistara,BLR,5,4,1163,Clear,High,2.3,0
+Vistara,HYD,11,5,1312,Clear,High,62.1,1
+Vistara,HYD,18,1,307,Clear,Medium,21.9,1
+IndiGo,BOM,14,4,1351,Clear,Medium,7.6,0
+SpiceJet,DEL,15,5,1549,Rain,Medium,4.7,0
+IndiGo,CCU,10,5,950,Rain,Medium,2.6,0
+IndiGo,HYD,11,1,848,Clear,Low,3.8,0
+Vistara,DEL,7,6,1865,Clear,Medium,6.0,0
+SpiceJet,HYD,6,1,1124,Rain,Low,86.7,1
+Air India,DEL,5,2,764,Clear,Medium,2.8,0
+IndiGo,DEL,16,1,980,Clear,Medium,1.6,0
+SpiceJet,HYD,7,1,1209,Clear,Medium,2.6,0
+SpiceJet,BLR,15,1,756,Clear,Medium,6.1,0
+Air India,BOM,23,0,1342,Clear,Medium,51.8,1
+Vistara,CCU,18,5,1929,Clear,High,1.3,0
+IndiGo,HYD,15,4,1697,Rain,Medium,12.6,0
+IndiGo,DEL,7,2,701,Clear,Medium,3.1,0
+Air India,BLR,14,3,1169,Rain,Low,15.2,1
+Vistara,HYD,21,4,1310,Cloudy,Medium,56.4,1
+IndiGo,BLR,12,1,1576,Clear,Medium,1.4,0
+IndiGo,CCU,20,2,1725,Clear,Low,19.3,1
+IndiGo,BLR,18,6,1196,Clear,Low,0.7,0
+Vistara,DEL,10,0,864,Rain,Medium,1.3,0
+IndiGo,DEL,7,6,1535,Clear,Medium,42.4,1
+Air India,HYD,5,6,495,Rain,Medium,19.9,1
+Vistara,CCU,10,1,1564,Cloudy,Medium,2.9,0
+IndiGo,DEL,11,2,1997,Cloudy,Medium,28.8,1
+Air India,DEL,17,1,1633,Clear,Medium,0.5,0
+Air India,HYD,15,3,1095,Cloudy,Low,2.5,0
+SpiceJet,DEL,14,1,1855,Cloudy,Medium,2.9,0
+IndiGo,DEL,18,5,1287,Cloudy,Medium,3.2,0
+IndiGo,CCU,19,2,1304,Clear,High,7.4,0
+IndiGo,HYD,18,6,1911,Cloudy,Medium,1.3,0
+SpiceJet,CCU,22,5,626,Clear,Medium,0.2,0
+SpiceJet,BLR,11,2,1770,Cloudy,High,5.5,0
+IndiGo,BOM,20,4,1575,Clear,High,3.4,0
+IndiGo,CCU,12,0,1281,Clear,Low,5.2,0
+Vistara,BOM,8,0,400,Cloudy,High,3.4,0
+IndiGo,DEL,7,3,1743,Clear,Low,1.4,0
+IndiGo,CCU,6,3,676,Cloudy,High,64.8,1
+Air India,BLR,23,2,1996,Cloudy,Low,1.1,0
+IndiGo,CCU,8,0,1794,Cloudy,Medium,50.3,1
+IndiGo,DEL,20,5,959,Cloudy,High,46.3,1
+Air India,CCU,19,2,1098,Clear,Low,4.6,0
+IndiGo,BLR,13,3,299,Clear,High,2.0,0
+Air India,BLR,22,2,1221,Cloudy,Medium,1.2,0
+SpiceJet,CCU,22,3,362,Clear,Low,4.0,0
+Air India,BOM,22,4,2175,Clear,High,11.5,0
+IndiGo,BLR,14,5,1498,Clear,Medium,4.5,0
+SpiceJet,BLR,10,3,708,Clear,High,44.3,1
+IndiGo,HYD,5,1,1817,Storm,High,10.4,0
+SpiceJet,CCU,20,6,288,Clear,Low,29.5,1
+IndiGo,BLR,21,1,1321,Clear,Medium,0.3,0
+SpiceJet,DEL,15,0,467,Rain,Medium,6.5,0
+IndiGo,DEL,6,0,356,Storm,Medium,54.3,1
+IndiGo,CCU,20,5,726,Clear,Low,6.4,0
+Air India,CCU,10,2,823,Rain,Medium,17.8,1
+IndiGo,CCU,15,0,1665,Clear,High,2.7,0
+IndiGo,DEL,17,5,1987,Cloudy,Low,2.9,0
+SpiceJet,BOM,7,2,1762,Clear,Medium,2.5,0
+SpiceJet,HYD,6,6,1692,Clear,Medium,0.7,0
+IndiGo,HYD,6,6,1352,Clear,Low,10.4,0
+Vistara,DEL,23,0,973,Cloudy,Low,4.6,0
+SpiceJet,BLR,23,4,747,Clear,Low,0.5,0
+Vistara,DEL,13,4,2094,Clear,Medium,1.3,0
+SpiceJet,BOM,13,1,1267,Cloudy,Low,10.5,0
+SpiceJet,DEL,12,2,1350,Clear,High,26.0,1
+Air India,DEL,11,3,279,Rain,High,4.4,0
+Air India,DEL,15,1,1143,Clear,Low,0.6,0
+Vistara,CCU,11,5,1579,Clear,High,1.0,0
+IndiGo,HYD,16,1,1215,Clear,High,2.5,0
+IndiGo,CCU,12,6,1447,Clear,Low,4.1,0
+IndiGo,BOM,16,5,1828,Clear,High,3.0,0
+Vistara,BOM,22,4,292,Clear,Medium,50.5,1
+Air India,BOM,8,0,2013,Cloudy,Medium,22.0,1
+SpiceJet,BLR,6,0,1843,Clear,Low,7.8,0
+SpiceJet,BOM,15,1,1068,Clear,High,2.4,0
+Vistara,HYD,7,3,1738,Rain,High,5.4,0
+IndiGo,HYD,9,5,379,Clear,High,7.9,0
+SpiceJet,HYD,20,1,851,Cloudy,High,3.7,0
+Vistara,DEL,12,4,460,Rain,Low,57.9,1
+IndiGo,BLR,15,0,1488,Clear,Medium,4.4,0
+SpiceJet,DEL,19,1,1919,Cloudy,Medium,4.3,0
+IndiGo,DEL,7,4,1422,Rain,Low,3.8,0
+Air India,BLR,14,5,1637,Clear,Low,6.1,0
+Air India,BLR,5,5,529,Storm,High,39.8,1
+IndiGo,HYD,14,3,2071,Clear,Medium,9.5,0
+IndiGo,DEL,9,0,626,Cloudy,Low,0.1,0
+IndiGo,CCU,22,2,1276,Clear,High,5.3,0
+IndiGo,CCU,9,5,1582,Clear,High,9.1,0
+Air India,BOM,8,0,1920,Storm,Medium,1.3,0
+IndiGo,HYD,5,4,2070,Clear,Medium,1.7,0
+IndiGo,DEL,7,4,1417,Storm,Medium,25.1,1
+SpiceJet,HYD,9,5,1373,Cloudy,Medium,81.6,1
+SpiceJet,HYD,9,1,1063,Rain,Medium,23.8,1
+Air India,HYD,19,1,1357,Storm,Medium,19.4,1
+Vistara,HYD,21,1,1565,Cloudy,Low,2.0,0
+IndiGo,BOM,21,2,1511,Storm,Medium,23.2,1
+SpiceJet,HYD,23,3,1405,Cloudy,Medium,1.9,0
+IndiGo,BLR,22,0,1109,Clear,Medium,96.7,1
+SpiceJet,DEL,13,3,631,Cloudy,Medium,4.8,0
+Vistara,DEL,12,1,355,Clear,Medium,1.8,0
+SpiceJet,HYD,17,3,1070,Clear,Medium,0.6,0
+Air India,BLR,11,2,1023,Clear,Medium,8.7,0
+Air India,BOM,16,6,1435,Clear,Low,1.3,0
+IndiGo,CCU,23,2,2005,Clear,High,1.7,0
+SpiceJet,BLR,8,6,1618,Clear,Low,0.3,0
+SpiceJet,BOM,19,1,1819,Cloudy,Medium,28.8,1
+Vistara,BOM,22,0,1377,Cloudy,Low,41.2,1
+Air India,BLR,15,1,2058,Rain,Medium,16.1,1
+IndiGo,HYD,11,2,2082,Storm,Medium,33.7,1
+Air India,BLR,9,6,548,Rain,Medium,37.2,1
+IndiGo,BOM,8,1,1496,Cloudy,High,35.9,1
+IndiGo,HYD,11,5,1236,Clear,High,5.3,0
+IndiGo,BLR,19,4,2145,Rain,Medium,3.9,0
+SpiceJet,HYD,14,2,1390,Clear,Medium,3.3,0
+IndiGo,DEL,9,2,281,Clear,High,0.6,0
+IndiGo,HYD,15,6,659,Clear,High,3.6,0
+IndiGo,BOM,20,5,502,Cloudy,Medium,5.5,0
+Vistara,DEL,5,1,641,Cloudy,High,92.4,1
+SpiceJet,BLR,5,6,436,Clear,High,37.8,1
+IndiGo,BLR,23,2,1774,Rain,High,5.3,0
+IndiGo,BLR,19,0,1213,Clear,Low,3.2,0
+Air India,HYD,15,5,1560,Clear,High,2.2,0
+IndiGo,BOM,22,6,2199,Clear,Medium,8.7,0
+Air India,DEL,16,3,1512,Clear,Medium,1.4,0
+Air India,BOM,14,4,1184,Cloudy,Medium,11.9,0
+Vistara,BOM,9,1,770,Clear,Medium,0.1,0
+IndiGo,BLR,20,5,1721,Clear,High,1.9,0
+SpiceJet,HYD,19,2,1238,Clear,Medium,6.7,0
+IndiGo,HYD,10,1,1725,Rain,Low,3.4,0
+Vistara,DEL,19,3,294,Storm,Medium,46.4,1
+Vistara,BOM,18,1,568,Cloudy,Low,67.1,1
+SpiceJet,DEL,6,4,503,Cloudy,Medium,4.5,0
+Air India,BLR,8,5,1578,Rain,Medium,20.3,1
+IndiGo,DEL,16,2,1260,Clear,Medium,9.9,0
+SpiceJet,BLR,16,5,868,Clear,Low,2.6,0
+SpiceJet,HYD,17,3,853,Clear,Low,14.4,0
+IndiGo,BLR,12,6,1433,Clear,Medium,4.0,0
+Air India,BOM,20,1,2133,Clear,Medium,0.4,0
+Air India,BOM,13,4,2191,Clear,High,34.1,1
+SpiceJet,BLR,8,3,1169,Clear,High,16.7,1
+SpiceJet,BLR,7,6,1557,Clear,Medium,37.0,1
+Air India,DEL,21,1,412,Clear,Medium,3.3,0
+Air India,HYD,18,1,2093,Clear,Low,62.9,1
+IndiGo,BOM,13,6,284,Rain,High,91.8,1
+IndiGo,BOM,8,6,917,Cloudy,Medium,25.6,1
+IndiGo,DEL,6,5,1664,Clear,Low,6.5,0
+SpiceJet,BOM,7,3,2140,Clear,Medium,1.0,0
+Air India,BOM,7,2,584,Clear,Medium,9.5,0
+Air India,DEL,15,4,1538,Clear,Medium,7.3,0
+IndiGo,BLR,8,5,616,Clear,Low,6.3,0
+IndiGo,BOM,7,1,348,Clear,Medium,4.2,0
+Air India,CCU,10,0,1076,Rain,Low,5.2,0
+IndiGo,CCU,18,0,1374,Rain,Medium,41.2,1
+IndiGo,DEL,14,2,764,Rain,High,3.8,0
+SpiceJet,DEL,7,4,2147,Cloudy,High,25.0,1
+IndiGo,HYD,19,3,1452,Cloudy,Medium,17.0,1
+IndiGo,CCU,14,4,1104,Cloudy,Low,0.5,0
+Air India,HYD,8,3,1197,Rain,Medium,0.7,0
+SpiceJet,DEL,18,1,1155,Cloudy,Medium,20.2,1
+IndiGo,DEL,23,5,467,Cloudy,High,0.7,0
+SpiceJet,DEL,15,5,1432,Rain,Medium,33.0,1
+Vistara,HYD,8,6,1780,Cloudy,Medium,0.7,0
+Air India,BLR,10,5,1071,Clear,High,2.4,0
+Air India,BOM,16,2,1080,Clear,Medium,2.6,0
+SpiceJet,BLR,23,4,2025,Clear,Medium,21.7,1
+Air India,DEL,22,2,1441,Clear,High,31.3,1
+IndiGo,BLR,22,6,830,Clear,Low,24.2,1
+Air India,DEL,20,4,257,Clear,Medium,21.9,1
+IndiGo,BLR,15,5,1855,Clear,High,0.4,0
+IndiGo,HYD,17,1,1471,Storm,Medium,18.2,1
+IndiGo,BLR,18,0,1470,Clear,Medium,6.2,0
+IndiGo,BOM,18,0,801,Clear,Low,57.2,1
+IndiGo,HYD,17,3,612,Clear,Medium,2.0,0
+Air India,BLR,7,6,1214,Clear,Medium,22.6,1
+Vistara,DEL,21,4,1727,Cloudy,Medium,12.0,0
+IndiGo,DEL,5,5,830,Cloudy,Medium,0.6,0
+Air India,BLR,13,3,1277,Clear,Medium,1.4,0
+Air India,BOM,13,6,2192,Clear,Medium,33.9,1
+IndiGo,DEL,23,6,677,Clear,High,20.8,1
+IndiGo,DEL,6,1,700,Cloudy,Medium,1.5,0
+IndiGo,DEL,14,6,710,Rain,Medium,7.0,0
+IndiGo,BOM,11,0,2030,Rain,High,1.4,0
+IndiGo,BLR,6,4,1281,Clear,Low,4.1,0
+IndiGo,DEL,9,3,2040,Cloudy,Medium,11.2,0
+Air India,BLR,13,2,2098,Rain,Low,6.0,0
+IndiGo,BOM,22,6,1070,Rain,Medium,35.7,1
+IndiGo,BOM,12,4,357,Clear,High,8.8,0
+IndiGo,DEL,21,0,842,Clear,Medium,32.6,1
+Air India,HYD,18,0,1310,Clear,High,4.1,0
+IndiGo,CCU,20,0,993,Clear,Low,5.6,0
+Air India,BOM,21,2,254,Cloudy,Medium,2.2,0
+IndiGo,DEL,18,0,2179,Clear,Medium,48.1,1
+IndiGo,DEL,18,1,841,Clear,Low,6.3,0
+Vistara,DEL,7,5,1456,Rain,Medium,6.4,0
+IndiGo,HYD,18,6,2096,Clear,Medium,5.2,0
+IndiGo,DEL,5,5,1312,Storm,Medium,52.4,1
+IndiGo,CCU,19,3,1604,Rain,High,25.1,1
+Vistara,BLR,17,4,320,Rain,High,39.9,1
+Air India,BOM,19,6,1608,Rain,Medium,0.2,0
+Air India,HYD,17,0,1903,Clear,High,9.7,0
+Vistara,DEL,12,6,2040,Clear,Low,2.6,0
+IndiGo,HYD,12,5,413,Rain,Medium,28.3,1
+Vistara,DEL,16,2,695,Clear,Medium,9.0,0
+IndiGo,HYD,13,3,341,Clear,Medium,2.1,0
+Air India,BLR,11,3,2039,Cloudy,Medium,67.9,1
+Air India,DEL,14,1,785,Clear,Medium,1.5,0
+IndiGo,HYD,15,1,1286,Clear,High,1.3,0
+Vistara,DEL,9,2,1177,Clear,Medium,53.2,1
+IndiGo,DEL,17,0,1593,Clear,High,32.6,1
+Vistara,HYD,10,3,1995,Cloudy,Medium,3.8,0
+IndiGo,BOM,10,3,881,Clear,Medium,1.1,0
+Air India,CCU,12,2,1790,Clear,Medium,29.1,1
+Vistara,BLR,6,1,817,Clear,Medium,41.2,1
+IndiGo,BLR,16,6,635,Cloudy,Medium,5.3,0
+Vistara,BOM,18,4,457,Clear,High,18.5,1
+Air India,DEL,23,3,975,Clear,Medium,50.6,1
+SpiceJet,CCU,10,5,1342,Rain,Low,40.9,1
+IndiGo,DEL,15,2,1771,Clear,High,2.5,0
+Air India,BLR,14,1,1904,Cloudy,Medium,2.9,0
+SpiceJet,DEL,18,4,1277,Clear,High,0.5,0
+Air India,DEL,16,5,1047,Clear,Medium,0.9,0
+IndiGo,BLR,20,4,590,Clear,Medium,2.9,0
+IndiGo,HYD,21,3,2032,Rain,Medium,7.1,0
+Vistara,HYD,7,0,1022,Clear,Medium,2.6,0
+IndiGo,HYD,11,4,1741,Clear,Medium,3.1,0
+SpiceJet,BOM,17,4,1470,Clear,Low,21.3,1
+Vistara,BOM,15,2,2066,Clear,High,10.5,0
+IndiGo,DEL,14,1,2147,Rain,Medium,92.8,1
+IndiGo,HYD,8,6,1628,Storm,Medium,32.2,1
+SpiceJet,BOM,15,2,1540,Clear,Medium,42.4,1
+IndiGo,BLR,19,1,517,Clear,Medium,3.9,0
+Air India,DEL,5,4,281,Clear,Low,0.3,0
+SpiceJet,HYD,16,3,1314,Storm,Medium,26.0,1
+Air India,HYD,22,3,1624,Clear,Low,4.2,0
+IndiGo,HYD,15,4,1704,Clear,Low,1.0,0
+SpiceJet,DEL,23,2,739,Storm,Low,3.8,0
+Air India,CCU,11,1,1231,Storm,High,104.6,1
+IndiGo,DEL,5,1,1931,Clear,Low,57.0,1
+Air India,BOM,17,6,436,Clear,High,71.2,1
+Vistara,DEL,9,3,998,Cloudy,High,1.3,0
+Air India,DEL,5,2,2091,Rain,Low,36.6,1
+Air India,BLR,8,2,639,Clear,Medium,1.6,0
+IndiGo,DEL,22,5,867,Clear,Medium,2.5,0
+IndiGo,BOM,19,6,1162,Clear,High,41.2,1
+IndiGo,BLR,10,5,1592,Clear,Medium,0.9,0
+IndiGo,HYD,16,3,747,Clear,Medium,0.0,0
+Vistara,BLR,11,3,1795,Rain,Medium,5.6,0
+IndiGo,BLR,8,6,709,Clear,High,1.1,0
+SpiceJet,DEL,23,5,968,Clear,Low,1.2,0
+IndiGo,HYD,20,2,1367,Rain,High,1.0,0
+IndiGo,DEL,11,6,273,Clear,Low,3.3,0
+IndiGo,DEL,11,5,1746,Clear,Medium,4.1,0
+IndiGo,DEL,20,5,1554,Rain,Medium,1.3,0
+SpiceJet,BLR,13,0,1878,Clear,Low,2.6,0
+Vistara,BOM,12,0,786,Rain,Low,27.4,1
+Vistara,BLR,12,2,1025,Clear,Medium,32.9,1
+IndiGo,BOM,13,5,2002,Clear,High,30.3,1
+SpiceJet,BOM,14,0,380,Cloudy,Medium,0.1,0
+IndiGo,BOM,5,0,1207,Clear,Low,4.0,0
+Vistara,DEL,14,0,1193,Clear,Medium,2.8,0
+Air India,BOM,13,1,1122,Clear,Low,0.9,0
+IndiGo,BLR,10,6,1095,Cloudy,Medium,31.9,1
+IndiGo,BLR,11,5,1707,Clear,High,5.0,0
+IndiGo,DEL,13,5,634,Rain,High,35.3,1
+IndiGo,BLR,11,2,1987,Cloudy,High,33.6,1
+Vistara,BOM,22,4,1997,Clear,Medium,1.3,0
+SpiceJet,DEL,15,5,599,Clear,Medium,0.9,0
+Vistara,DEL,14,3,2149,Clear,High,23.7,1
+IndiGo,BOM,9,5,760,Cloudy,Low,1.7,0
+Air India,BOM,22,3,350,Clear,Low,6.4,0
+IndiGo,BLR,5,2,1026,Cloudy,Medium,0.2,0
+Air India,DEL,15,4,1801,Clear,High,15.1,1
+IndiGo,HYD,8,6,1896,Clear,Medium,1.7,0
+IndiGo,BOM,19,5,1509,Cloudy,High,17.5,1
+Air India,BLR,12,3,1831,Clear,Medium,0.6,0
+IndiGo,HYD,10,4,759,Clear,Medium,1.9,0
+Air India,BOM,6,6,1964,Cloudy,Medium,5.2,0
+Air India,DEL,20,5,1488,Cloudy,High,17.3,1
+IndiGo,BLR,12,3,510,Clear,Low,1.4,0
+Vistara,CCU,10,1,500,Clear,High,0.8,0
+Air India,CCU,21,6,771,Clear,Medium,7.8,0
+SpiceJet,DEL,5,6,385,Cloudy,High,16.1,1
+Air India,HYD,13,0,801,Clear,High,2.9,0
+SpiceJet,BOM,8,0,2187,Cloudy,Medium,2.2,0
+SpiceJet,DEL,7,0,718,Cloudy,Medium,6.3,0
+Vistara,BLR,5,2,1490,Rain,Medium,6.6,0
+Air India,BOM,8,1,2156,Clear,High,38.5,1
+IndiGo,BLR,22,6,743,Clear,High,3.8,0
+IndiGo,HYD,13,6,1607,Clear,Medium,56.5,1
+Air India,BOM,23,1,1127,Clear,Low,21.9,1
+IndiGo,BLR,10,5,806,Clear,High,1.1,0
+IndiGo,BOM,19,0,2102,Rain,High,7.9,0
+IndiGo,DEL,6,5,1530,Clear,Medium,7.3,0
+Air India,BOM,7,2,1105,Clear,High,0.5,0
+IndiGo,CCU,5,0,1833,Clear,Medium,0.5,0
+Air India,BOM,22,2,2005,Storm,Medium,2.1,0
+SpiceJet,DEL,17,5,1773,Clear,Medium,9.0,0
+SpiceJet,BLR,19,6,1944,Rain,Low,46.7,1
+IndiGo,CCU,22,0,877,Rain,Medium,14.5,0
+Air India,CCU,11,5,921,Clear,Medium,0.4,0
+Air India,BLR,18,2,703,Cloudy,Low,23.3,1
+Air India,BOM,14,3,1607,Clear,Medium,0.5,0
+Air India,BLR,15,0,1816,Clear,Medium,2.7,0
+IndiGo,HYD,17,6,1537,Clear,High,24.2,1
+Vistara,HYD,13,5,1418,Clear,High,8.3,0
+IndiGo,HYD,5,4,1753,Cloudy,Medium,30.2,1
